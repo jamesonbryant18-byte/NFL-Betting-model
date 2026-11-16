@@ -1,11 +1,13 @@
 # Weekly operating procedure
 
-> Context for a fresh Claude session lives in `CLAUDE.md` (auto-loaded).
-> Technical detail and validation results are in `README.md`.
+> This is the weekly procedure and nothing else. Where things stand right now is
+> in `CLAUDE.md` section 0; what the model is and what its numbers are, `README.md`;
+> what has been tested, `IMPROVEMENT.md`.
 
-The model ships in advisory mode because the hold-out backtest found no edge
-against closing lines. So the first several weeks are a **measurement
-exercise**, not a betting operation. This document is the procedure.
+The hold-out found no edge against closing lines, and Jameson bets $5 a bet
+knowing that. So every week is still a **measurement exercise** first: grade
+what was published, check whether the bets were good or lucky, then build the
+next card.
 
 ## The weekly loop
 
@@ -167,9 +169,9 @@ What *does* justify a change:
   breached by chance. Twice in a short span is worth investigating — and the
   first thing to suspect is a leak or a bad input, not the ratings.
 - **Never a losing week on its own.** At a true 53% ATS rate it takes roughly
-  1,100 bets for the win rate to separate from 50%. At ~9 leans a week that is
-  over six seasons. Weekly records will never settle this. CLV will, in about
-  six weeks.
+  1,100 bets for the win rate to separate from 50%. At 4-7 bets a week that is
+  many seasons. Weekly records will never settle this; the value of each bet at
+  the closing price does it in a couple of months.
 
 If you want to change a rating, a threshold, or a weight, the honest route is
 `scripts/run_backtest.py` on held-out seasons — not a reaction to Sunday.
@@ -181,8 +183,9 @@ If you want to change a rating, a threshold, or a weight, the honest route is
 .venv/bin/python scripts/run_week.py --week 5   # a specific week
 ```
 
-Tuesday/Wednesday is deliberate. Lines post Sunday night for the following
-week and are softest early; that gap is where closing line value comes from.
+The Wednesday build is the first-published card, the number closing line value
+is measured from. Jameson places his bets on game day, after the roster run
+below.
 
 ### Sunday morning — the roster run (Jameson, from 2026 Week 5)
 
@@ -237,8 +240,6 @@ He asks for it Sunday morning, before betting the early games:
    show #REF! or similar. They are carried as saved; tell him which to fix.
 
 Never rebuild or re-save a past week's workbook (he edits them by hand).
-Waiting until Sunday morning means betting into a number the market has
-already sharpened.
 
 The run pulls **live FanDuel lines and prices** (`config.MY_BOOK`, Jameson's
 only book since 2026-09-25) and measures the model against exactly those.
@@ -254,13 +255,13 @@ Three more blocks in the output:
 * **WEATHER** — kickoff forecast (Open-Meteo, free) for every outdoor game
   with wind 15+, rain/snow, or freezing temps. Weather also goes in the
   workbook's Weekly Slate and into the picks archive.
-* **SELF-TUNE** — the small per-team EPA nudge (max 0.5 pt per game).
+* **GAME FACTORS** — the injuries and rest points behind each game, and the
+  QB RULE list of teams that cannot be bet this week.
 
 Also read the **QB RISK** table before betting. It lists only the teams whose
 starter is genuinely in doubt, priced in points, so the one or two worth
-checking by hand are obvious. Atlanta in Week 2 — projected +0.2, actual −31 —
-was a quarterback error, not a ratings error, and it is the largest single
-miss of the season.
+checking by hand are obvious. A wrong quarterback is the most expensive input
+error in this system.
 
 Starters resolve automatically now, from nflverse's daily depth-chart pull.
 The run prints which snapshot it used and warns whenever the depth chart and
@@ -315,16 +316,12 @@ fill columns A-H for each lean you would act on:
 Log these **even when betting nothing**. That is the entire point — the record
 is what answers the open question.
 
-### Sunday morning — capture the close
+### After the games — settle
 
-Re-run the same command. It rebuilds the workbook, preserves everything you
-entered, and refreshes the slate against current numbers. Fill in **Closing
-Line** and **Closing Odds** for each logged bet. CLV computes itself.
-
-### Monday — settle
-
-Enter W/L/Push in the Result column. P&L, running bankroll, ROI and CLV all
-update from formulas.
+Enter W/L/Push in the Result column of the Bet Tracker. P&L, running bankroll,
+ROI and CLV update from formulas. Closing Line and Closing Odds cells left
+blank are filled by the next build from FanDuel's recorded close (a number you
+typed is never touched); the run lists the cells it filled.
 
 **The charts beside the table** (to the right, from column R) update on their
 own as you log and settle bets, and each week's run redraws the ones you have
@@ -356,28 +353,22 @@ the fact were never published and never risked anything.
 
 ## What we are actually measuring
 
-The backtest compared the model against **closing** lines and it lost. But you
-would be betting **Tuesday** numbers, and whether the model beats those is
-untested — free historical opening lines only run through 2021, and the
-open-to-close accuracy gap is just 0.14 points against a 0.39 point deficit,
-so it is unlikely to rescue anything.
+Whether the bets are worth more than their price. Two numbers, both printed by
+the weekly review for the model's own card:
 
-CLV settles it cheaply and in weeks rather than seasons.
+- **Value at the price taken**: each bet's expected return at FanDuel's
+  de-vigged closing price. Luck cannot move it. Positive and clear of zero is
+  the first real evidence of an edge; about minus the bookmaker's cut means
+  none.
+- **Closing line value**: did the line move toward the bet after it was
+  published, measured from the first-published number.
 
-## The decision gate
-
-After roughly **40-50 logged picks** (about six weeks), look at Avg CLV on the
-tracker:
-
-- **Consistently positive** → the model finds something at the numbers you can
-  actually get. Consider real money, starting small. Set `ADVISORY_MODE = False`
-  in `src/nflmodel/config.py`; staking is half-Kelly, capped at 2.5% per bet and
-  10% per week.
-- **Flat or negative** → it does not, the hold-out was right, and the honest
-  move is to stop or rebuild the approach rather than keep paying the vig.
-
-Judge by CLV first and P&L much later. A 53% model needs several hundred bets
-before its win rate separates from noise.
+The original plan was to paper-trade 40-50 picks and then decide. That mark was
+reached after Week 7 (49 bets): line movement was about zero and the value at
+the price taken was negative. Jameson bets a flat $5 a bet anyway, by choice.
+What would change the picture is the value at the price taken turning clearly
+positive over a few dozen more bets. Judge by that first and by profit much
+later.
 
 ## The picks archive
 
@@ -412,7 +403,7 @@ be regenerated. Everything else rebuilds from nflverse.
 ## Maintenance
 
 ```bash
-.venv/bin/python -m pytest tests/ -q            # 24 invariant tests
+.venv/bin/python -W ignore -m pytest tests/ -q  # the test suite
 .venv/bin/python scripts/run_backtest.py        # revalidate, refreeze params
 .venv/bin/python scripts/measure_situational.py # re-test rest/weather/travel
 ```
@@ -442,23 +433,18 @@ git add data/bet_log.csv && git commit -m "bet log through week N" && git push
 If `output/` is ever lost, the next run rebuilds the workbook and restores the
 tracker from that CSV.
 
-## Current setup (2026-10-29)
+## Current setup
 
-- All lines and prices come from **FanDuel only** (`config.MY_BOOK`). No
-  consensus, no shopping table. A game FanDuel is not carrying falls back to
-  the stored line with a WARNING — check FanDuel by hand for that one.
-- Weekly self-tune is OFF (`config.SELFTUNE` alpha 0, 2026-10-29): it added
-  nothing on top of the game factors. Game factors ON: non-QB injuries 0.637
-  pt per starter out, rest 0.048 pt per day (`config.FACTORS`,
-  `scripts/refit_factors.py`). EPA/play dropped 2026-10-29.
-- His Bet Tracker: the build fills FanDuel's recorded close into Closing Line
-  / Closing Odds cells he left blank (his ask, 2026-10-29) and lists them on
-  their own line after the `bet tracker cells:` check.
-- Re-running mid-week (after TNF) re-prices only games not yet started; the
-  published rows for played games are carried forward unchanged.
-- Trend fixes ON (`data/trends.json`, rebuilt weekly by `miss_report.py`),
-  moneyline win % recalibrated, no moneyline underdogs longer than +250
-  (`THRESHOLDS.ml_max_underdog`, Jameson's rule).
+The live settings are in `src/nflmodel/config.py`, and `CLAUDE.md` section 0
+lists them in plain words. What matters for running a week:
+
+- All lines and prices come from **FanDuel only** (`config.MY_BOOK`). A game
+  FanDuel is not carrying falls back to the stored line with a WARNING: check
+  FanDuel by hand for that one.
+- Re-running mid-week re-prices only games not yet started; published rows for
+  played games are carried forward unchanged.
+- The Bet Tracker is carried exactly as saved; blank closing cells are filled
+  from FanDuel's recorded close and listed.
 - "Redo the picks" means: delete that week's three files in `output/`
   (`NFL_Model_2026_WeekNN.xlsx`, `picks_2026_wkNN.csv`, `slate_2026_wkNN.csv`)
-  and regenerate them with `run_week.py`.
+  and regenerate them with `run_week.py`. Current week only, before kickoff.

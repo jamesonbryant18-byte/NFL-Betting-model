@@ -14,7 +14,7 @@ hundreds to show). So the rule is:
   * < 48 graded games: report only.
   * 48+ games and a factor's error change is worse at t <= -2: FLAGGED --
     re-fit it in scripts/factor_lab.py with this season's games added, or swap
-    in the next candidate (lab batch 1 & 2 tables, CLAUDE.md section 0).
+    in the next candidate (lab batch 1 & 2 tables, docs/HISTORY.md, 2026-09-28).
   * The flag is an alarm for review, never an automatic re-weight.
 
     .venv/bin/python -W ignore scripts/factor_check.py

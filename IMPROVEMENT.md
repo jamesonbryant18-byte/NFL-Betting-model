@@ -119,6 +119,36 @@ direction that felt worst on Sunday.
 
 ## Log of tested candidates
 
+Newest first. Each heading carries the verdict on its date; where a later entry
+reversed it, the heading says so. What is live today is in `CLAUDE.md` section 0,
+and every test has one row in `expert-review/test_database.csv`.
+
+### EXPERT REVIEW, round 3 — nine live weeks, a depth-chart bug (2026-11-15)
+
+A third fresh grader, same locked rubric, Weeks 1-9 locked. Shipped:
+
+- **Depth chart reader.** A chart QB1 with no NFL games was dropped without a
+  word (the game file's older name stayed), and snapshots were cut off at the
+  week's first kickoff, so a Sunday run read Wednesday's chart. 2026 Week 10
+  priced ARI with Minshew (Beck started) and MIA with Willis (McCord started);
+  ARI +9.5 was bet and the QB rule would have blocked it. Both fixed
+  (`depth.resolve_starters`, `depth.kickoff_cutoffs`). Live runs only: the
+  hold-out replay uses actual starters.
+- **The hold-out without the 2021+ pruning** (`replay.unpruned_state`, printed
+  by `replay_deployed.py`): the trend gate drops `late_season_favorite` because
+  it hurts 2021+. Keeping what 2013-20 alone chose: SU 65.77% (vs 66.06%),
+  error 9.893 (vs 9.876), card 579 bets -2.37% (vs 594, -1.81%). Quote both.
+- **Moneyline favorites, both periods** (`scripts/moneyline_favorites.py`):
+  2013-20 400 bets +2.86% (SE 3.81); 2021-25 232 bets -13.32% (SE 5.22).
+  Past -200: -3.40% and -10.01%, neither significant. REJECTED as a rule: it
+  holds only on the hold-out, so shipping it would be fitting to the test.
+- The run names broken formulas on his tracker; ledger gains
+  `p_market_at_bet` and `odds_source`; the Monday night re-price is a real run.
+
+Live value at the price taken through Week 9: -2.71% a bet (SE 0.68, t -4.0,
+58 bets). Line movement is slightly for the model (+0.33 spread points), about
+a fifth of the vig. Still no edge.
+
 ### The QB rule and Bet Range (2026-11-04) — SHIPPED, Jameson's calls
 
 **QB rule** (`qb_rule.py`): no bets ON a team whose QB has under 8 career starts
@@ -200,32 +230,6 @@ the moneyline stays. The card shifts toward moneylines (2021-25: 203 -> 360),
 and replayed moneylines run below spreads (-10.4% on 360 vs +7.5% on 268, both
 inside two SEs of zero). 2026 so far: 4 of 52 model bets were whole-number
 spreads (NYG +3, TB +3, SEA -3, MIA +7).
-
-### EXPERT REVIEW, round 3 — nine live weeks, a depth-chart bug (2026-11-15)
-
-A third fresh grader, same locked rubric, Weeks 1-9 locked. Shipped:
-
-- **Depth chart reader.** A chart QB1 with no NFL games was dropped without a
-  word (the game file's older name stayed), and snapshots were cut off at the
-  week's first kickoff, so a Sunday run read Wednesday's chart. 2026 Week 10
-  priced ARI with Minshew (Beck started) and MIA with Willis (McCord started);
-  ARI +9.5 was bet and the QB rule would have blocked it. Both fixed
-  (`depth.resolve_starters`, `depth.kickoff_cutoffs`). Live runs only: the
-  hold-out replay uses actual starters.
-- **The hold-out without the 2021+ pruning** (`replay.unpruned_state`, printed
-  by `replay_deployed.py`): the trend gate drops `late_season_favorite` because
-  it hurts 2021+. Keeping what 2013-20 alone chose: SU 65.77% (vs 66.06%),
-  error 9.893 (vs 9.876), card 579 bets -2.37% (vs 594, -1.81%). Quote both.
-- **Moneyline favorites, both periods** (`scripts/moneyline_favorites.py`):
-  2013-20 400 bets +2.86% (SE 3.81); 2021-25 232 bets -13.32% (SE 5.22).
-  Past -200: -3.40% and -10.01%, neither significant. REJECTED as a rule: it
-  holds only on the hold-out, so shipping it would be fitting to the test.
-- The run names broken formulas on his tracker; ledger gains
-  `p_market_at_bet` and `odds_source`; the Monday night re-price is a real run.
-
-Live value at the price taken through Week 9: -2.71% a bet (SE 0.68, t -4.0,
-58 bets). Line movement is slightly for the model (+0.33 spread points), about
-a fifth of the vig. Still no edge.
 
 ### EXPERT REVIEW, round 2 — honest hold-out, every piece measured (2026-10-29 to 10-31)
 
@@ -417,7 +421,7 @@ The mechanism of the failure is visible in the `|adj|` column of the sweep: at
 alpha = 0.5 the correction moves projections an average of 2.27 points, which
 is larger than home-field advantage, on the evidence of a handful of games.
 
-### SHIPPED (by choice, not by evidence) — gentle weekly self-tune (2026-09-25)
+### SHIPPED (by choice, not by evidence) — gentle weekly self-tune (2026-09-25; switched OFF 2026-10-29)
 
 Jameson wants the model to learn from its misses each week without chasing
 them. Shipped the same mechanism as above with a per-game ceiling added
@@ -557,7 +561,7 @@ Known and accepted: history uses observed kickoff weather while live uses a
 forecast (weather reasons are watch-only, so no live effect today); published
 2026 rows use the actual starter and closing line rather than pick-time values.
 
-### SHIPPED — self-tune learns from EPA, not the score (2026-09-25)
+### SHIPPED — self-tune learns from EPA, not the score (2026-09-25; switched OFF 2026-10-29)
 
 Why the score-based tune could not work: the ratings are re-fit on every game
 every week, so last Sunday's score is already in them. Nudging by the same
@@ -637,7 +641,7 @@ the repo of why step 3 exists: with only step 1 and a p-value, this ships.
 
 ### Previously rejected
 
-See README.md for 480 subset hypotheses, EPA blending, separate offense/defense
+See `docs/ORIGINAL_VALIDATION.md` for 480 subset hypotheses, EPA blending, separate offense/defense
 ratings, blowout dampening, and nine situational factors — none of which
 survived. Of particular relevance here: fitting directly to `result −
 spread_line` drives the optimal ridge penalty to infinity *on the tuning
@@ -648,24 +652,28 @@ the best available action is still to not deviate from the closing line.
 
 ## Where improvement is actually available
 
-The grading has been unambiguous about this. The largest single miss of the
-2026 season is Week 2 Atlanta: projected +0.2, actual −31.0. The ratings were
-not the problem. The model had Cooper Rush at quarterback and Tua Tagovailoa
-started.
+The grading has been unambiguous about this: the recoverable accuracy is in
+the inputs, not the ratings. Wrong quarterbacks in published picks so far in
+2026: Week 1 ATL (starter changed after the Wednesday build), Week 7 TB and NYG
+(the Sunday re-run never reached the record), Week 10 ARI and MIA (the depth
+chart reader dropped two rookie starters; fixed 2026-11-15). The Week 2 Atlanta
+miss (projected +0.2, actual -31) looked like one and was not: the model's
+quarterback did start.
 
-That is a **process defect**, and process defects are the one category that
-gets fixed immediately, without waiting for a hold-out test, because they are
-wrong regardless of whether the pick won:
+Those are **process defects**, the one category that gets fixed immediately,
+without waiting for a hold-out test, because they are wrong whether or not the
+pick won:
 
-- wrong starting quarterback (twice in 2026 through Week 2, both Atlanta)
+- wrong starting quarterback
 - stale depth chart or injury data
 - a missing game, a stale line
 - a data pipeline that silently no-ops
 
 `scripts/run_week.py --starters` lists all 32 with their source, and the run
-warns when the depth chart is more than 36 hours stale. Checking the four or
-five quarterbacks whose status is genuinely in doubt is worth more accuracy
-per week than any tuning change in this document.
+prints a note whenever two sources name different quarterbacks. Checking the
+four or five whose status is genuinely in doubt, on game day, is worth more
+accuracy per week than any tuning change in this document.
 
-The second place real improvement lives is **price**, not prediction. See
-"Line shopping is worth more than the model" in README.md.
+The second place improvement could live is **price**, not prediction. Jameson
+bets at one book by choice, so what is left of that is each bet's printed Bet
+Range: skip a bet when FanDuel's number has moved outside it.

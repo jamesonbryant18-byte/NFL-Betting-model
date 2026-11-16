@@ -11,6 +11,7 @@ You are an independent expert grader. You've been given a project and a locked r
 - Rubric: `<scratch>/inputs/rubric.md`
 - Expert brief (domain standards and pitfalls): `<scratch>/inputs/expert-brief.md`
 - Project: a full scratch copy of the NFL betting model repo, including its git history, data caches, the 2026 archive (`picks/2026/`) and the workbooks (`output/`): `<scratch>/NFL-Betting-model`
+- The rubric's "`CLAUDE.md` section 0 notes" are now in two places: the current state in `CLAUDE.md` section 0 and the dated session log in `docs/HISTORY.md` (moved 2026-11-15).
 - Locked parts (check only for outright bugs, don't grade their design): FanDuel as the only book; spreads + moneylines only; $5 flat stake; 4-7 bets per week.
 - Save your report to: `<scratch>/grade.md`
 
