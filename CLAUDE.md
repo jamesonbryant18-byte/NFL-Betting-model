@@ -94,7 +94,8 @@ measured finding, not an unfinished feature. It has run in decision mode since
 2026-09-14 by Jameson's choice (`ADVISORY_MODE = False`, flat $5, 4-7 bets a
 week; see the end of this section). The finding has not changed.
 
-Hold-out (2021-25, seasons the tuner never saw), n = 1,424:
+The original validation, August 2026 (hold-out 2021-25, n = 1,424; kept as
+history, the bare ratings before the trend fix and factors):
 
 | metric | model | closing line |
 |---|---|---|
@@ -103,7 +104,7 @@ Hold-out (2021-25, seasons the tuner never saw), n = 1,424:
 | ATS @ 1.5pt edge | 50.1%, −4.3% ROI | break-even is 52.38% |
 | Moneyline @ 3% edge | 38.8%, −9.5% ROI | |
 
-**2026-10-31, the model as it runs** (`scripts/replay_deployed.py`, one
+**The model as it runs today: quote these** (`scripts/replay_deployed.py`, one
 canonical replay, fit 2013-20, win % walk-forward): straight up 66.06% vs
 taking the favorite 66.48% (t −0.6), MAE 9.876 vs 9.762, Brier 0.2158 vs
 0.2115. Weekly card with today's rules (half-point + QB rule, 2026-11-04):
@@ -274,6 +275,11 @@ noise being averaged away. Take the accuracy, never call it model improvement.
    `espn._get_json` tries `site.web.api` with a UA and falls back to
    `site.api` without one. `cdn.espn.com/core/...?xhr=1` returns HTTP 202
    with an empty body and is useless.
+
+8. **The de-vig pair must come from ONE book.** Mixing the best price from each
+   side shrinks the overround (4.30% -> 2.34% on a real pair) and inflates every
+   edge. Guarded by `test_devig_pair_is_never_mixed_across_books`. Live runs are
+   FanDuel-only, so this bites only if `MY_BOOK = None` is ever used again.
 
 ---
 
