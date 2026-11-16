@@ -1,9 +1,9 @@
 {
   "season": 2026,
   "week": 10,
-  "generated_utc": "2026-11-11T19:36:44+00:00",
+  "generated_utc": "2026-11-15T17:38:22+00:00",
   "n_games": 14,
-  "n_leans": 7,
+  "n_leans": 5,
   "starters": {
     "ARI": "Gardner Minshew",
     "ATL": "Michael Penix Jr.",
@@ -74,46 +74,28 @@
   },
   "locked": false,
   "weather": {
-    "2026_10_WAS_NYG": {
-      "label": "48\u00b0F, wind 14 mph (gusts 32), 72% rain",
-      "temp_f": 47.55,
-      "wind_mph": 14.2,
-      "precip_prob": 72.0,
-      "windy": false,
-      "precip": true,
-      "cold": false
-    },
-    "2026_10_NE_DET": {
-      "label": "45\u00b0F, wind 3 mph",
-      "temp_f": 44.824999999999996,
-      "wind_mph": 3.1,
-      "precip_prob": 0.0,
-      "windy": false,
-      "precip": false,
-      "cold": false
-    },
     "2026_10_KC_ATL": {
-      "label": "55\u00b0F, wind 5 mph (retractable roof)",
-      "temp_f": 54.9,
-      "wind_mph": 4.6,
+      "label": "54\u00b0F, wind 5 mph (retractable roof)",
+      "temp_f": 54.05,
+      "wind_mph": 5.4,
       "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_10_HOU_CLE": {
-      "label": "45\u00b0F, wind 11 mph, 21% rain",
-      "temp_f": 45.300000000000004,
-      "wind_mph": 10.8,
-      "precip_prob": 21.0,
+      "label": "46\u00b0F, wind 15 mph",
+      "temp_f": 45.775000000000006,
+      "wind_mph": 14.8,
+      "precip_prob": 3.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_10_MIN_GB": {
-      "label": "42\u00b0F, wind 7 mph",
-      "temp_f": 42.125,
-      "wind_mph": 6.8,
+      "label": "44\u00b0F, wind 3 mph",
+      "temp_f": 44.475,
+      "wind_mph": 2.7,
       "precip_prob": 0.0,
       "windy": false,
       "precip": false,
@@ -121,8 +103,8 @@
     },
     "2026_10_MIA_IND": {
       "label": "48\u00b0F, wind 6 mph (retractable roof)",
-      "temp_f": 48.199999999999996,
-      "wind_mph": 5.8,
+      "temp_f": 47.625,
+      "wind_mph": 6.1,
       "precip_prob": 0.0,
       "windy": false,
       "precip": false,
@@ -138,28 +120,28 @@
       "cold": false
     },
     "2026_10_BUF_NYJ": {
-      "label": "49\u00b0F, wind 14 mph",
-      "temp_f": 48.550000000000004,
-      "wind_mph": 14.3,
+      "label": "48\u00b0F, wind 12 mph",
+      "temp_f": 48.15,
+      "wind_mph": 11.6,
       "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_10_JAX_TEN": {
-      "label": "53\u00b0F, wind 6 mph",
-      "temp_f": 52.974999999999994,
-      "wind_mph": 5.5,
-      "precip_prob": 1.0,
+      "label": "55\u00b0F, wind 7 mph",
+      "temp_f": 54.925,
+      "wind_mph": 7.3,
+      "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_10_LA_ARI": {
-      "label": "73\u00b0F, wind 3 mph (retractable roof)",
-      "temp_f": 73.3,
-      "wind_mph": 3.0,
-      "precip_prob": 1.0,
+      "label": "74\u00b0F, wind 3 mph (retractable roof)",
+      "temp_f": 73.775,
+      "wind_mph": 3.2,
+      "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
@@ -174,27 +156,27 @@
       "cold": false
     },
     "2026_10_SF_DAL": {
-      "label": "51\u00b0F, wind 13 mph, 67% rain (retractable roof)",
-      "temp_f": 50.6,
-      "wind_mph": 13.2,
-      "precip_prob": 67.0,
+      "label": "47\u00b0F, wind 8 mph (retractable roof)",
+      "temp_f": 47.45,
+      "wind_mph": 7.8,
+      "precip_prob": 15.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_10_PIT_CIN": {
       "label": "39\u00b0F, wind 4 mph",
-      "temp_f": 39.150000000000006,
-      "wind_mph": 3.8,
+      "temp_f": 38.7,
+      "wind_mph": 4.4,
       "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_10_LAC_BAL": {
-      "label": "45\u00b0F, wind 4 mph",
-      "temp_f": 45.275,
-      "wind_mph": 4.3,
+      "label": "38\u00b0F, wind 4 mph",
+      "temp_f": 38.0,
+      "wind_mph": 4.5,
       "precip_prob": 0.0,
       "windy": false,
       "precip": false,
@@ -216,5 +198,29 @@
   "selftune_alpha": 0.0,
   "qb_rule": [
     "LV: Fernando Mendoza (0 career starts, 0 this season)"
-  ]
+  ],
+  "carried": {
+    "WAS @ NYG": {
+      "generated_utc": "2026-11-11T19:36:44+00:00",
+      "trend_fixes": {
+        "generated_utc": "2026-11-11T19:35:58+00:00",
+        "margin": [
+          "model_far_from_market"
+        ],
+        "calibration": true,
+        "ml_max_underdog": 250
+      }
+    },
+    "NE @ DET": {
+      "generated_utc": "2026-11-11T19:36:44+00:00",
+      "trend_fixes": {
+        "generated_utc": "2026-11-11T19:35:58+00:00",
+        "margin": [
+          "model_far_from_market"
+        ],
+        "calibration": true,
+        "ml_max_underdog": 250
+      }
+    }
+  }
 }
