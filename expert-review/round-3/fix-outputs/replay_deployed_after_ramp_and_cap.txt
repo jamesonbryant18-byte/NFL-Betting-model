@@ -1,0 +1,33 @@
+==============================================================================
+  DEPLOYED MODEL, REPLAYED ON 2021-2025 (1424 games) -- fit on 2013-2020 only
+==============================================================================
+  factors: inj_total +0.326, rt_rest_diff -0.023
+  win-% slope b by season: 2021 1.463, 2022 1.418, 2023 1.413, 2024 1.403, 2025 1.431  (fit on earlier seasons only)
+
+  STRAIGHT UP  (same games; ties left out)
+    model     66.13%  (939 of 1420)
+    favorite  66.48%  (944)   difference -0.35 pts (SE 0.53, t -0.66)
+    against the favorite: 26 of 57 right
+    expected wins: 947 by the model's odds, 934 by the closing market's
+
+  MARGIN AND WIN %
+    error  model 9.834  line 9.762  (t +1.9)
+    Brier  model 0.2148  market 0.2115   log loss 0.6177 vs 0.6103
+    calibration slope 0.957  (1.00 = honest; below 1 = overconfident)
+    picked side, 5-pt bands:
+    said  52.6%  57.4%  62.3%  67.3%  72.4%  77.5%  82.3%  87.4%  92.1%
+    won   52.1%  57.4%  60.8%  69.9%  70.8%  72.4%  82.4%  89.7%  100.0%
+    off    -0.5   +0.0   -1.5   +2.6   -1.6   -5.2   +0.1   +2.3   +7.9
+    SEs    -0.1   +0.0   -0.5   +0.8   -0.5   -1.5   +0.0   +0.5   +1.2
+    games   163    263    278    206    192    152     91     58     17
+
+  THE WEEKLY CARD  (live rules, closing numbers and prices)
+    all             457 bets  230-226-1  won 50.4% (break-even 52.5%, model said 56.6%)  ROI -3.82% (SE 4.59%)
+    spreads         160 bets  85-75-0  won 53.1% (break-even 52.0%, model said 57.4%)  ROI +2.10% (SE 7.61%)
+    moneylines      297 bets  145-151-1  won 49.0% (break-even 52.7%, model said 56.1%)  ROI -7.01% (SE 5.75%)
+    filler           63 bets  35-28-0  won 55.6% (break-even 54.1%, model said 56.4%)  ROI +3.78% (SE 11.85%)
+    2021             92 bets  41-51-0  won 44.6% (break-even 53.7%, model said 58.7%)  ROI -13.87% (SE 10.40%)
+    2022             90 bets  45-44-1  won 50.6% (break-even 50.5%, model said 54.9%)  ROI -0.71% (SE 10.74%)
+    2023             90 bets  46-44-0  won 51.1% (break-even 53.5%, model said 57.0%)  ROI -5.77% (SE 9.91%)
+    2024             97 bets  53-44-0  won 54.6% (break-even 52.4%, model said 56.5%)  ROI +1.61% (SE 9.61%)
+    2025             88 bets  45-43-0  won 51.1% (break-even 52.1%, model said 55.6%)  ROI -0.47% (SE 10.82%)

@@ -107,16 +107,15 @@ report, so run the week again late in the week before betting.
 
 One canonical replay of the model as it runs (`src/nflmodel/replay.py`):
 everything fit on 2013-2020, scored on 2021-2025. Quote these numbers, never a
-lab's own rebuild. Round 2 (2026-10-31, win % walk-forward): SU 66.06% vs
-the favorite's 66.48% (t -0.6), calibration slope 0.96. Card with today's
-rules (half-point + QB rule, 2026-11-04): 594 bets, ROI -1.81% (SE 3.97%). `scripts/build_structural_bases.py` (once, seconds) lets
-the ablation measure the market prior, QB fit and home field too;
-`scripts/design_checks.py` re-runs the two round-2 design tests (QB counted
-twice, smooth trend pull: neither shipped). Since 2026-11-15 the scorecard
-also prints the same replay WITHOUT the trend gate's 2021+ pruning (reasons
-chosen on 2013-2020 only): 65.77% straight up, error 9.893, card -2.37% on 579.
-The gap to the headline is what that one look at the hold-out is worth; quote
-both.
+lab's own rebuild. As of 2026-11-15 (ramped trend pull, -200 favorite cap): SU
+66.13% vs the favorite's 66.48% (t -0.7), error 9.834 vs 9.762, calibration
+slope 0.96, card 457 bets, ROI -3.82% (SE 4.59%).
+`scripts/build_structural_bases.py` (once, seconds) lets the ablation measure
+the market prior, QB fit and home field too; `scripts/design_checks.py` re-runs
+the two design tests (QB counted twice: not shipped; smooth trend pull: shipped
+2026-11-15, so that comparison now reads zero). When the trend gate has pruned
+a reason by looking at 2021+, the scorecard also prints the replay without the
+pruning; quote both.
 
 ### Step 0b — find the reasons the model keeps missing (and fix those)
 

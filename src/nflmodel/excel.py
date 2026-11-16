@@ -95,18 +95,20 @@ CHART_GRID = "E0E0E0"
 # The model as it runs from 2026 Week 8, replayed on 2021-25 with everything
 # fit on 2013-20 only and the win % walk-forward, each season from earlier
 # seasons only (scripts/replay_deployed.py, expert review rounds 1-2). The card
-# line has the half-point rule and the QB rule in it (2026-11-04).
+# line has the half-point rule and the QB rule in it (2026-11-04), and the
+# ramped trend pull and the -200 moneyline favorite cap (2026-11-15).
 HOLDOUT = {
     "seasons": "2021-25 hold-out, n = 1,424",
     "su": "straight up 66.1% vs 66.5% for simply taking the closing favorite "
-          "(−0.4 pt, t −0.6: level within the noise)",
-    "card": "the weekly card at closing prices won 52.7% against a 54.3% break-even, "
-            "ROI −1.8% (SE 4.0%) on 594 bets; the model said 59.2%",
-    "mae": "margin error 9.88 vs the closing line's 9.76",
-    "coef": "incremental coefficient vs the line +0.34 (t = 1.9): a hint of information "
+          "(−0.35 pt, t −0.7: level within the noise)",
+    "card": "the weekly card at closing prices won 50.4% against a 52.5% break-even, "
+            "ROI −3.8% (SE 4.6%) on 457 bets; the model said 56.6%",
+    "mae": "margin error 9.83 vs the closing line's 9.76",
+    "coef": "incremental coefficient vs the line +0.30 (t = 1.3): a hint of information "
             "beyond the line, not proven",
-    "calibration": "win % calibration slope 0.96 (1.00 = honest): picks called 72% won 72% "
-                   "and 77% won 77%, but 82% won 74% (107 games, 2.3 standard errors short)",
+    "calibration": "win % calibration slope 0.96 (1.00 = honest): picks called 82% won 82% "
+                   "and 62% won 61%; the widest miss is 77% called, 72% won (152 games, "
+                   "1.5 standard errors short)",
     "breakeven": "break-even at −110 is 52.38%",
 }
 

@@ -444,7 +444,7 @@ class NFLModel:
         game-day check (expert review round 2). Steps the line half a point, or
         the price one cent, against the bet and re-runs project(). `trend_at`
         (line -> points) re-decides the trend fixes at each number, as a run at
-        that number would (the far-from-the-line pull switches at 3 pts). ''
+        that number would (the far-from-the-line pull grows with the gap, full at 3 pts). ''
         if the bet does not qualify at its own number. Qualifying is not
         making the card: the top 7 by chance to win still applies. Under the
         half-point rule whole numbers are stepped over, never reported.
@@ -511,7 +511,7 @@ class NFLModel:
         at that number: "MIN +2.5 (-118) | +3.5 (-140) | +4.5 (-165)". He buys alt
         lines, so number and price both matter. A better number at the same
         price can never be a worse bet, so a number's limit is at least as
-        generous as the number below it; the trend pull's 3-pt switch can
+        generous as the number below it; the trend pull (a switch at 3 pts until 2026-11-15, a ramp since) can
         otherwise make it look tighter.
 
         Moneyline: "BUF -192 or better" for a favorite; "MIN +105 to +250" for an

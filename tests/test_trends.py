@@ -92,8 +92,24 @@ def test_game_shifts_apply_sign_and_cap():
     shift, notes = trends.game_shifts(f, active)
     assert shift[0] == trends.MAX_TOTAL_SHIFT                       # 3.0 capped to 2.0
     assert "Big favorites" in notes[0]
-    shift, _ = trends.game_shifts(_frame(spread_line=-7.5, projected_margin=-7.0), active)
+    shift, _ = trends.game_shifts(_frame(spread_line=-7.5, projected_margin=-7.5), active)
     assert shift[0] == -1.5                                          # away big favorite only
+
+
+def test_far_from_the_line_pull_is_a_ramp_not_a_switch():
+    """2026-11-15: the pull grows with the disagreement and is full at 3 pts, so a
+    2.9-pt gap and a 3.0-pt gap are treated almost alike (the old switch pulled
+    0 and 1.5)."""
+    active = {"margin": [{"key": "model_far_from_market", "text": "Far", "live_shift": -1.5}]}
+
+    def pull(gap):
+        return trends.game_shifts(_frame(spread_line=1.5, projected_margin=1.5 + gap), active)[0][0]
+
+    assert pull(0.0) == 0
+    assert abs(pull(1.5) - (-0.75)) < 1e-9          # halfway: half the pull, toward the line
+    assert abs(pull(-1.5) - 0.75) < 1e-9
+    assert abs(pull(2.9) - pull(3.0)) < 0.06        # no cliff
+    assert pull(3.0) == -1.5 and pull(8.0) == -1.5  # full and capped
 
 
 def test_game_shifts_do_nothing_without_confirmed_trends():

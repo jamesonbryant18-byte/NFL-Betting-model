@@ -105,9 +105,11 @@ class Thresholds:
     ml_min_edge: float = 0.030
     ml_strong_edge: float = 0.060
 
-    # Ignore moneylines longer than this — the model is not calibrated out
-    # in the tails and the vig is punishing.
-    ml_max_favorite: int = -350
+    # Jameson's rule (2026-11-15): no moneyline favorite priced past -200
+    # (was -350). Replayed as a rule it is neutral (2013-20 ROI +2.4 pts,
+    # 2021-25 -1.0, both inside the noise; scripts/moneyline_favorites.py);
+    # favorites past -200 ran below the model's number in both periods.
+    ml_max_favorite: int = -200
     # Jameson's longshot rule (2026-09-25): no moneyline underdogs longer than
     # +250. Was +600. Even after the win-probability recalibration the model
     # still overstates +401 dogs by 3-4 points (said 16%, won 12-13%), more

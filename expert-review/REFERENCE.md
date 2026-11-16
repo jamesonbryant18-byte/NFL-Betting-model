@@ -649,10 +649,13 @@ on McKee at replacement level (−3.30); BUF assumes Lamar plays.
 
 ## 8. Open questions
 
-- **Moneyline favorites (round 3, test 75).** The card's moneyline favorites lost 13.3%
-  on 2021-25 (232 bets, t -2.6) and made 2.9% on 2013-20 (400 bets). Past -200 they are
-  negative in both periods, neither significant. No rule shipped; a -200 cap or dropping
-  them is your call, and either would be chosen with the hold-out in view.
+- **Moneyline favorites (round 3, tests 75 and 78).** The card's moneyline favorites
+  lost 13.3% on 2021-25 (232 bets, t -2.6) and made 2.9% on 2013-20 (400 bets). You
+  chose a -200 cap on 2026-11-15; replayed as a rule it is neutral.
+- **The ramped trend pull (test 79), shipped 2026-11-15.** Lower error in both periods
+  and the 80-85% calibration miss is gone, but the replayed card is no better (457 bets,
+  -3.82%, SE 4.59%). It also brought "favorites in week 15+" (+1.0) into the model; that
+  acts from Week 15, so look at it again in the Week 14 trend report.
 - **Round 4: after more weeks.** Round 3's fixes mostly pay off in future weeks' process
   scores; the bet-side points need an edge the model has not shown.
 - **The 80-85% calibration bucket.** Picks called 82% won 74% on 107 games, 2.3 SE

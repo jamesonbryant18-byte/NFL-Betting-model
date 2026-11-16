@@ -17,3 +17,19 @@ Branch `expert-review/round-3`. 275 tests pass (272 before).
 Not done: the Week 10 workbook was not rebuilt (games in progress, Excel running). The
 new run output and labels appear on the next build. No hold-out number changed: the
 replay uses actual starters, so the depth-chart fix affects live runs only.
+
+## After the round (same day, Jameson's follow-up)
+
+"I like a -200 cap ... and any changes you think can help those other things not done go ahead."
+
+| Change | Where | Verified by |
+|---|---|---|
+| No moneyline favorite past -200 (was -350) | `config.THRESHOLDS.ml_max_favorite` | Replayed as a rule in both periods: neutral (`fix-outputs/moneyline_favorites.txt`); tests pass |
+| Trend pull is a ramp (full at 3 pts), not a switch | `trends.MARGIN_CANDIDATES`, `trends.FAR_FULL_AT`, `data/trends.json` | `fix-outputs/ramp_and_cap.txt`; `tests/test_trends.py::test_far_from_the_line_pull_is_a_ramp_not_a_switch`; 276 tests |
+| Hold-out headline numbers updated everywhere they are quoted | `README.md`, `CLAUDE.md`, `OPERATING.md`, workbook Reference text (`excel.HOLDOUT`) | `fix-outputs/replay_deployed_after_ramp_and_cap.txt` |
+
+What these address from the grade: 2c (the 80-85% band now reads 82% called, 82% won),
+2a (error 9.834 vs the line's 9.762, t +1.9), 3c (the cliff is gone), 1b (picks against
+the favorite 110 -> 57 on the hold-out), 6a's moneyline-favorite finding. What they do
+not address: 5c and 6a overall. The replayed card is -3.82% (SE 4.59%) on 457 bets,
+a lower point estimate than before and inside the noise. Not re-graded.

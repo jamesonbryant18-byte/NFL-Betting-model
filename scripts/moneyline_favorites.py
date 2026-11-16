@@ -52,3 +52,20 @@ for name, seasons in (("2013-2020 (rules were built here)", replay.TUNE),
     show("card without ML favorites*", b[~((b.market == "MONEYLINE") & (b.odds < 0))])
     show("card without ML fav past -200*", b[~((b.market == "MONEYLINE") & (b.odds < -200))])
 print("\n  * bets removed, slots NOT refilled (an upper bound on what a rule could change).")
+
+# ── the cap as a rule: bets past the limit never qualify and the card refills ──
+from dataclasses import replace
+
+from nflmodel.config import THRESHOLDS
+from nflmodel.model import NFLModel
+from nflmodel.qb_rule import history_blocks
+
+print("\n  AS A RULE (card refills from the next-ranked bets, QB rule on)")
+for name, seasons in (("2013-2020", replay.TUNE), ("2021-2025 hold-out", replay.HOLD)):
+    p = d[d.season.isin(seasons)].reset_index(drop=True)
+    p.attrs = d.attrs
+    print(f"\n  {name}")
+    for cap in (-350, -250, -200, -150):
+        m = NFLModel(thresholds=replace(THRESHOLDS, ml_max_favorite=cap))
+        m.no_bet_teams = history_blocks()
+        show(f"no moneyline favorite past {cap}", replay.card(p, model=m))

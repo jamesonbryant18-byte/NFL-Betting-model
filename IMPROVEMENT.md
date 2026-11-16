@@ -123,6 +123,46 @@ Newest first. Each heading carries the verdict on its date; where a later entry
 reversed it, the heading says so. What is live today is in `CLAUDE.md` section 0,
 and every test has one row in `expert-review/test_database.csv`.
 
+### SHIPPED — ramped trend pull, and Jameson's -200 favorite cap (2026-11-15)
+
+After round 3 Jameson asked for the -200 cap ("that's kinda what we have been
+doing recently") and for any change that could help the items the review left
+open. Two changes, both through the canonical replay:
+
+**The trend pull is a ramp, not a switch.** It used to pull 1.5 toward the line
+only when the model was 3+ points off, so a 2.9-pt gap was untouched and a
+3.0-pt gap was halved. Now the pull is half a point per point of disagreement,
+full 1.5 at 3+ (`trends.FAR_FULL_AT`). Same cap, chosen on 2013-20.
+
+| | 2013-20 | 2021-25 |
+|---|---|---|
+| margin error, switch -> ramp | 10.044 -> 10.012 (t -2.1) | 9.876 -> 9.833 (t -2.4) |
+| straight up | 66.01% -> 66.01% | 66.06% -> 66.27% (t +0.4) |
+| Brier | 0.2116 -> 0.2107 | 0.2158 -> 0.2146 |
+| picks against the favorite | 81 of 175 -> 46 of 105 | 52 of 110 -> 30 of 63 |
+
+It was tested and left out on 2026-10-31 because the replayed card looked worse
+(inside the noise) and because the trend gate then turned on "favorites in week
+15+". Both are still true and both are stated here: with the ramp the gate
+keeps that second fix (+1.0 for the favorite, Week 15 on; 2013-20 chose it and
+2021+ no longer prunes it). As the gate ships it: 2021-25 straight up 66.13%
+(favorite 66.48%), error 9.834, calibration slope 0.957, and the 80-85% band
+that failed (82% called, 74% won) now reads 82% called, 82% won on 91 games;
+the widest band is 77% called, 72% won (152 games, 1.5 SE). The late-season
+fix is neutral on error and does nothing until Week 15: re-check it in the
+Week 14 report.
+
+**No moneyline favorite past -200** (`THRESHOLDS.ml_max_favorite`, was -350).
+Replayed as a rule with the card refilling (`scripts/moneyline_favorites.py`):
+2013-20 ROI +7.15% -> +9.50%; 2021-25 -1.81% -> -2.84%. Neutral; his rule, like
+the +250 underdog cap.
+
+**The card with both**: 2021-25, 457 bets, ROI -3.82% (SE 4.59%); 2013-20, 707
+bets, +8.24% (SE 3.84%). Fewer bets (about 4-5 a week before filler) and no
+evidence of profit either way: the hold-out point estimate is lower than
+before (-1.81% on 594) and well inside the noise. The gain is accuracy, not
+betting value.
+
 ### EXPERT REVIEW, round 3 — nine live weeks, a depth-chart bug (2026-11-15)
 
 A third fresh grader, same locked rubric, Weeks 1-9 locked. Shipped:

@@ -22,15 +22,15 @@ The model as it runs today, replayed on 2021-25 with everything fit on 2013-20
 | | model | benchmark |
 |---|---|---|
 | Straight-up winners | 66.1% | 66.5% taking every favorite |
-| Margin error (MAE) | 9.88 pts | 9.76 closing line |
-| Win-probability error (Brier) | 0.2158 | 0.2115 closing moneyline |
-| Weekly card at closing prices | −1.8% ROI (SE 4.0%), 594 bets | break-even |
-| Information beyond the line | +0.34 (t 1.9) | 0 = none; a hint, not proven |
+| Margin error (MAE) | 9.83 pts | 9.76 closing line |
+| Win-probability error (Brier) | 0.2148 | 0.2115 closing moneyline |
+| Weekly card at closing prices | −3.8% ROI (SE 4.6%), 457 bets | break-even |
+| Information beyond the line | +0.30 (t 1.3) | 0 = none; a hint, not proven |
 
 Some design choices were made after looking at 2021-25, so those numbers
-flatter the model a little. With the one choice that can be undone (the trend
-check's 2021+ pruning) the replay reads 65.8% straight up, error 9.89, card
-−2.4%; the script prints both. The 2026 season, live, is the only untouched
+flatter the model a little (the script also prints the replay without the
+trend check's 2021+ pruning whenever that pruning removes something; today it
+removes nothing). The 2026 season, live, is the only untouched
 test: through Week 9 the model's bets were worth 2.7% less than FanDuel's
 closing price on average, which is about the bookmaker's cut.
 
@@ -59,9 +59,11 @@ team + QB power ratings  →  projected margin  →  cover / win probabilities
 - **Early season** leans on ratings backed out of posted spreads, because in
   Week 1 the market has priced every offseason move and the model has seen no
   football. The lean decays as games accumulate.
-- **One trend fix**: when the model is 3 or more points from the line it is
-  pulled 1.5 toward it. It is the only "reason the model keeps missing" that
-  held in both 2013-20 and 2021+ (`data/trends.json`, re-checked weekly).
+- **Trend fixes**: the model is pulled toward the line in proportion to how far
+  it disagrees, up to 1.5 points at a 3-point gap; and favorites get about a
+  point in Week 15 and later. These are the only "reasons the model keeps
+  missing" that held in both 2013-20 and 2021+ (`data/trends.json`, re-checked
+  weekly).
 - **Game factors**: non-QB injuries (the one piece with real hold-out evidence)
   and rest days.
 - **Probabilities** come from tilting the real distribution of NFL margins to
@@ -70,7 +72,8 @@ team + QB power ratings  →  projected margin  →  cover / win probabilities
 - **Edges** are measured against the de-vigged two-sided price from one book.
 - **The weekly card**: qualifying bets ranked by their own chance to win, top 7
   kept, at least 4. Jameson's rules on top: FanDuel only, spreads and moneylines
-  only, $5 a bet, no whole-number spreads, no moneyline underdog past +250, no
+  only, $5 a bet, no whole-number spreads, no moneyline underdog past +250 or favorite past
+  −200, no
   bet on a team whose quarterback has under 8 career starts and under 5 this
   season. Every bet prints the range of lines and prices at which it is still
   a bet.

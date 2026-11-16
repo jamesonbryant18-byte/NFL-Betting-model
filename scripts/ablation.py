@@ -51,7 +51,7 @@ st = pd.Series(st["adj"].to_numpy(), index=st_frame.game_id).reindex(d.game_id).
 
 variants = {
     "FULL (as deployed)": d.proj,
-    "- trend pull (3+ pts, 1.5)": d.proj - d.trend,
+    "- trend fixes (ramp to 1.5)": d.proj - d.trend,
     "- injuries factor": d.proj - d.fac_inj,
     "- rest factor": d.proj - d.fac_rest,
     "- all factors": d.proj - d.fac,

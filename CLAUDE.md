@@ -31,13 +31,16 @@ After every session: update it in place, and add a dated entry to the end of
 
 **The model as it runs** (`config.py` is the source of truth)
 - Ridge team + QB ratings, market prior early in the season, home field refit weekly.
-- One trend fix: model 3+ pts off the line is pulled 1.5 toward it (`data/trends.json`).
+- Trend fixes (`data/trends.json`): the model is pulled toward the line on a RAMP,
+  half a point per point of disagreement, full 1.5 at 3+ (a switch at 3 until
+  2026-11-15); favorites in Week 15+ get +1.0 (the gate turned it on with the ramp;
+  it does nothing until Week 15: look at it again before then).
 - Game factors: non-QB injuries 0.637 pt per starter out, rest 0.048 pt per day
   (`config.FACTORS`). EPA/play dropped and weekly self-tune OFF since 2026-10-29.
 - Win % recalibrated; longshot fix on moneyline underdogs.
 - Bets: FanDuel only, spreads + moneylines, flat $5, weekly card of 4-7 ranked by the
   bet's own chance to win. Spread edge 1.5 pts, moneyline edge 3%. No moneyline
-  underdog past +250 or favorite past -350, no whole-number spreads, no bets on a team
+  underdog past +250 or favorite past -200 (his cap, 2026-11-15; was -350), no whole-number spreads, no bets on a team
   whose QB has under 8 career starts and under 5 this season. Each bet prints its
   Bet Range and "still a bet at".
 
@@ -50,9 +53,6 @@ After every session: update it in place, and add a dated entry to the end of
   the starter notes, and the QB RISK table. Then commit and push.
 
 **Open, his call**
-- Moneyline favorites (lost 13.3% on 2021-25, made 2.9% on 2013-20): leave, or cap
-  at -200. Not shipped. `scripts/moneyline_favorites.py`.
-- Smooth trend pull instead of the 3-pt cliff: tests better on error, not shipped.
 - His tracker: O46 has `#REF!` and N46 points at column G (copy N45:O45 down); row 50
   (LV @ SF spread) has no Line Taken. Earlier typos he was told about: MIN @ NO line
   1.5 (is -1.5), HOU @ JAX 2.5 (is -2.5), SEA ML -107 in Week 8.
@@ -105,20 +105,21 @@ history, the bare ratings before the trend fix and factors):
 | Moneyline @ 3% edge | 38.8%, −9.5% ROI | |
 
 **The model as it runs today: quote these** (`scripts/replay_deployed.py`, one
-canonical replay, fit 2013-20, win % walk-forward): straight up 66.06% vs
-taking the favorite 66.48% (t −0.6), MAE 9.876 vs 9.762, Brier 0.2158 vs
-0.2115. Weekly card with today's rules (half-point + QB rule, 2026-11-04):
-594 bets at closing prices, ROI −1.81% (SE 3.97%); the 653 bets / −0.3% quoted
-before those rules is superseded. Still no edge; quote these. With the trend
-reasons chosen on 2013-20 only (no 2021+ pruning; printed by the same script
-since 2026-11-15): 65.77% straight up, MAE 9.893, card −2.37% on 579. Quote
-both. (Round 1's 65.99% / +0.7% let the margin table see the scored seasons.)
+canonical replay, fit 2013-20, win % walk-forward): straight up 66.13% vs
+taking the favorite 66.48% (t −0.7), MAE 9.834 vs 9.762 (t +1.9), Brier 0.2148
+vs 0.2115, calibration slope 0.957. Weekly card with today's rules (half-point,
+QB rule, ramped trend pull, −200 favorite cap): 457 bets at closing prices, ROI
+−3.82% (SE 4.59%). Still no edge; quote these. Earlier figures are superseded:
+66.06% / 9.876 / 594 bets −1.81% (before 2026-11-15), 653 bets −0.3% (before
+the half-point and QB rules). The script also prints the replay without the
+trend gate's 2021+ pruning whenever the gate has pruned something; with the
+ramp it prunes nothing.
 
 The decisive test: regress actual result on **both** the closing line and the
 model's projection. The model's incremental coefficient on hold-out is
 **−0.018 (t = −0.1)**. Zero information beyond the line. The line's coefficient
 is 1.07. (That is the bare ratings. The model as it runs now, with the injuries
-factor, reads +0.34, t 1.9 on 2021-25 and −0.30, t −0.5 on 2026 Weeks 1-9: the
+factor, reads +0.30, t 1.3 on 2021-25 and −0.30, t −0.5 on 2026 Weeks 1-9: the
 injuries factor is the only piece carrying anything, and it is not yet proven.)
 
 The tuning seasons (2013-20) showed 53.2% ATS and +1.6% ROI. That gap *is* the
@@ -192,7 +193,7 @@ reaches the same answer.
 | "Skip value bets in bad weather" | 53.6% (2016-20) vs 42.3% (2021-25) | does not replicate |
 | Inexperienced QB (<8 career starts) as a fix | −1.0 / −0.9 once starts are counted correctly | watch list only |
 | QB values taken out of the market prior's lines | 2021-25 SU 65.49% vs 66.06% (t −2.0), error t −1.4; 2013-20 SU worse too | rejected 2026-10-31 |
-| Smooth trend pull (same 1.5 cap) instead of the 3-pt cliff | error t −2.4, SU +0.2 (t 0.4), 563 bets vs 653, card −1.8% vs −0.3%; gate then adds a fix it had rejected | rejected 2026-10-31 |
+| Smooth trend pull (same 1.5 cap) instead of the 3-pt cliff | rejected 2026-10-31 on card grounds inside the noise; **SHIPPED 2026-11-15** (error t −2.4 / −2.1 in both periods) | live, not a dead end |
 
 Situational factors ship at **zero** in `config.Adjustments`. They are not
 missing — they were tested and rejected. Across ~15 hypotheses none reached
@@ -322,7 +323,7 @@ tracker's merge-across-runs from `betlog.py`.
 .venv/bin/python -W ignore scripts/run_week.py --starters       # print all 32 starters + source
 .venv/bin/python -W ignore scripts/run_week.py --no-depth-chart # ignore depth charts
 .venv/bin/python -W ignore scripts/run_week.py --archive-anyway # archive a week that already kicked off
-.venv/bin/python -W ignore -m pytest tests/ -q                 # 275 tests
+.venv/bin/python -W ignore -m pytest tests/ -q                 # 276 tests
 .venv/bin/python -W ignore scripts/bet_ledger.py               # the model's bets, graded, one row each
 .venv/bin/python -W ignore scripts/build_structural_bases.py   # ratings without prior/QB/HFA (for ablation.py)
 .venv/bin/python -W ignore scripts/design_checks.py            # QB counted twice? smooth trend pull? (no, no)
@@ -403,6 +404,11 @@ Fresh machine: `python3 -m venv .venv && .venv/bin/pip install -r requirements.t
   adversarial audit; it caught a fix-applied-twice bug and set-level
   confirmation).
 - **Longshot cap +250** on moneyline underdogs and win-% recalibration.
+- **Favorite cap -200** on moneylines (2026-11-15; "that's kinda what we have been
+  doing recently": every moneyline favorite bet since Week 7 was -184 or shorter).
+  Replayed as a rule it is neutral; it is his preference, not a proven gain.
+- **Ramped trend pull** (2026-11-15, "any changes you think can help ... go ahead"):
+  lower error in both 2013-20 and 2021-25 (t -2.1, -2.4). See IMPROVEMENT.md.
 - **Weekly card: at most 7 bets, at least 4** (2026-10-07), ranked by chance
   the bet wins. Grade his bets from HIS tracker lines (line taken), never the
   model's line. **Grade the MODEL from its own card** (archive / Bet Log),
@@ -468,15 +474,12 @@ and has not taken it up.
 
 ## 9. Known gaps / open items
 
-- "Model far from the line" is a discrete fix (applies at |model - line| >= 3,
-  1.5-pt pull), so a 2.9-pt disagreement is untouched while 3.0 becomes 1.5.
-  A smooth version at the same cap lowers the error (t -2.4) but leaves straight
-  up flat, shrinks the card and flips a second trend fix on. Not shipped; his
-  call. Each bet's "still a bet at" number shows where the cliff bites.
-- The hold-out is not fully clean: the trend gate prunes on 2021+, and the factor
-  set, card ranking and +250 cap were chosen with 2021-25 in view.
-  `replay_deployed.py` prints the replay with and without the pruning. 2026 live
-  is the only untouched test.
+- The hold-out is not fully clean: the factor set, card ranking, the +250 and
+  -200 caps and the ramp were all chosen with 2021-25 in view (the ramp also
+  holds on 2013-20). 2026 live is the only untouched test.
+- "Favorites in Week 15+" (+1.0) came on when the ramp shipped. On 2021-25 it is
+  neutral on error and its card is inside the noise. It first acts in Week 15;
+  re-check it in the Week 14 trend report before letting it price a game.
 - A long-time starter's value sits mostly in the TEAM rating, and a QB below
   `min_qb_starts` is pooled at replacement level, so losing a starter is
   underpriced (PHI with McKee, Weeks 6-8). The QB rule stops the bets; the

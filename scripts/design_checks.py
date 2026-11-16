@@ -20,6 +20,10 @@ design_checks.py — the two design questions flagged 2026-10-14, tested
     worse replayed card (-1.8% vs -0.3% a bet, both inside the noise).
     Those card counts predate the half-point and QB rules (2026-10-31, 11-04);
     with them the script prints 491 vs 594 bets and -2.15% vs -1.81%. Same read.
+    SHIPPED 2026-11-15 (Jameson: "any changes you think can help, go ahead"):
+    the ramp is now trends.MARGIN_CANDIDATES' own definition, so this script's
+    (b) compares the live model with itself and prints zeros. The before/after
+    is in expert-review/round-3/fix-outputs/ramp_and_cap.txt.
     Run through the trend checker, it also switched on "favorites in week
     15+", which the checker had rejected the week before: fragile. Not
     shipped: it helps neither winners nor bets. Left uncapped, every smooth

@@ -744,3 +744,18 @@ Round 3 (same rubric v2, fresh grader, Weeks 1-9 locked; grade and fix list in
 - Stale text fixed: advisory-mode wording, 653 bets / -0.3%, Reference sheet.
 275 tests. **Week 10 workbook NOT rebuilt** (games in progress); the new run
 output shows from the next build. Lock Week 10 Wed with `review_week.py --week 10`.
+
+**2026-11-15 (Sun night, later): pushed; docs reorganized; -200 cap and ramped trend
+pull shipped.** He said "go ahead", asked for the repo to be organized with nothing
+contradicting or repeated (this file, `docs/ORIGINAL_VALIDATION.md`, the short README
+and the current-state-only `CLAUDE.md` section 0 date from here), then: "I like a -200
+cap thats kinda what we have been doing recently" and "any changes you think can help
+those other things not done go ahead and do them". Shipped: `ml_max_favorite` -200
+(every moneyline favorite bet since Week 7 was -184 or shorter; past -200 the model was
+1-2 this season); the trend pull as a ramp (error better in both periods, t -2.1 /
+-2.4; the gate then keeps "favorites in week 15+" at +1.0). Hold-out now: SU 66.13% vs
+favorite 66.48%, error 9.834, slope 0.957, card 457 bets -3.82% (SE 4.59%). He was told
+the card number is no better, only the accuracy. Nothing done for value at the close,
+past process misses, or unarchived Week 1-7 stakes: no model change fixes those.
+Week 10 workbook not rebuilt; Monday's real re-run of BAL vs LAC will use the ramp.
+276 tests.

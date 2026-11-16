@@ -346,6 +346,8 @@ def _fav(f):
 # (key, plain-English description, subject(f) -> +1 home / -1 away / 0 not in group)
 # The subject is the team the trend is ABOUT; a positive effect means that team
 # does better than the model projects.
+FAR_FULL_AT = 3.0   # points of disagreement at which the pull toward the line is full
+
 MARGIN_CANDIDATES = [
     ("big_favorite", "Big favorites (7+ point line)",
      lambda f: np.where(f.spread_line.abs() >= 7, _fav(f), 0)),
@@ -404,9 +406,12 @@ MARGIN_CANDIDATES = [
      lambda f: np.where(f.kick_hour >= 19, _fav(f), 0)),
     ("neutral_site_favorite", "Favorites at neutral/international sites",
      lambda f: np.where(f.neutral.astype(bool), _fav(f), 0)),
-    ("model_far_from_market", "Side the model likes when it disagrees with the line by 3+",
-     lambda f: np.where((f.projected_margin - f.spread_line).abs() >= 3,
-                        np.sign(f.projected_margin - f.spread_line), 0)),
+    # A ramp, not a switch (2026-11-15): the share of the pull grows with the
+    # disagreement and is full at 3+ pts. The old 3-pt switch left a 2.9-pt gap
+    # untouched and cut a 3.0-pt gap in half; the ramp has lower error in both
+    # 2013-20 and 2021-25 (scripts/design_checks.py).
+    ("model_far_from_market", "Side the model likes when it disagrees with the line (full at 3+)",
+     lambda f: np.clip((f.projected_margin - f.spread_line) / FAR_FULL_AT, -1, 1)),
     ("home_team", "Home teams in general (home-field size)",
      lambda f: np.where(~f.neutral.astype(bool), 1, 0)),
 ]
@@ -1156,7 +1161,7 @@ def game_shifts(f: pd.DataFrame, active: dict) -> tuple[np.ndarray, list[str]]:
         shift += v
         for i in np.nonzero(s)[0]:
             side = f.home_team.iloc[i] if s[i] > 0 else f.away_team.iloc[i]
-            notes[i].append(f"{r['text']} ({side} {r['live_shift'] * 1:+.1f})")
+            notes[i].append(f"{r['text']} ({side} {r['live_shift'] * abs(s[i]):+.1f})")
     raw = shift.copy()
     shift = np.clip(shift, -MAX_TOTAL_SHIFT, MAX_TOTAL_SHIFT)
     text = []

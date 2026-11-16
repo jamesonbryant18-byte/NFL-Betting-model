@@ -22,3 +22,17 @@
     card without ML fav past -200*  519 bets  won 50.9%  said 56.9%  ROI -0.62% (SE 4.40%, t -0.1)
 
   * bets removed, slots NOT refilled (an upper bound on what a rule could change).
+
+  AS A RULE (card refills from the next-ranked bets, QB rule on)
+
+  2013-2020
+    no moneyline favorite past -350  942 bets  won 57.0%  said 59.4%  ROI +7.15% (SE 3.20%, t +2.2)
+    no moneyline favorite past -250  899 bets  won 55.5%  said 56.9%  ROI +9.59% (SE 3.42%, t +2.8)
+    no moneyline favorite past -200  863 bets  won 54.0%  said 55.2%  ROI +9.50% (SE 3.57%, t +2.7)
+    no moneyline favorite past -150  822 bets  won 52.5%  said 53.6%  ROI +10.21% (SE 3.77%, t +2.7)
+
+  2021-2025 hold-out
+    no moneyline favorite past -350  594 bets  won 52.7%  said 59.2%  ROI -1.81% (SE 3.97%, t -0.5)
+    no moneyline favorite past -250  571 bets  won 50.0%  said 57.2%  ROI -3.81% (SE 4.14%, t -0.9)
+    no moneyline favorite past -200  554 bets  won 49.7%  said 56.4%  ROI -2.84% (SE 4.25%, t -0.7)
+    no moneyline favorite past -150  505 bets  won 49.8%  said 54.6%  ROI +0.40% (SE 4.58%, t +0.1)
