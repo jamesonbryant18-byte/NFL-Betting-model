@@ -233,6 +233,15 @@ def model_bets(season: int, weeks, games: pd.DataFrame, mm, archive_dir=None,
             else:
                 favorite = odds < -100
             team = side.split()[0]
+            # The market's own chance for this side when the bet was published:
+            # the archived two-sided price, de-vigged (one book, same moment).
+            # Spread pairs are archived from Week 8; earlier spread rows stay blank.
+            pair = ((hm, am) if market == "MONEYLINE" else
+                    (_num(l.get("home_spread_odds")), _num(l.get("away_spread_odds"))))
+            p_market = None
+            if pair[0] is not None and pair[1] is not None:
+                ih, ia = _break_even(pair[0]), _break_even(pair[1])
+                p_market = (ih if bet_home else ia) / (ih + ia)
             close_odds = None
             if crow is not None:
                 close_odds = (_num(crow.get("close_home_spread_odds" if bet_home
@@ -244,7 +253,9 @@ def model_bets(season: int, weeks, games: pd.DataFrame, mm, archive_dir=None,
                 favorite=bool(favorite),
                 filler=str(l.get("confidence", "")) == "Filler",
                 out=out, units=units,
-                p_model=p_model, p_close=p_close, value_at_close=ev,
+                p_model=p_model, p_market_at_bet=p_market,
+                odds_source="" if pd.isna(l.get("odds_source")) else str(l.get("odds_source")),
+                p_close=p_close, value_at_close=ev,
                 break_even=_break_even(odds), close_source=src,
                 not_fanduel=bool(src) and "fanduel" not in src.lower(),
                 stake=_num(l.get("stake")),
@@ -256,7 +267,8 @@ def model_bets(season: int, weeks, games: pd.DataFrame, mm, archive_dir=None,
 
 
 LEDGER_COLS = ["week", "game", "bet", "market", "line", "odds", "home_spread_odds",
-               "away_spread_odds", "stake", "p_model", "edge", "favorite", "filler",
+               "away_spread_odds", "stake", "odds_source", "p_model", "p_market_at_bet", "edge",
+               "favorite", "filler",
                "still_bet_at", "out", "units", "pnl_at_5", "close", "close_odds", "close_source",
                "p_close", "value_at_close"]
 
@@ -279,7 +291,7 @@ def bet_ledger(season: int, weeks, games: pd.DataFrame, mm, archive_dir=None) ->
         return pd.DataFrame(columns=LEDGER_COLS)
     b["units"] = b.units.astype(float).round(4)
     b["pnl_at_5"] = (b.units * 5).round(2)
-    for c in ("p_model", "p_close", "value_at_close"):
+    for c in ("p_model", "p_market_at_bet", "p_close", "value_at_close"):
         b[c] = b[c].astype(float).round(4)
     b["edge"] = b.edge.astype(float).round(3)
     return b[LEDGER_COLS]

@@ -506,6 +506,9 @@ def _his_formulas(cells: dict) -> list:
     return his
 
 
+_FORMULA_ERRORS = ("#REF!", "#NAME?", "#DIV/0!", "#VALUE!", "#N/A")
+
+
 def _tracker_carry_line(before: dict, path, filled: dict | None = None) -> str:
     """
     The weekly run's check that his tracker reached the new workbook as he
@@ -532,6 +535,16 @@ def _tracker_carry_line(before: dict, path, filled: dict | None = None) -> str:
         line += (f"\n  bet tracker closing numbers: {len(filled)} blank cell(s) filled from "
                  f"FanDuel's recorded closes: " + ", ".join(cells[:16])
                  + (f" +{len(cells) - 16} more" if len(cells) > 16 else ""))
+    # A broken formula on his sheet is carried exactly, like everything else,
+    # but it must not be carried silently: one #REF! in a CLV cell blanks the
+    # Avg CLV summary (found 2026 Week 9, O46). Named here, never repaired.
+    from openpyxl.utils.cell import coordinate_to_tuple as _rc
+    broken = sorted((k for k, v in before.items()
+                     if isinstance(v, str) and any(e in v for e in _FORMULA_ERRORS)), key=_rc)
+    if broken:
+        line += (f"\n  bet tracker formulas with an error ({len(broken)}), carried as saved, "
+                 f"fix on your sheet: " + ", ".join(broken[:12])
+                 + (f" +{len(broken) - 12} more" if len(broken) > 12 else ""))
     return line
 
 
@@ -2259,7 +2272,7 @@ def _sheet_history(wb, hist, season, week, bet_values=None):
         (7, "Taking every favorite won",
          f'=IFERROR({fav_r}/({fav_r}+{fav_w}),"—")', f'={fav_r}&" of "&({fav_r}+{fav_w})'),
         (8, "Model's bets: value at the price taken",
-         f'=IFERROR(AVERAGE({rng("S")}),"—")', f'=COUNT({rng("S")})&" bets, FanDuel close"'),
+         f'=IFERROR(AVERAGE({rng("S")}),"—")', f'=COUNT({rng("S")})&" bets, recorded close (FanDuel; a few DraftKings, flagged)"'),
     ]
     for row, label, pct, count in board:
         lc = ws.cell(row=row, column=1, value=label)
@@ -2527,7 +2540,7 @@ def _sheet_reference(wb, backtest_summary, model_meta=None):
     entry("Hold-out, margin", f"{cap(HOLDOUT['mae'])}. Most of the model's accuracy comes from leaning on the market.")
     entry("The decisive test", "Regress actual results on both the closing line and the model's projection: " + HOLDOUT["coef"] + ".")
     entry("Tuning seasons looked good", "2013-20 showed 53.2% ATS and +1.6% ROI. That gap between tuning and hold-out IS the overfitting, made visible. Never quote tuning-season numbers as results.")
-    entry("What would change this", "Beating the close. The Bet Log's 'Model Bet Value @ Close' is each bet's expected return at FanDuel's de-vigged closing price; over 40-50 bets a clearly positive average is the first real evidence of an edge. Through 2026 Week 7 it was about −2.8% a bet: the record ran ahead of the bets.")
+    entry("What would change this", "Beating the close. The Bet Log's 'Model Bet Value @ Close' is each bet's expected return at FanDuel's de-vigged closing price; over 40-50 bets a clearly positive average is the first real evidence of an edge. The running figure is on the Bet Log ('Model's bets: value at the price taken'). All 2026 season it has been below zero by about the bookmaker's cut: the record has run ahead of the bets.")
     entry("Mode this run", ("Advisory (LEANs, $0)" if model_meta.get("advisory", True) else "LIVE STAKING — ADVISORY_MODE is off")
                            + (f"; home field {model_meta['hfa']:+.2f} pts" if model_meta.get("hfa") is not None else "")
                            + (f"; market prior weight {model_meta['market_prior_weight']:.0%}" if model_meta.get("market_prior_weight") is not None else "")

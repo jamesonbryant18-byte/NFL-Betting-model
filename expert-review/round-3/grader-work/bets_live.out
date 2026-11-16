@@ -1,0 +1,174 @@
+    week        bet     market   odds  p_model  p_close     be   edge  units  value  value_indep  clv_pts  clv_prob  close_odds  close_tick    conf  stake             src                         csrc
+0      1   NYG +3.0     SPREAD -115.0    0.582    0.489  0.535  2.697  0.870 -0.079       -0.088      0.0    -0.000      -105.0         3.0  Medium    NaN  (not archived)     fanduel (action network)
+1      1   TEN -122  MONEYLINE -122.0    0.571    0.520  0.550  0.045 -1.000 -0.054       -0.054      NaN    -0.006      -118.0         NaN  Medium    NaN  (not archived)     fanduel (action network)
+2      1   IND +145  MONEYLINE  145.0    0.441    0.407  0.408  0.050 -1.000 -0.004       -0.004      NaN     0.016       136.0         NaN  Medium    NaN  (not archived)     fanduel (action network)
+3      1   CLE +360  MONEYLINE  360.0    0.309    0.214  0.217  0.101 -1.000 -0.017       -0.017      NaN     0.005       350.0         NaN    High    NaN  (not archived)     fanduel (action network)
+4      1   ARI +390  MONEYLINE  390.0    0.254    0.201  0.204  0.058  3.900 -0.017       -0.017      NaN     0.005       380.0         NaN  Medium    NaN  (not archived)     fanduel (action network)
+5      1    SF +164  MONEYLINE  164.0    0.421    0.361  0.379  0.058  1.640 -0.046       -0.046      NaN    -0.002       166.0         NaN  Medium    NaN  (not archived)     fanduel (action network)
+6      1   CAR +136  MONEYLINE  136.0    0.437    0.407  0.424  0.030 -1.000 -0.040       -0.040      NaN     0.000       136.0         NaN  Medium    NaN  (not archived)     fanduel (action network)
+7      1    NO +250  MONEYLINE  250.0    0.325    0.257  0.286  0.051 -1.000 -0.102       -0.102      NaN    -0.018       275.0         NaN  Medium    NaN  (not archived)     fanduel (action network)
+8      1    TB +170  MONEYLINE  170.0    0.407    0.370  0.370  0.052 -1.000 -0.001       -0.001      NaN     0.015       160.0         NaN  Medium    NaN  (not archived)     fanduel (action network)
+9      2   ATL +2.5     SPREAD -108.0    0.552    0.489  0.519  2.677 -1.000 -0.058       -0.061      0.0     0.000      -105.0         2.5  Medium    NaN  (not archived)     fanduel (action network)
+10     2   JAX +2.5     SPREAD -102.0    0.540    0.489  0.505  2.370 -1.000 -0.031       -0.034      0.0     0.000      -105.0         2.5  Medium    NaN  (not archived)  draftkings (action network)
+11     2   CLE +8.5     SPREAD -112.0    0.602    0.515  0.528  1.821  0.893 -0.025       -0.030      0.0     0.000      -118.0         8.5  Medium    NaN  (not archived)     fanduel (action network)
+12     2   DET +185  MONEYLINE  185.0    0.390    0.322  0.351  0.054 -1.000 -0.082       -0.082      NaN    -0.014       198.0         NaN  Medium    NaN  (not archived)     fanduel (action network)
+13     3   CHI +4.5     SPREAD -105.0    0.604    0.532  0.512  2.770  0.952  0.039        0.078      1.0     0.028      -112.0         3.5  Medium    NaN         fanduel     fanduel (action network)
+14     3  MIA +10.5     SPREAD -108.0    0.587    0.510  0.519  1.576 -1.000 -0.018        0.030      1.0     0.029      -102.0         9.5  Medium    NaN         fanduel     fanduel (action network)
+15     3   NYG -138  MONEYLINE -138.0    0.652    0.563  0.580  0.093  0.725 -0.028       -0.028      NaN     0.005      -142.0         NaN    High    NaN         fanduel     fanduel (action network)
+16     3   IND +108  MONEYLINE  108.0    0.498    0.467  0.481  0.035  1.080 -0.028       -0.028      NaN     0.004       106.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+17     3   BAL -178  MONEYLINE -178.0    0.669    0.613  0.640  0.054  0.562 -0.043       -0.043      NaN    -0.003      -176.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+18     4   JAX +2.5     SPREAD -108.0    0.563    0.491  0.519  3.254  0.926 -0.054       -0.061      0.0     0.000      -106.0         2.5    High    NaN         fanduel     fanduel (action network)
+19     4   ATL +2.5     SPREAD -115.0    0.562    0.531  0.535  3.232  0.870 -0.006        0.032      1.0     0.023      -114.0         1.5    High    NaN         fanduel     fanduel (action network)
+20     4   CHI -3.5     SPREAD -110.0    0.545    0.500  0.524  2.899  0.909 -0.045       -0.069      0.0     0.000      -110.0        -3.5  Medium    NaN         fanduel     fanduel (action network)
+21     4    TB +3.0     SPREAD -112.0    0.578    0.528  0.528  2.552  0.000 -0.001       -0.030      0.5     0.039      -105.0         2.5  Medium    NaN         fanduel     fanduel (action network)
+22     4   BUF -350  MONEYLINE -350.0    0.796    0.747  0.778  0.049 -1.000 -0.039       -0.039      NaN     0.000      -350.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+23     4   NYG +118  MONEYLINE  118.0    0.473    0.449  0.459  0.031  1.180 -0.022       -0.022      NaN     0.007       114.0         NaN  Medium    NaN         fanduel        draftkings (nflverse)
+24     5    TB +8.5     SPREAD -108.0    0.643    0.490  0.519  3.431  0.926 -0.056       -0.104     -1.0    -0.010      -110.0         9.5    High    NaN         fanduel     fanduel (action network)
+25     5   NYG +3.5     SPREAD -110.0    0.625    0.511  0.524  3.792  0.909 -0.025       -0.022      0.0    -0.000      -115.0         3.5    High    NaN         fanduel     fanduel (action network)
+26     5   MIN -2.5     SPREAD -110.0    0.586    0.496  0.524  2.770  0.909 -0.054       -0.069      0.0     0.000      -108.0        -2.5  Medium    NaN         fanduel     fanduel (action network)
+27     5   BAL +3.5     SPREAD -122.0    0.594    0.524  0.550  2.550  0.820 -0.047       -0.027      0.0    -0.000      -122.0         3.5  Medium    NaN         fanduel     fanduel (action network)
+28     5   TEN +6.5     SPREAD -108.0    0.584    0.500  0.519  1.759 -1.000 -0.037       -0.061      0.0    -0.000      -110.0         6.5  Medium    NaN         fanduel     fanduel (action network)
+29     5   SEA -172  MONEYLINE -172.0    0.664    0.597  0.632  0.057 -1.000 -0.057       -0.057      NaN    -0.010      -164.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+30     5   CHI -120  MONEYLINE -120.0    0.582    0.524  0.545  0.057 -1.000 -0.039       -0.039      NaN     0.000      -120.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+31     6   DEN +2.5     SPREAD -104.0    0.533    0.489  0.510  1.953  0.962 -0.040       -0.043      0.0     0.000      -105.0         2.5  Medium    NaN         fanduel     fanduel (action network)
+32     6   NYG +1.5     SPREAD -122.0    0.573    0.524  0.550  3.340 -1.000 -0.047       -0.027      0.0     0.000      -122.0         1.5    High    NaN         fanduel     fanduel (action network)
+33     6   PHI +3.5     SPREAD -122.0    0.594    0.541  0.550  2.486 -1.000 -0.016       -0.027      0.5     0.036      -112.0         3.0  Medium    NaN         fanduel     fanduel (action network)
+34     6   JAX -2.5     SPREAD -110.0    0.572    0.504  0.524  2.041 -1.000 -0.037       -0.022      0.0     0.000      -112.0        -2.5  Medium    NaN         fanduel     fanduel (action network)
+35     6   IND -340  MONEYLINE -340.0    0.791    0.714  0.773  0.048 -1.000 -0.077       -0.077      NaN    -0.030      -290.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+36     6   BUF -245  MONEYLINE -245.0    0.714    0.684  0.710  0.034  0.408 -0.037       -0.037      NaN     0.004      -245.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+37     6    GB -118  MONEYLINE -118.0    0.559    0.491  0.541  0.039  0.847 -0.093       -0.093      NaN    -0.029      -104.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+38     7   DEN -4.5     SPREAD -110.0    0.545    0.509  0.524  3.159  0.909 -0.029       -0.022      0.0    -0.000      -114.0        -4.5    High    NaN         fanduel     fanduel (action network)
+39     7   PHI +4.5     SPREAD -110.0    0.596    0.511  0.524  2.453 -1.000 -0.025       -0.022      0.0    -0.000      -115.0         4.5  Medium    NaN         fanduel     fanduel (action network)
+40     7   CIN +2.5     SPREAD -100.0    0.525    0.616  0.500  1.752  1.000  0.232        0.353      5.5     0.127      -105.0        -3.0  Medium    NaN         fanduel     fanduel (action network)
+41     7   PIT -174  MONEYLINE -174.0    0.652    0.600  0.635  0.042  0.575 -0.056       -0.056      NaN    -0.010      -166.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+42     7   CLE -126  MONEYLINE -126.0    0.587    0.543  0.558  0.050  0.794 -0.027       -0.027      NaN     0.006      -130.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+43     7   MIA +205  MONEYLINE  205.0    0.359    0.361  0.328  0.045  2.050  0.102        0.102      NaN     0.047       166.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+44     7   DET -172  MONEYLINE -172.0    0.642    0.646  0.632  0.037  0.581  0.022        0.022      NaN     0.042      -205.0         NaN  Medium    NaN         fanduel     fanduel (action network)
+45     8   MIN +3.5     SPREAD -122.0    0.611    0.519  0.550  3.237 -1.000 -0.055       -0.068      0.0     0.000      -120.0         3.5    High    5.0         fanduel     fanduel (action network)
+46     8   PHI +5.5     SPREAD -105.0    0.601    0.500  0.512  3.072 -1.000 -0.024        0.000      0.0     0.000      -110.0         5.5    High    5.0         fanduel     fanduel (action network)
+47     8    LV +1.5     SPREAD -115.0    0.556    0.489  0.535  2.856  0.870 -0.085       -0.088      0.0     0.000      -105.0         1.5  Medium    5.0         fanduel     fanduel (action network)
+48     8   SEA -168  MONEYLINE -168.0    0.691    0.618  0.627  0.088 -1.000 -0.014       -0.014      NaN     0.016      -180.0         NaN    High    5.0         fanduel     fanduel (action network)
+49     8   BUF -174  MONEYLINE -174.0    0.664    0.614  0.635  0.055  0.575 -0.034       -0.034      NaN     0.004      -178.0         NaN  Medium    5.0         fanduel     fanduel (action network)
+50     8  TEN +12.5     SPREAD -110.0    0.564    0.465  0.524  1.544  0.909 -0.111       -0.145     -1.0    -0.015      -102.0        13.5  Medium    5.0         fanduel     fanduel (action network)
+51     9    TB +6.5     SPREAD -115.0    0.622    0.522  0.535  3.473  0.870 -0.025       -0.042      0.0     0.000      -120.0         6.5    High    5.0         fanduel     fanduel (action network)
+52     9   DEN -2.5     SPREAD -120.0    0.590    0.537  0.545  2.946  0.833 -0.016       -0.020      0.5     0.037      -110.0        -3.0  Medium    5.0         fanduel     fanduel (action network)
+53     9    LV +9.5     SPREAD -110.0    0.612    0.511  0.524  2.821 -1.000 -0.025       -0.022      0.0     0.000      -115.0         9.5  Medium    5.0         fanduel     fanduel (action network)
+54     9   IND +5.5     SPREAD -105.0    0.592    0.539  0.512  2.449  0.952  0.053        0.111      2.0     0.050      -105.0         3.5  Medium    5.0         fanduel     fanduel (action network)
+55     9    NO -162  MONEYLINE -162.0    0.664    0.673  0.618  0.071  0.617  0.089        0.089      NaN     0.080      -235.0         NaN    High    5.0         fanduel     fanduel (action network)
+56     9   CIN -166  MONEYLINE -166.0    0.651    0.618  0.624  0.052  0.602 -0.009       -0.009      NaN     0.019      -180.0         NaN  Medium    5.0         fanduel     fanduel (action network)
+57     9   MIN +150  MONEYLINE  150.0    0.424    0.373  0.400  0.040 -1.000 -0.069       -0.069      NaN    -0.012       158.0         NaN  Medium    5.0         fanduel     fanduel (action network)
+ALL Wk1-9: 58 bets 33-24-1 units +8.42 ROI +0.145 (se 0.142) BE 0.520 win 0.579 | exp wins model 32.1±3.7 close 28.8±3.7 | value -0.0271 (se 0.0068)
+Wk1-7: 45 bets 25-19-1 units +7.20 ROI +0.160 (se 0.169) BE 0.511 win 0.568 | exp wins model 24.3±3.2 close 21.8±3.2 | value -0.0277 (se 0.0078)
+Wk8-9 (post-fix model): 13 bets 8-5-0 units +1.23 ROI +0.094 (se 0.252) BE 0.549 win 0.615 | exp wins model 7.8±1.7 close 7.0±1.8 | value -0.0250 (se 0.0147)
+spreads: 30 bets 18-11-1 units +5.29 ROI +0.176 (se 0.169) BE 0.526 win 0.621 | exp wins model 16.9±2.7 close 14.8±2.7 | value -0.0250 (se 0.0106)
+moneylines: 28 bets 15-13-0 units +3.14 ROI +0.112 (se 0.234) BE 0.514 win 0.536 | exp wins model 15.3±2.5 close 14.0±2.5 | value -0.0293 (se 0.0085)
+favorites: 21 bets 14-7-0 units +2.85 ROI +0.136 (se 0.182) BE 0.606 win 0.667 | exp wins model 13.4±2.2 close 12.3±2.2 | value -0.0322 (se 0.0080)
+underdogs: 37 bets 19-17-1 units +5.58 ROI +0.151 (se 0.198) BE 0.470 win 0.528 | exp wins model 18.8±2.9 close 16.5±2.9 | value -0.0242 (se 0.0097)
+ML<=-200: 3 bets 1-2-0 units -1.59 ROI -0.531 (se 0.469) BE 0.754 win 0.333 | exp wins model 2.3±0.7 close 2.1±0.8 | value -0.0508 (se 0.0129)
+ML -199..-101: 13 bets 9-4-0 units +1.88 ROI +0.144 (se 0.222) BE 0.601 win 0.692 | exp wins model 8.2±1.7 close 7.6±1.8 | value -0.0262 (se 0.0123)
+ML +100..+150: 5 bets 2-3-0 units -0.74 ROI -0.148 (se 0.522) BE 0.434 win 0.400 | exp wins model 2.3±1.1 close 2.1±1.1 | value -0.0326 (se 0.0108)
+ML +151+: 7 bets 3-4-0 units +3.59 ROI +0.513 (se 0.760) BE 0.305 win 0.429 | exp wins model 2.5±1.3 close 2.1±1.2 | value -0.0234 (se 0.0251)
+sp edge 1.5-2.5: 11 bets 5-6-0 units -1.28 ROI -0.117 (se 0.306) BE 0.520 win 0.455 | exp wins model 6.3±1.6 close 5.7±1.7 | value -0.0052 (se 0.0263)
+sp edge 2.5-3.5: 18 bets 12-5-1 units +5.66 ROI +0.315 (se 0.204) BE 0.530 win 0.706 | exp wins model 9.9±2.0 close 8.7±2.1 | value -0.0371 (se 0.0070)
+sp edge 3.5+: 1 bets 1-0-0 units +0.91 ROI +0.909 (se nan) BE 0.524 win 1.000 | exp wins model 0.6±0.5 close 0.5±0.5 | value -0.0248 (se nan)
+ML edge 3-5%: 12 bets 7-5-0 units +1.72 ROI +0.143 (se 0.315) BE 0.559 win 0.583 | exp wins model 6.9±1.6 close 6.5±1.7 | value -0.0325 (se 0.0149)
+ML edge 5-8%: 13 bets 7-6-0 units +2.69 ROI +0.207 (se 0.403) BE 0.481 win 0.538 | exp wins model 6.7±1.7 close 6.1±1.7 | value -0.0286 (se 0.0128)
+ML edge 8%+: 3 bets 1-2-0 units -1.28 ROI -0.425 (se 0.575) BE 0.475 win 0.333 | exp wins model 1.7±0.8 close 1.4±0.8 | value -0.0198 (se 0.0044)
+VALUE at price taken (final card), repo key-number model: n=58 mean -0.0271 sd 0.0519 se 0.0068 t -3.98
+  independent residual pricing: n=58 mean -0.0245 sd 0.0693 se 0.0091 t -2.69
+  spreads n=30 mean -0.0250 sd 0.0581 se 0.0106 t -2.36 | ML n=28 mean -0.0293 sd 0.0452 se 0.0085 t -3.43
+  largest |value| bet: {'week': 7, 'bet': 'CIN +2.5', 'odds': -100.0, 'close_odds': -105.0, 'close_tick': -3.0, 'value': 0.2320768243870185}
+  without it: n=57 mean -0.0316 sd 0.0390 se 0.0052 t -6.13
+  largest + bet: {'week': 7, 'bet': 'CIN +2.5', 'odds': -100.0, 'close_odds': -105.0, 'value': 0.2320768243870185}  without: n=57 mean -0.0316 sd 0.0390 se 0.0052 t -6.13
+  largest - bet: {'week': 8, 'bet': 'TEN +12.5', 'odds': -110.0, 'close_odds': -102.0, 'value': -0.11145087791639602}  without: n=57 mean -0.0256 sd 0.0511 se 0.0068 t -3.78
+  FanDuel closes only: n=56 mean -0.0271 sd 0.0528 se 0.0071 t -3.84  non-FD closes on card: 2
+  by week:
+      n   value   units  clv_prob
+week                             
+1     9 -0.0402  0.4096    0.0016
+2     4 -0.0490 -2.1071   -0.0035
+3     5 -0.0158  2.3188    0.0127
+4     6 -0.0280  2.8846    0.0114
+5     7 -0.0450  0.5638   -0.0029
+6     7 -0.0496 -1.7828   -0.0027
+7     7  0.0315  4.9088    0.0301
+8     6 -0.0539 -0.6466    0.0007
+9     7 -0.0002  1.8750    0.0248
+CLV prob (spread: fair prob of ticket at close minus fair prob of closing side; ML de-vig both ends): n=58 mean +0.0083 sd 0.0249 se 0.0033 t +2.54
+CLV spread pts: n=30 mean +0.3333 sd 1.1244 se 0.2053 t +1.62  beat/same/worse 8 20 2
+CLV ML prob: n=28 mean +0.0050 sd 0.0224 se 0.0042 t +1.17
+--- FIRST-PUBLISHED (wk5-9) --- 42
+first leans wk5-9: 42 bets 24-18-0 units +1.82 ROI +0.043 (se 0.146) BE 0.556 win 0.571 | exp wins model 25.4±3.1 close 22.7±3.2 | value -0.0275 (se 0.0116)
+ value n=42 mean -0.0275 sd 0.0752 se 0.0116 t -2.37
+ clv prob n=42 mean +0.0080 sd 0.0388 se 0.0060 t +1.33
+ same weeks final card value n=34 mean -0.0225 sd 0.0629 se 0.0108 t -2.09
+{'both': 38, 'right_only': 24, 'left_only': 4}
+    week  bet_first  odds_first  bet_final  odds_final  value_first  value_final
+0      1        NaN         NaN   ARI +390       390.0          NaN       -0.017
+1      1        NaN         NaN   IND +145       145.0          NaN       -0.004
+2      1        NaN         NaN   CAR +136       136.0          NaN       -0.040
+3      1        NaN         NaN   CLE +360       360.0          NaN       -0.017
+4      1        NaN         NaN   NYG +3.0      -115.0          NaN       -0.079
+5      1        NaN         NaN    NO +250       250.0          NaN       -0.102
+6      1        NaN         NaN   TEN -122      -122.0          NaN       -0.054
+7      1        NaN         NaN    SF +164       164.0          NaN       -0.046
+8      1        NaN         NaN    TB +170       170.0          NaN       -0.001
+9      2        NaN         NaN   ATL +2.5      -108.0          NaN       -0.058
+10     2        NaN         NaN   CLE +8.5      -112.0          NaN       -0.025
+11     2        NaN         NaN   DET +185       185.0          NaN       -0.082
+12     2        NaN         NaN   JAX +2.5      -102.0          NaN       -0.031
+13     3        NaN         NaN   BAL -178      -178.0          NaN       -0.043
+14     3        NaN         NaN   IND +108       108.0          NaN       -0.028
+15     3        NaN         NaN  MIA +10.5      -108.0          NaN       -0.018
+16     3        NaN         NaN   CHI +4.5      -105.0          NaN        0.039
+17     3        NaN         NaN   NYG -138      -138.0          NaN       -0.028
+18     4        NaN         NaN   NYG +118       118.0          NaN       -0.022
+19     4        NaN         NaN   ATL +2.5      -115.0          NaN       -0.006
+20     4        NaN         NaN    TB +3.0      -112.0          NaN       -0.001
+21     4        NaN         NaN   JAX +2.5      -108.0          NaN       -0.054
+22     4        NaN         NaN   BUF -350      -350.0          NaN       -0.039
+23     4        NaN         NaN   CHI -3.5      -110.0          NaN       -0.045
+24     5   BAL +3.5      -118.0   BAL +3.5      -122.0       -0.033       -0.047
+25     5   CHI -120      -120.0   CHI -120      -120.0       -0.039       -0.039
+26     5   CIN -310      -310.0        NaN         NaN       -0.017          NaN
+27     5   TEN +7.5      -122.0   TEN +6.5      -108.0        0.001       -0.037
+28     5   MIN -1.5      -118.0   MIN -2.5      -110.0       -0.045       -0.054
+29     5   NYG +3.5      -104.0   NYG +3.5      -110.0        0.002       -0.025
+30     5   SEA -162      -162.0   SEA -172      -172.0       -0.035       -0.057
+31     5    TB +8.5      -108.0    TB +8.5      -108.0       -0.056       -0.056
+32     6   BAL -225      -225.0        NaN         NaN       -0.119          NaN
+33     6   BUF -245      -245.0   BUF -245      -245.0       -0.037       -0.037
+34     6   PHI -1.5      -104.0   PHI +3.5      -122.0       -0.216       -0.016
+35     6   ATL +3.0      -105.0        NaN         NaN        0.111          NaN
+36     6    GB -110      -110.0    GB -118      -118.0       -0.062       -0.093
+37     6   JAX -2.5      -115.0   JAX -2.5      -110.0       -0.057       -0.037
+38     6   NYG -104      -104.0   NYG +1.5      -122.0       -0.028       -0.047
+39     6   NYG +1.5      -122.0   NYG +1.5      -122.0       -0.047       -0.047
+40     6   DEN +3.0      -115.0   DEN +2.5      -104.0       -0.012       -0.040
+41     6   IND -340      -340.0   IND -340      -340.0       -0.077       -0.077
+42     7   CIN +2.5      -100.0   CIN +2.5      -100.0        0.232        0.232
+43     7   CLE -126      -126.0   CLE -126      -126.0       -0.027       -0.027
+44     7   PHI +4.5      -110.0   PHI +4.5      -110.0       -0.025       -0.025
+45     7   DEN -4.5      -110.0   DEN -4.5      -110.0       -0.029       -0.029
+46     7   DET -172      -172.0   DET -172      -172.0        0.022        0.022
+47     7   MIA +205       205.0   MIA +205       205.0        0.102        0.102
+48     7   PIT -174      -174.0   PIT -174      -174.0       -0.056       -0.056
+49     8   BUF -168      -168.0   BUF -174      -174.0       -0.021       -0.034
+50     8   SEA -3.0      -114.0   SEA -168      -168.0       -0.030       -0.014
+51     8   SEA -168      -168.0   SEA -168      -168.0       -0.014       -0.014
+52     8    LV +1.5      -110.0    LV +1.5      -115.0       -0.066       -0.085
+53     8   MIN +3.5      -118.0   MIN +3.5      -122.0       -0.041       -0.055
+54     8   MIA +7.0      -115.0        NaN         NaN       -0.045          NaN
+55     8   PHI +5.5      -110.0   PHI +5.5      -105.0       -0.045       -0.024
+56     8  TEN +12.5      -110.0  TEN +12.5      -110.0       -0.111       -0.111
+57     9   MIN +148       148.0   MIN +150       150.0       -0.076       -0.069
+58     9   CIN -164      -164.0   CIN -166      -166.0       -0.005       -0.009
+59     9   CLE +136       136.0    NO -162      -162.0       -0.229        0.089
+60     9    NO -162      -162.0    NO -162      -162.0        0.089        0.089
+61     9   IND +5.5      -106.0   IND +5.5      -105.0        0.048        0.053
+62     9   DEN -152      -152.0   DEN -2.5      -120.0       -0.011       -0.016
+63     9   DEN -2.5      -120.0   DEN -2.5      -120.0       -0.016       -0.016
+64     9    LV +9.5      -108.0    LV +9.5      -110.0       -0.016       -0.025
+65     9    TB +6.5      -114.0    TB +6.5      -115.0       -0.021       -0.025
+ledger rows wk1-9 58 mine 58 ledger value mean -0.0271 units 8.42 W-L-P 33 24 1
+{'both': 58, 'left_only': 0, 'right_only': 0} max |value diff| 4.912208360398351e-05 max |units diff| 4.920634920635436e-05 max p_model diff 4.908224276645168e-05

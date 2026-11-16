@@ -1,0 +1,12 @@
+  FACTOR REFIT -- fit on 2013-2020 (2138 games), scored on 2021-2025 (1424 games, never seen)
+
+                             set                                               weights  alpha  slope_b     su  su_fav   mae  mae_vs_none_t  brier  cal_slope  card_win  card_roi  card_se
+                      no factors                                                     -    NaN    1.501 65.000  66.479 9.944            NaN  0.218      0.956    52.059    -4.278    3.865
+                        injuries                                      inj_total +0.523  100.0    1.465 65.986  66.479 9.873         -2.507  0.216      0.962    53.390    -0.563    3.977
+                 injuries + rest                 inj_total +0.480, rt_rest_diff +0.004  300.0    1.471 66.056  66.479 9.876         -2.597  0.216      0.962    52.694    -1.805    3.967
+injuries + rest + EPA/play (old) inj_total +0.466, rt_rest_diff +0.005, eff_epa +0.814  300.0    1.447 65.986  66.479 9.881         -2.411  0.216      0.959    52.115    -2.366    4.003
+
+  su_fav = the closing favorite on the same games; mae_vs_none_t < 0 = lower error than no factors; cal_slope 1.00 = win % honest on 2021-25
+
+  live weights, 'injuries + rest' re-fit on 2013-2025 (penalty 300):
+  FACTORS = dict(inj_total=0.637, rt_rest_diff=0.048)

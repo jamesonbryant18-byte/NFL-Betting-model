@@ -4,20 +4,40 @@
 |---|---|---|---|---|
 | 1 | 2026-10-28 | v1 | 40 / 100 | fresh subagent |
 | 2 | 2026-10-29 | v2 | 55 / 100 | fresh subagent |
-| 3 | not run | v2 | | |
+| 3 | 2026-11-15 | v2 | 62 / 100 | fresh subagent |
 
 v1 and v2 are not strictly comparable: v2 grades the model on its own card and adds
 value at the price taken. Most of the 40 to 55 is real: the replay matched live, the
 factors that hurt were dropped, and the reports became honest.
 
-## By section (round 2)
+## By section
 
-| section | max | round 2 |
-|---|---|---|
-| A. Model picks | 45 | 26 |
-| B. Bets | 27 | 12 |
-| C. Weekly inputs and process | 18 | 8 |
-| D. Excel workbook | 10 | 9 |
+| section | max | round 2 | round 3 |
+|---|---|---|---|
+| A. Model picks | 45 | 26 | 30 |
+| B. Bets | 27 | 12 | 13 |
+| C. Weekly inputs and process | 18 | 8 | 10 |
+| D. Excel workbook | 10 | 9 | 9 |
+
+Round 3 was graded on Weeks 1-9 (round 2 on Weeks 1-7). Round 2's fix list estimated
+66-70; it came in at 62. The gap: 5c fell to zero because 58 bets now make the
+negative value at the close statistically clear (t -4.0), and 8a/8b count process
+misses that had already happened.
+
+## Round 3 (2026-11-15): what changed
+
+- Depth chart reader: rookie QB1 no longer dropped silently; each team's chart read up
+  to its own kickoff (2026 Week 10 priced ARI and MIA with the wrong quarterbacks, and
+  ARI +9.5 was bet on it).
+- Hold-out replay also printed without the 2021+ trend pruning (65.77% / 9.893 / -2.37%).
+- Stale text fixed (advisory mode, 653 bets, Reference sheet, Bet Log label).
+- Run names broken formulas on his tracker.
+- Ledger gains the market's chance at bet time and the price source.
+- Monday night re-price is a real run.
+- Moneyline favorites tested in both periods: not shipped (holds only on the hold-out).
+
+Not re-graded after these fixes (one round was asked for). Most of them pay off only
+in future weeks' process scores.
 
 ## What round 2's fixes should move (to be confirmed by a fresh grader)
 

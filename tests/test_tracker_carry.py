@@ -310,3 +310,23 @@ def test_blank_closing_cells_are_filled_from_fanduel_closes_only(tmp_path, monke
     line = excel._tracker_carry_line(before, dest, fills)
     assert "WARNING" not in line and "formulas you added: M5, K6" in line
     assert line.endswith("4 blank cell(s) filled from FanDuel's recorded closes: M12, L13, M13, M14")
+
+
+def test_broken_formula_on_his_sheet_is_named_not_repaired(tmp_path):
+    """Expert review round 3: a #REF! in his tracker (2026 Week 9, O46) was carried
+    silently and blanked the Avg CLV cell. It is still carried exactly, and named."""
+    out = tmp_path / "output"
+    out.mkdir()
+    src = _his_workbook(out / "NFL_Model_2026_Week04.xlsx")
+    his = load_workbook(str(src))[TRACKER_SHEET]
+    his["O12"] = '=IF(#REF!="","",1)'
+    his.parent.save(str(src))
+
+    wb = excel._start_workbook(load_tracker(out, tmp_path / "bet_log.csv", announce=False))
+    before = sheet_cells(wb[TRACKER_SHEET])
+    dest = out / "NFL_Model_2026_Week05.xlsx"
+    wb.save(str(dest))
+    line = excel._tracker_carry_line(before, dest)
+    assert "WARNING" not in line, "carried exactly: not a carry failure"
+    assert "formulas with an error (1)" in line and "O12" in line
+    assert load_workbook(str(dest))[TRACKER_SHEET]["O12"].value == '=IF(#REF!="","",1)'

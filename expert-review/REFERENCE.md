@@ -1,8 +1,7 @@
 # NFL Betting Model: the reference
 
 Everything researched, graded and tested on this model, in one place.
-Current as of **Saturday 2026-10-31**, plus tests 69-70 (Monday 2026-11-02: why
-the model kept betting PHI). Written for Jameson ("you").
+Current as of **Sunday 2026-11-15** (round 3 graded, tests 74-77). Written for Jameson ("you").
 
 - **Every test, one row each:** [`test_database.csv`](test_database.csv) in this
   folder. It opens in Excel; filter the `verdict` column. The same rows are grouped
@@ -404,8 +403,17 @@ Details are in `round-2/fixes.md`, `round-2/changes.md` and `round-2/fix-outputs
 
 ### Where the grading stands now
 
-- **Round 3 has not been run.** Round 2's fix list estimated about 66-70 if every fix
-  landed; only a fresh grader can confirm that.
+- **Round 3: graded 2026-11-15, 62/100** on Weeks 1-9 (A 30/45, B 13/27, C 10/18,
+  D 9/10). Full report `round-3/grade.md`, fix list `round-3/fixes.md`, changes
+  `round-3/changes.md`. Round 2's list had estimated 66-70.
+  - Gained: 3a full ablation 5/5, 5b luck-vs-skill 5/5, 1c 4/4, 4b 4/4, 9b 4/4.
+  - Zeros: 5c (value at the close -2.71% a bet, t -4.0 on 58 bets; line movement is
+    slightly FOR the model, +0.33 spread pts, but covers a fifth of the vig) and 2c
+    (the 80-85% band).
+  - Found a live bug: the depth chart reader dropped rookie starters and stopped at
+    Thursday. Week 10 priced ARI (Beck) and MIA (McCord) with the wrong QBs; fixed.
+  - New honest number: without the trend gate's 2021+ pruning the hold-out is 65.77%
+    straight up, error 9.893, card -2.37% (test 74).
 - **Points that won't come back without a real edge:**
   - 5c, 6a and 6b: the bets pay the vig;
   - 1b, 2a and 2b: the line is more accurate than the model.
@@ -641,8 +649,12 @@ on McKee at replacement level (−3.30); BUF assumes Lamar plays.
 
 ## 8. Open questions
 
-- **Round 3: now or later?** The next real information is live 2026 straight-up results
-  and CLV, one week at a time. Waiting a few weeks gives a grader more to work with.
+- **Moneyline favorites (round 3, test 75).** The card's moneyline favorites lost 13.3%
+  on 2021-25 (232 bets, t -2.6) and made 2.9% on 2013-20 (400 bets). Past -200 they are
+  negative in both periods, neither significant. No rule shipped; a -200 cap or dropping
+  them is your call, and either would be chosen with the hold-out in view.
+- **Round 4: after more weeks.** Round 3's fixes mostly pay off in future weeks' process
+  scores; the bet-side points need an edge the model has not shown.
 - **The 80-85% calibration bucket.** Picks called 82% won 74% on 107 games, 2.3 SE
   short. Re-fitting on 2021-25 would be fitting the test; 2026 live will tell.
 - **Moneylines replay worse than spreads.** On 2021-25 spreads returned +2.8% and

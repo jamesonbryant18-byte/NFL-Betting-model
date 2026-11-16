@@ -77,12 +77,39 @@ def load_weekly_rosters(season: int, refresh: bool = False) -> pd.DataFrame:
     return df
 
 
+def _utc(moment) -> pd.Timestamp:
+    cutoff = pd.Timestamp(moment)
+    return cutoff.tz_localize("UTC") if cutoff.tzinfo is None else cutoff.tz_convert("UTC")
+
+
+def kickoff_cutoffs(games, season: int, week: int) -> dict:
+    """Team -> its own kickoff (UTC) for the week: the last moment a depth
+    chart snapshot is admissible for that team. nflverse `gametime` is Eastern;
+    a game with no listed time counts from the start of its day."""
+    out: dict = {}
+    if games is None or "gameday" not in games.columns:
+        return out
+    wk = games[(games["season"] == season) & (games["week"] == week)]
+    for _, g in wk.iterrows():
+        day = pd.to_datetime(g.get("gameday"), errors="coerce")
+        if pd.isna(day):
+            continue
+        t = str(g.get("gametime") or "")[:5]
+        kick = pd.to_datetime(f"{day.date()} {t}", errors="coerce") if t else pd.NaT
+        kick = day if pd.isna(kick) else kick
+        kick = kick.tz_localize("America/New_York").tz_convert("UTC")
+        out[g["home_team"]] = kick
+        out[g["away_team"]] = kick
+    return out
+
+
 def depth_chart_starters(
     season: int,
     week: int,
     refresh: bool = False,
     exclude_unavailable: bool = True,
     asof=None,
+    names_out: dict | None = None,
 ) -> tuple[dict[str, str], str | None, list[tuple[str, str]]]:
     """
     Each team's highest available quarterback from the most recent depth chart.
@@ -113,16 +140,22 @@ def depth_chart_starters(
     # means January when replaying Week 5 -- which would hand the model the
     # starting quarterbacks for games it is about to predict. Only snapshots
     # published before kickoff are admissible.
+    # `asof` may be one moment for the whole week or a team -> kickoff map.
+    # One moment for the week (its first game) threw away every snapshot from
+    # Thursday on, so a Sunday run read Wednesday's chart (found 2026 Week 10).
     if asof is not None:
-        cutoff = pd.Timestamp(asof)
-        if cutoff.tzinfo is None:
-            cutoff = cutoff.tz_localize("UTC")
         stamps = pd.to_datetime(qbs["dt"], utc=True, errors="coerce")
-        qbs = qbs[stamps < cutoff]
+        if isinstance(asof, dict):
+            cut = qbs["team"].map({t: _utc(v) for t, v in asof.items()})
+            qbs = qbs[cut.isna() | (stamps < cut)]
+        else:
+            qbs = qbs[stamps < _utc(asof)]
         if qbs.empty:
             return {}, None, []
 
     snapshot = str(qbs["dt"].max())
+    if names_out is not None:
+        names_out.update(dict(zip(qbs["gsis_id"], qbs["player_name"])))
 
     # Newest snapshot per team, keeping every rank so we can walk down it.
     newest_dt = qbs.groupby("team")["dt"].transform("max")
@@ -256,14 +289,13 @@ def resolve_starters(
     notes: list[tuple[str, str]] = []
 
     if use_depth_chart:
-        asof = None
-        if games is not None and "gameday" in games.columns:
-            wk = games[(games["season"] == season) & (games["week"] == week)]
-            if not wk.empty and wk["gameday"].notna().any():
-                asof = pd.to_datetime(wk["gameday"]).min()
+        # Each team's chart is read up to ITS OWN kickoff, never the week's
+        # first game: replaying stays honest and a Sunday run sees Sunday's chart.
+        asof = kickoff_cutoffs(games, season, week) or None
 
+        chart_names: dict = {}
         by_id, snapshot, promotions = depth_chart_starters(
-            season, week, refresh=refresh, asof=asof)
+            season, week, refresh=refresh, asof=asof, names_out=chart_names)
         notes.extend(promotions)
         canon = qb_identity_map(games)
         for team, gsis_id in by_id.items():
@@ -272,6 +304,27 @@ def resolve_starters(
             # is not a reason to discard a name the game file already has.
             name = canon.get(gsis_id)
             if name is None:
+                # The chart's starter has never played an NFL game. If the game
+                # file names the same man, keep its spelling. If it names someone
+                # else, the chart is the newer word: use the rookie (he prices at
+                # replacement level and the QB rule sees his 0 starts) and say so.
+                # Dropping him silently priced ARI with Minshew and MIA with
+                # Willis in 2026 Week 10 when Beck and McCord were listed QB1.
+                from .teamstats import normalize_name
+                listed = chart_names.get(gsis_id)
+                prior = (slate_names or {}).get(team)
+                same = (isinstance(prior, str) and isinstance(listed, str)
+                        and normalize_name(prior) == normalize_name(listed))
+                if not isinstance(listed, str) or not listed or same:
+                    continue
+                notes.append((team, f'depth chart starts {listed}, who has no NFL '
+                                    f'games on record (game file says {prior or "nobody"}) '
+                                    f'— using {listed} at replacement level; override '
+                                    f'with --qb {team}="{prior}" if that is wrong'))
+                starters[team] = listed
+                source[team] = SOURCE_DEPTH_CHART
+                if chart_out is not None:
+                    chart_out[team] = listed
                 continue
             prior = (slate_names or {}).get(team)
             if isinstance(prior, str) and prior and prior != name:

@@ -1,0 +1,24 @@
+
+  2013-2020 (rules were built here)
+    card as shipped                 942 bets  won 57.0%  said 59.4%  ROI +7.15% (SE 3.20%, t +2.2)
+    spreads                         322 bets  won 53.4%  said 57.3%  ROI +4.43% (SE 5.45%, t +0.8)
+    moneyline favorites             400 bets  won 65.5%  said 68.7%  ROI +2.86% (SE 3.81%, t +0.8)
+      -101 to -150                  160 bets  won 60.1%  said 61.2%  ROI +7.56% (SE 6.93%, t +1.1)
+      -151 to -200                   82 bets  won 67.1%  said 67.9%  ROI +5.77% (SE 8.25%, t +0.7)
+      -201 and longer               158 bets  won 70.1%  said 76.6%  ROI -3.40% (SE 5.04%, t -0.7)
+    moneyline underdogs             220 bets  won 47.0%  said 45.8%  ROI +18.93% (SE 8.68%, t +2.2)
+    card without ML favorites*      542 bets  won 50.8%  said 52.6%  ROI +10.31% (SE 4.79%, t +2.2)
+    card without ML fav past -200*  784 bets  won 54.4%  said 56.0%  ROI +9.28% (SE 3.70%, t +2.5)
+
+  2021-2025 (hold-out)
+    card as shipped                 594 bets  won 52.7%  said 59.2%  ROI -1.81% (SE 3.97%, t -0.5)
+    spreads                         246 bets  won 56.1%  said 58.1%  ROI +7.77% (SE 6.10%, t +1.3)
+    moneyline favorites             232 bets  won 55.2%  said 67.2%  ROI -13.32% (SE 5.22%, t -2.6)
+      -101 to -150                   85 bets  won 50.6%  said 59.9%  ROI -9.33% (SE 9.81%, t -1.0)
+      -151 to -200                   72 bets  won 50.0%  said 67.6%  ROI -21.49% (SE 9.33%, t -2.3)
+      -201 and longer                75 bets  won 65.3%  said 75.2%  ROI -10.01% (SE 7.64%, t -1.3)
+    moneyline underdogs             116 bets  won 40.5%  said 45.5%  ROI +0.91% (SE 11.58%, t +0.1)
+    card without ML favorites*      362 bets  won 51.1%  said 54.0%  ROI +5.58% (SE 5.55%, t +1.0)
+    card without ML fav past -200*  519 bets  won 50.9%  said 56.9%  ROI -0.62% (SE 4.40%, t -0.1)
+
+  * bets removed, slots NOT refilled (an upper bound on what a rule could change).

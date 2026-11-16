@@ -19,6 +19,8 @@ import argparse
 import sys
 
 sys.path.insert(0, "src")
+import json
+
 import pandas as pd
 
 from nflmodel import replay
@@ -81,6 +83,25 @@ line("moneylines", bets[bets.market == "MONEYLINE"])
 line("filler", bets[bets.filler])
 for season in replay.HOLD:
     line(str(season), bets[bets.season == season])
+if not args.live:
+    # How clean is 2021-25? The trend gate drops a selected reason when it makes
+    # 2021+ worse, so the numbers above have seen the hold-out once. This is the
+    # same replay with the reasons 2013-2020 alone would have kept.
+    strict_state = replay.unpruned_state(d)
+    extra = [k for k in strict_state["joint"]["keys"]
+             if k not in json.loads(replay.TRENDS_FILE.read_text())["joint"].get("keys", [])]
+    if extra:
+        d2 = replay.deployed(state=strict_state)
+        h2 = d2[d2.season.isin(replay.HOLD)].reset_index(drop=True)
+        h2.attrs = d2.attrs
+        s2, c2, c1 = replay.scorecard(h2), replay.card_summary(replay.card(h2)), replay.card_summary(bets)
+        print("\n  WITHOUT THE 2021+ PRUNING  (trend reasons chosen on 2013-2020 only; adds "
+              + ", ".join(extra) + ")")
+        print(f"    straight up {s2['su_model']:.2%} (above: {s['su_model']:.2%}; favorite "
+              f"{s2['su_favorite']:.2%})   error {s2['mae_model']:.3f} (above: {s['mae_model']:.3f})")
+        print(f"    card {c2['n']} bets, ROI {c2['roi']:+.2%} (SE {c2['roi_se']:.2%}); above: "
+              f"{c1['n']} bets, {c1['roi']:+.2%}")
+        print("    The gap between the two is what the pruning is worth. Quote both.")
 if args.save:
     hold.to_parquet(args.save, index=False)
     print(f"\n  saved {args.save}")

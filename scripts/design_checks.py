@@ -18,6 +18,8 @@ design_checks.py — the two design questions flagged 2026-10-14, tested
     Brier t -2.1; all five seasons), straight up unchanged (66.27% vs 66.06%,
     t 0.4; 5 seasons better, 6 worse of 13), fewer bets (563 vs 653) and a
     worse replayed card (-1.8% vs -0.3% a bet, both inside the noise).
+    Those card counts predate the half-point and QB rules (2026-10-31, 11-04);
+    with them the script prints 491 vs 594 bets and -2.15% vs -1.81%. Same read.
     Run through the trend checker, it also switched on "favorites in week
     15+", which the checker had rejected the week before: fragile. Not
     shipped: it helps neither winners nor bets. Left uncapped, every smooth

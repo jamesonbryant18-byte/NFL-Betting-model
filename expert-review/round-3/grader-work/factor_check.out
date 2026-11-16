@@ -1,0 +1,12 @@
+==============================================================================
+  GAME FACTORS — report card, 2026, 99 graded game(s) with factors
+==============================================================================
+  factor                   avg push  helped  hurt  err chg     t  flips right  wrong  status
+  non-QB injuries              0.97      53    41   +0.043   0.4            2      2  ok
+  efficiency (off from Wk 8)     0.09      19    28   -0.025  -1.7            0      0  ok
+  rest days                    0.10      24    10   +0.036   1.8            1      0  ok
+  ALL FACTORS                  1.00      52    43   +0.055   0.4            3      2  ok
+
+  err chg: average points the factor moved the projection TOWARD the final
+  margin (+ good). flips: games where the factor changed the picked winner.
+  A factor is only judged after 48+ games; before that it is noise.

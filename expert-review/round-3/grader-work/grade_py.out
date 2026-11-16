@@ -1,0 +1,33 @@
+
+==============================================================================
+  MODEL SCORECARD — 2026, weeks 1-10, 147 games graded
+==============================================================================
+
+  PREDICTION ACCURACY  (this is the product)
+    straight up            96-50  (65.8%), 1 tie(s) left out
+    taking every favorite  98-48  (67.1%)   <-- benchmark (favorite when published)
+    model vs favorite      -2 pick(s)   (noise band +/-6)
+    average error          9.70 pts
+    closing line error     9.59 pts   <-- benchmark
+    difference             +0.11 pts   <-- market is sharper
+    directional bias       -0.29 pts (underrates the team it picks)
+
+  CALIBRATION  (does a stated confidence mean anything?)
+    tier            n     said   actual   95% band if honest
+    coin flip      27    52.5%    51.9%   34-71%
+    slight         31    57.8%    51.6%   40-75%
+    lean           18    62.3%    72.2%   40-85%
+    solid          34    67.0%    70.6%   51-83%
+    strong         36    78.4%    80.6%   65-92%
+
+  VALUE PICKS            34-27-1  (56%)
+    these are mostly underdog prices; a low hit rate is their
+    expected shape, not by itself evidence of anything
+
+  BIGGEST MISSES
+    wk7 CAR  projected  +3.2, actual -30.0  (line said  +3.0)
+    wk2 ATL  projected  +0.2, actual -31.0  (line said  -2.5)
+    wk3 JAX  projected  +1.0, actual +29.0  (line said  +3.0)
+    wk3 GB   projected  +6.2, actual -21.0  (line said  +4.5)
+    wk5 NE   projected  +1.5, actual +28.0  (line said  +3.5)
+==============================================================================

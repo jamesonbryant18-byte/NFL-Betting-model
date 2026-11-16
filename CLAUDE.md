@@ -13,8 +13,8 @@ Working copy: `~/Desktop/NFL-Betting-model`. Python: `.venv/bin/python`
 
 ## 0. Where things stand (keep this section current)
 
-**Last updated 2026-11-11 (Wed: Week 9 LOCKED, Week 10 built; see the
-2026-11-11 entry at the end of this section).**
+**Last updated 2026-11-15 (Sun night: expert review round 3 shipped; Week 10
+in progress, NOT locked; see the 2026-11-15 entry at the very end of this file).**
 Everything on `main` and pushed.
 
 What changed 2026-09-25/26, all at Jameson's request:
@@ -714,9 +714,11 @@ NOT want the model to overreact to single games.
 
 ## 1. The one thing that matters
 
-**This model has no demonstrated edge against NFL closing lines.** It ships in
-advisory mode — full analysis, "LEAN" not "BET", zero stakes — and that default
-is a measured finding, not an unfinished feature.
+**This model has no demonstrated edge against NFL closing lines.** It was built
+to ship in advisory mode (full analysis, "LEAN" not "BET", zero stakes), a
+measured finding, not an unfinished feature. It has run in decision mode since
+2026-09-14 by Jameson's choice (`ADVISORY_MODE = False`, flat $5, 4-7 bets a
+week; see the end of this section). The finding has not changed.
 
 Hold-out (2021-25, seasons the tuner never saw), n = 1,424:
 
@@ -730,14 +732,19 @@ Hold-out (2021-25, seasons the tuner never saw), n = 1,424:
 **2026-10-31, the model as it runs** (`scripts/replay_deployed.py`, one
 canonical replay, fit 2013-20, win % walk-forward): straight up 66.06% vs
 taking the favorite 66.48% (t −0.6), MAE 9.876 vs 9.762, Brier 0.2158 vs
-0.2115, weekly card 653 bets at closing prices ROI −0.3% (SE 3.6%). Still no
-edge; quote these. (Round 1's 65.99% / +0.7% let the margin table see the
-scored seasons.)
+0.2115. Weekly card with today's rules (half-point + QB rule, 2026-11-04):
+594 bets at closing prices, ROI −1.81% (SE 3.97%); the 653 bets / −0.3% quoted
+before those rules is superseded. Still no edge; quote these. With the trend
+reasons chosen on 2013-20 only (no 2021+ pruning; printed by the same script
+since 2026-11-15): 65.77% straight up, MAE 9.893, card −2.37% on 579. Quote
+both. (Round 1's 65.99% / +0.7% let the margin table see the scored seasons.)
 
 The decisive test: regress actual result on **both** the closing line and the
 model's projection. The model's incremental coefficient on hold-out is
 **−0.018 (t = −0.1)**. Zero information beyond the line. The line's coefficient
-is 1.07.
+is 1.07. (That is the bare ratings. The model as it runs now, with the injuries
+factor, reads +0.34, t 1.9 on 2021-25 and −0.30, t −0.5 on 2026 Weeks 1-9: the
+injuries factor is the only piece carrying anything, and it is not yet proven.)
 
 The tuning seasons (2013-20) showed 53.2% ATS and +1.6% ROI. That gap *is* the
 overfitting, made visible. Never quote tuning-season numbers as results.
@@ -934,7 +941,7 @@ tracker's merge-across-runs from `betlog.py`.
 .venv/bin/python -W ignore scripts/run_week.py --starters       # print all 32 starters + source
 .venv/bin/python -W ignore scripts/run_week.py --no-depth-chart # ignore depth charts
 .venv/bin/python -W ignore scripts/run_week.py --archive-anyway # archive a week that already kicked off
-.venv/bin/python -W ignore -m pytest tests/ -q                 # 272 tests
+.venv/bin/python -W ignore -m pytest tests/ -q                 # 275 tests
 .venv/bin/python -W ignore scripts/bet_ledger.py               # the model's bets, graded, one row each
 .venv/bin/python -W ignore scripts/build_structural_bases.py   # ratings without prior/QB/HFA (for ablation.py)
 .venv/bin/python -W ignore scripts/design_checks.py            # QB counted twice? smooth trend pull? (no, no)
@@ -1147,3 +1154,36 @@ plans to start), MIN (model assumes Cousins from depth chart; Wentz started
 Wk9), PHI (Milton vs McKee). SEA @ LV rests on Mendoza at replacement level;
 LV is blocked by the QB rule. TNF is Thursday, so re-run Wed night / Thu AM.
 
+
+**2026-11-15 (Sun): Week 10 roster run, then expert review round 3.** Roster run
+12:38 ET, `--refresh --qb SEA="Drew Lock"`: card NO -106 ML, ARI +9.5, DAL +4.5,
+MIN +2.5 (-100), plus NYG -134 placed Thursday (lost). SEA -6.5 and CIN -184
+dropped. From the game file Sunday night, not locked: card 1-4 (MIN +2.5 won).
+
+Round 3 (same rubric v2, fresh grader, Weeks 1-9 locked; grade and fix list in
+`expert-review/round-3/`). Shipped on branch `expert-review/round-3`:
+- **Depth chart bug that put a bet on the card.** `depth.resolve_starters`
+  dropped a chart QB1 who had never played an NFL game and kept the game file's
+  older name without a word, and it cut snapshots off at the WEEK's first kickoff
+  (Thursday), so a Sunday run read Wednesday's chart. Week 10: ARI priced with
+  Gardner Minshew and MIA with Malik Willis while the chart had listed Carson
+  Beck and Kyle McCord QB1 since Wed 11/11. ARI +9.5 was bet; with Beck (0 starts)
+  the QB rule blocks it. Now: the rookie is used at replacement level and the swap
+  is printed; each team's chart is read up to its own kickoff
+  (`depth.kickoff_cutoffs`). `tests/test_depth_chart_week.py`.
+- `replay_deployed.py` prints the hold-out WITHOUT the 2021+ trend pruning
+  (`replay.unpruned_state`): 65.77% SU, MAE 9.893, card -2.37% on 579. Quote both.
+- The run names broken formulas on his Bet Tracker (`bet tracker formulas with an
+  error`), never repairs them. His O46 has `#REF!` and N46 points at column G
+  (copy N45:O45 down to fix); row 50 (LV @ SF spread) has no Line Taken.
+- Ledger: `p_market_at_bet` (de-vigged two-sided price at publication) and
+  `odds_source`.
+- Tested, NOT shipped (`scripts/moneyline_favorites.py`): the card's moneyline
+  favorites lost 13.3% on 2021-25 (t -2.6) but made 2.9% on 2013-20; favorites
+  past -200 are negative in both (-3.4%, -10.0%, neither significant). A rule
+  would be drawn from the hold-out alone. His call; live 2026 they are 10-6.
+- **Monday night re-price is now a REAL run** (OPERATING.md), not scratch: a bet
+  the final injury report kills comes off the card of record (Week 9 MIN +150).
+- Stale text fixed: advisory-mode wording, 653 bets / -0.3%, Reference sheet.
+275 tests. **Week 10 workbook NOT rebuilt** (games in progress); the new run
+output shows from the next build. Lock Week 10 Wed with `review_week.py --week 10`.

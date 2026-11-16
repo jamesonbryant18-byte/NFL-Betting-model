@@ -10,9 +10,11 @@ validation and bet tracking. Built for the 2026 season.
 
 ## Read this first
 
-**The hold-out backtest found no edge against closing lines.** The model ships
-in advisory mode: it computes and displays everything, reports LEANs rather
-than BETs, and stakes nothing. That default is a finding, not a placeholder.
+**The hold-out backtest found no edge against closing lines.** The model was
+built to ship in advisory mode (LEANs, no stakes), and that default is a
+finding, not a placeholder. Since 2026-09-14 it runs in decision mode by
+Jameson's choice (`ADVISORY_MODE = False`, flat $5 bets, 4-7 a week); the
+finding has not changed, and every report still says so.
 
 Here is the number that matters, from 1,424 games in seasons the model's
 parameters were never tuned on:

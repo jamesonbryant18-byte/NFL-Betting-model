@@ -202,6 +202,30 @@ def apply_win_pct(d: pd.DataFrame, margins, plan: dict, recalibrate: bool = True
     return out
 
 
+def unpruned_state(d: pd.DataFrame, state: dict | None = None) -> dict:
+    """
+    The trend fixes as 2013-2020 ALONE would have chosen them: the reasons the
+    gate selected, including the ones it then pruned by looking at 2021+
+    (trends.fit_joint step 2), sized on 2013-2020. Replaying with this state
+    shows how much of the hold-out result rests on that pruning (expert review
+    round 3, 2026-11-15). The calibration side is left as shipped.
+    """
+    from .trends import _ridge_capped
+    state = state if state is not None else json.loads(TRENDS_FILE.read_text())
+    joint = state.get("joint", {})
+    keys = list(joint.get("keys", [])) + list(joint.get("pruned", []))
+    if not keys:
+        return state
+    fns = {k: fn for k, _, fn in MARGIN_CANDIDATES}
+    f = d.assign(projected_margin=d.base)
+    X = np.column_stack([np.nan_to_num(np.asarray(fns[k](f), dtype=float)) for k in keys])
+    r = (d.result - d.base).to_numpy()
+    disc = d.season.isin(TUNE).to_numpy()
+    beta = [float(x) for x in _ridge_capped(X[disc], r[disc])]
+    return {**state, "joint": {**joint, "status": "confirmed", "keys": keys,
+                               "beta_disc": beta, "beta_all": beta}}
+
+
 def deployed(live: bool = False, factors: dict | None = None, state: dict | None = None,
              d: pd.DataFrame | None = None, trend=None) -> pd.DataFrame:
     """

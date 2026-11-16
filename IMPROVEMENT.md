@@ -201,6 +201,32 @@ and replayed moneylines run below spreads (-10.4% on 360 vs +7.5% on 268, both
 inside two SEs of zero). 2026 so far: 4 of 52 model bets were whole-number
 spreads (NYG +3, TB +3, SEA -3, MIA +7).
 
+### EXPERT REVIEW, round 3 — nine live weeks, a depth-chart bug (2026-11-15)
+
+A third fresh grader, same locked rubric, Weeks 1-9 locked. Shipped:
+
+- **Depth chart reader.** A chart QB1 with no NFL games was dropped without a
+  word (the game file's older name stayed), and snapshots were cut off at the
+  week's first kickoff, so a Sunday run read Wednesday's chart. 2026 Week 10
+  priced ARI with Minshew (Beck started) and MIA with Willis (McCord started);
+  ARI +9.5 was bet and the QB rule would have blocked it. Both fixed
+  (`depth.resolve_starters`, `depth.kickoff_cutoffs`). Live runs only: the
+  hold-out replay uses actual starters.
+- **The hold-out without the 2021+ pruning** (`replay.unpruned_state`, printed
+  by `replay_deployed.py`): the trend gate drops `late_season_favorite` because
+  it hurts 2021+. Keeping what 2013-20 alone chose: SU 65.77% (vs 66.06%),
+  error 9.893 (vs 9.876), card 579 bets -2.37% (vs 594, -1.81%). Quote both.
+- **Moneyline favorites, both periods** (`scripts/moneyline_favorites.py`):
+  2013-20 400 bets +2.86% (SE 3.81); 2021-25 232 bets -13.32% (SE 5.22).
+  Past -200: -3.40% and -10.01%, neither significant. REJECTED as a rule: it
+  holds only on the hold-out, so shipping it would be fitting to the test.
+- The run names broken formulas on his tracker; ledger gains
+  `p_market_at_bet` and `odds_source`; the Monday night re-price is a real run.
+
+Live value at the price taken through Week 9: -2.71% a bet (SE 0.68, t -4.0,
+58 bets). Line movement is slightly for the model (+0.33 spread points), about
+a fifth of the vig. Still no edge.
+
 ### EXPERT REVIEW, round 2 — honest hold-out, every piece measured (2026-10-29 to 10-31)
 
 A second fresh grader, same locked rubric (v2). Jameson approved all ten

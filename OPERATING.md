@@ -110,7 +110,11 @@ the favorite's 66.48% (t -0.6), calibration slope 0.96. Card with today's
 rules (half-point + QB rule, 2026-11-04): 594 bets, ROI -1.81% (SE 3.97%). `scripts/build_structural_bases.py` (once, seconds) lets
 the ablation measure the market prior, QB fit and home field too;
 `scripts/design_checks.py` re-runs the two round-2 design tests (QB counted
-twice, smooth trend pull: neither shipped).
+twice, smooth trend pull: neither shipped). Since 2026-11-15 the scorecard
+also prints the same replay WITHOUT the trend gate's 2021+ pruning (reasons
+chosen on 2013-2020 only): 65.77% straight up, error 9.893, card -2.37% on 579.
+The gap to the headline is what that one look at the hold-out is worth; quote
+both.
 
 ### Step 0b — find the reasons the model keeps missing (and fix those)
 
@@ -218,6 +222,19 @@ He asks for it Sunday morning, before betting the early games:
    open one had unsaved changes, he saves it, closes it, and the run is
    repeated so his tracker rows carry. Never run the game-day card in a
    scratch copy instead: the archive is the record (2026 Weeks 5 and 7).
+8. **Monday, before the Monday night game: the same run again, for real**
+   (from 2026-11-15; it used to be a scratch re-price). Only the unstarted
+   game is re-priced; everything played is carried. If the final injury report
+   means the Monday bet no longer qualifies, it comes off the card of record
+   (2026 Week 9: MIN +150 stayed on the record after it stopped being a bet).
+9. Read the starter notes. `depth chart starts X, who has no NFL games on
+   record` means a rookie or first-time starter replaced the name the model
+   had: he is priced at replacement level and the QB rule takes bets on his
+   team off. Each team's depth chart is read up to its own kickoff, so a
+   Sunday run sees Sunday morning's chart (before 2026-11-15 it stopped at
+   Thursday, and 2026 Week 10 priced ARI and MIA with the wrong quarterbacks).
+10. `bet tracker formulas with an error` names cells on his own sheet that
+   show #REF! or similar. They are carried as saved; tell him which to fix.
 
 Never rebuild or re-save a past week's workbook (he edits them by hand).
 Waiting until Sunday morning means betting into a number the market has

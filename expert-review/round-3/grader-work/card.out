@@ -1,0 +1,33 @@
+  ALL                          n= 594 win 0.527 said 0.592 ROI -0.0181 se 0.0397 95% [-0.096,+0.060]
+  spreads                      n= 246 win 0.561 said 0.581 ROI +0.0777 se 0.0610 95% [-0.042,+0.197]
+  ML                           n= 348 win 0.503 said 0.600 ROI -0.0858 se 0.0520 95% [-0.188,+0.016]
+bets/week dist {1: 7, 2: 4, 3: 3, 4: 15, 5: 17, 6: 16, 7: 47} weeks 109 of 110
+whole-number spread bets 0 odds range ML -347.0 245.0 spread odds -123.0 105.0
+settle mismatches 0
+odds = real closing odds for the side: 0 mismatch
+BY EDGE (card bets)
+  spread edge 1.5-2            n=  65 win 0.631 said 0.562 ROI +0.2127 se 0.1161 95% [-0.015,+0.440]
+  spread edge 2-2.5            n=  57 win 0.491 said 0.568 ROI -0.0553 se 0.1286 95% [-0.307,+0.197]
+  spread edge 2.5-3            n=  38 win 0.684 said 0.581 ROI +0.3109 se 0.1466 95% [+0.024,+0.598]
+  spread edge 3-99             n=  74 win 0.473 said 0.610 ROI -0.0910 se 0.1124 95% [-0.311,+0.129]
+  ML edge 0-3%                 n=   8 win 0.375 said 0.442 ROI -0.2827 se 0.3730 95% [-1.014,+0.448]
+  ML edge 3-5%                 n= 147 win 0.537 said 0.585 ROI -0.0375 se 0.0798 95% [-0.194,+0.119]
+  ML edge 5-8%                 n= 132 win 0.485 said 0.621 ROI -0.1398 se 0.0814 95% [-0.299,+0.020]
+  ML edge 8-99%                n=  61 win 0.475 said 0.610 ROI -0.0593 se 0.1348 95% [-0.324,+0.205]
+BY CHANCE (rank variable)
+  chance 0-0.55                n= 168 win 0.446 said 0.477 ROI +0.0130 se 0.0893 95% [-0.162,+0.188]
+  chance 0.55-0.6              n= 174 win 0.569 said 0.576 ROI +0.0907 se 0.0726 95% [-0.052,+0.233]
+  chance 0.6-0.65              n= 111 win 0.495 said 0.623 ROI -0.1097 se 0.0861 95% [-0.278,+0.059]
+  chance 0.65-1                n= 141 win 0.596 said 0.723 ROI -0.1171 se 0.0623 95% [-0.239,+0.005]
+  filler                       n=  20 win 0.550 said 0.512 ROI +0.0553 se 0.2246 95% [-0.385,+0.495]
+  ML favorites                 n= 232 win 0.552 said 0.672 ROI -0.1332 se 0.0522 95% [-0.236,-0.031]
+  ML dogs                      n= 116 win 0.405 said 0.455 ROI +0.0091 se 0.1158 95% [-0.218,+0.236]
+  2021                         n= 114 win 0.482 said 0.606 ROI -0.0665 se 0.0950 95% [-0.253,+0.120]
+  2022                         n= 117 win 0.487 said 0.584 ROI -0.0890 se 0.0892 95% [-0.264,+0.086]
+  2023                         n= 120 win 0.517 said 0.589 ROI -0.0386 se 0.0881 95% [-0.211,+0.134]
+  2024                         n= 128 win 0.594 said 0.602 ROI +0.0638 se 0.0808 95% [-0.095,+0.222]
+  2025                         n= 115 win 0.548 said 0.578 ROI +0.0325 se 0.0920 95% [-0.148,+0.213]
+qualifying variant failed AttributeError("'Series' object has no attribute 'bet_chance'")
+  card, no QB rule             n= 628 win 0.525 said 0.597 ROI -0.0276 se 0.0382 95% [-0.103,+0.047]
+  card, whole numbers allowed  n= 614 win 0.538 said 0.597 ROI -0.0065 se 0.0379 95% [-0.081,+0.068]
+  2013-20 (in-sample) card     n= 942 win 0.570 said 0.594 ROI +0.0715 se 0.0320 95% [+0.009,+0.134]
