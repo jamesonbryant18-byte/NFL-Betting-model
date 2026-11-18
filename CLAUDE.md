@@ -13,21 +13,23 @@ Working copy: `~/Desktop/NFL-Betting-model`. Python: `.venv/bin/python`
 
 ## 0. Where things stand (keep this section current)
 
-**Last updated 2026-11-15 (Sun night).** This section is the CURRENT state only.
+**Last updated 2026-11-18 (Wed).** This section is the CURRENT state only.
 After every session: update it in place, and add a dated entry to the end of
 `docs/HISTORY.md` (the full session log, moved out of this file 2026-11-15).
 
 **Season right now**
-- Weeks 1-9 locked. Straight up 89-46 with 1 tie left out; taking every favorite
-  91-44. Model error 9.61 vs FanDuel's close 9.53.
-- Model's own card 33-24-1, but value at the price taken is -2.7% a bet (58 bets,
+- Weeks 1-10 locked. Straight up 98-51 with 1 tie left out; taking every favorite
+  100-49. Expected 96.2 by the model's odds.
+- Model's own card 34-28-1, but value at the price taken is -2.9% a bet (63 bets,
   clearly below zero): the record is running ahead of the bets. No edge shown.
-- Week 10: built Wed 11/11, roster run Sun 11/15 12:38 ET with
-  `--refresh --qb SEA="Drew Lock"`. Card: NYG -134 (Thu, lost), NO -106 ML,
-  ARI +9.5, DAL +4.5, MIN +2.5. NOT locked: lock Wed with
-  `review_week.py --week 10`. Monday night BAL vs LAC: re-run for real before
-  kickoff (BAL QB Brissett vs Fagnano is a 2.8-pt swing; LAC +190 was a near miss).
-- The Week 10 workbook predates the 11/15 code changes; the next build shows them.
+  CLV: spreads +0.27 pts on 37, moneylines +0.1% on 37.
+- Week 10 locked Wed 11/18: 9-5 SU, card 1-4 (MIN +2.5 won). Its ARI/MIA process
+  flags are the pre-11/15 depth-chart bug, already fixed.
+- Week 11 built Wed 11/18 with `--qb SEA="Drew Lock"` (SEA is on a bye, harmless; 13
+  games). Card: IND +12.5, TB +7.5, NO +11.5, BAL +2.5, MIN +138 ML. No Thursday game.
+  Open QB checks: TB Mayfield Q, NE Maye doubtful (bye), NYJ Geno Smith Q, BAL
+  Brissett vs Fagnano. QB rule keeps bets off MIA, ARI, LV, PHI.
+- His tracker: O46 `#REF!` still there (told him).
 
 **The model as it runs** (`config.py` is the source of truth)
 - Ridge team + QB ratings, market prior early in the season, home field refit weekly.

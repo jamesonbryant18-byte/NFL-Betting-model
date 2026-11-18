@@ -759,3 +759,11 @@ the card number is no better, only the accuracy. Nothing done for value at the c
 past process misses, or unarchived Week 1-7 stakes: no model change fixes those.
 Week 10 workbook not rebuilt; Monday's real re-run of BAL vs LAC will use the ramp.
 276 tests.
+
+**2026-11-18 (Wed): Week 10 locked, Week 11 built.** Opened with just "NFL betting
+model" (Wed = lock + build). Week 10 final 9-5 SU (expected 9.2), card 1-4, season
+98-51 SU, card 34-28-1, value at the close -2.9% a bet (+/-1.3), CLV spreads +0.27 on
+37, ML +0.1% on 37 = no edge. His tracker 29-16 +$41.49. Trend report: no change to
+the fixes; factor check ok (102 games). Week 11 (13 games, six byes): IND +12.5, TB +7.5,
+NO +11.5, BAL +2.5, MIN +138 ML. Tracker carried exactly (M5, K6), 3 charts redrawn,
+O46 still #REF!.

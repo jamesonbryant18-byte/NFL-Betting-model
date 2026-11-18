@@ -57,8 +57,8 @@ week,game,bet,market,line,odds,home_spread_odds,away_spread_odds,stake,odds_sour
 9,CLE @ NO,NO -162,MONEYLINE,,-162.0,-110.0,-110.0,5.0,fanduel,0.6639,0.5934,0.071,True,False,NO -194,W,0.6173,3.09,-235.0,-235.0,fanduel (action network),0.6735,0.0892
 9,CIN @ ATL,CIN -166,MONEYLINE,,-166.0,-105.0,-115.0,5.0,fanduel,0.6513,0.5996,0.052,True,False,CIN -183,W,0.6024,3.01,-180.0,-180.0,fanduel (action network),0.6183,-0.0092
 9,BUF @ MIN,MIN +150,MONEYLINE,,150.0,-105.0,-115.0,5.0,fanduel,0.4241,0.3845,0.04,False,False,MIN +144,L,-1.0,-5.0,158.0,158.0,fanduel (action network),0.3726,-0.0686
-10,WAS @ NYG,NYG -134,MONEYLINE,,-134.0,-120.0,-100.0,5.0,fanduel,0.5944,0.5507,0.044,True,False,NYG -142,L,-1.0,-5.0,,,,,
-10,LA @ ARI,ARI +9.5,SPREAD,9.5,-110.0,-110.0,-110.0,5.0,fanduel,0.6076,0.5,2.579,False,False,ARI +8.5,L,-1.0,-5.0,,,,,
-10,MIN @ GB,MIN +2.5,SPREAD,2.5,-100.0,-120.0,-100.0,5.0,fanduel,0.5338,0.4783,2.111,False,False,MIN +2.5,W,1.0,5.0,,,,,
-10,SF @ DAL,DAL +4.5,SPREAD,4.5,-110.0,-110.0,-110.0,5.0,fanduel,0.5725,0.5,1.528,False,False,DAL +4.5,L,-1.0,-5.0,,,,,
-10,CAR @ NO,NO -106,MONEYLINE,,-106.0,105.0,-125.0,5.0,fanduel,0.5867,0.4955,0.091,False,False,NO -136,L,-1.0,-5.0,,,,,
+10,WAS @ NYG,NYG -134,MONEYLINE,,-134.0,-120.0,-100.0,5.0,fanduel,0.5944,0.5507,0.044,True,False,NYG -142,L,-1.0,-5.0,-124.0,-124.0,fanduel (action network),0.5328,-0.0696
+10,LA @ ARI,ARI +9.5,SPREAD,9.5,-110.0,-110.0,-110.0,5.0,fanduel,0.6076,0.5,2.579,False,False,ARI +8.5,L,-1.0,-5.0,9.5,-100.0,fanduel (action network),0.4783,-0.087
+10,MIN @ GB,MIN +2.5,SPREAD,2.5,-100.0,-120.0,-100.0,5.0,fanduel,0.5338,0.4783,2.111,False,False,MIN +2.5,W,1.0,5.0,2.5,-100.0,fanduel (action network),0.4783,-0.0435
+10,SF @ DAL,DAL +4.5,SPREAD,4.5,-110.0,-110.0,-110.0,5.0,fanduel,0.5725,0.5,1.528,False,False,DAL +4.5,L,-1.0,-5.0,3.5,-105.0,fanduel (action network),0.517,-0.0131
+10,CAR @ NO,NO -106,MONEYLINE,,-106.0,105.0,-125.0,5.0,fanduel,0.5867,0.4955,0.091,False,False,NO -136,L,-1.0,-5.0,-106.0,-106.0,fanduel (action network),0.4955,-0.037
