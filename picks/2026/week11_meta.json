@@ -1,11 +1,11 @@
 {
   "season": 2026,
   "week": 11,
-  "generated_utc": "2026-11-18T15:04:09+00:00",
+  "generated_utc": "2026-11-22T17:13:02+00:00",
   "n_games": 13,
   "n_leans": 5,
   "starters": {
-    "ARI": "Carson Beck",
+    "ARI": "Josh Johnson",
     "ATL": "Michael Penix Jr.",
     "BAL": "Jacoby Brissett",
     "BUF": "Josh Allen",
@@ -26,7 +26,7 @@
     "LV": "Fernando Mendoza",
     "MIA": "Kyle McCord",
     "MIN": "Kirk Cousins",
-    "NE": "Drake Maye",
+    "NE": "Tommy DeVito",
     "NO": "Tyler Shough",
     "NYG": "J.J. McCarthy",
     "NYJ": "Geno Smith",
@@ -39,7 +39,7 @@
     "WAS": "Jayden Daniels"
   },
   "starter_source": {
-    "ARI": "depth chart",
+    "ARI": "override",
     "ATL": "depth chart",
     "BAL": "depth chart",
     "BUF": "depth chart",
@@ -74,47 +74,38 @@
   },
   "locked": false,
   "weather": {
-    "2026_11_IND_HOU": {
-      "label": "67\u00b0F, wind 3 mph (retractable roof)",
-      "temp_f": 66.925,
-      "wind_mph": 3.2,
-      "precip_prob": 0.0,
-      "windy": false,
-      "precip": false,
-      "cold": false
-    },
     "2026_11_MIA_BUF": {
-      "label": "62\u00b0F, wind 10 mph",
-      "temp_f": 62.325,
-      "wind_mph": 10.1,
-      "precip_prob": 13.0,
+      "label": "67\u00b0F, wind 13 mph",
+      "temp_f": 66.8,
+      "wind_mph": 13.3,
+      "precip_prob": 1.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_11_BAL_CAR": {
-      "label": "65\u00b0F, wind 10 mph, 26% rain",
-      "temp_f": 65.39999999999999,
-      "wind_mph": 9.8,
-      "precip_prob": 26.0,
+      "label": "59\u00b0F, wind 9 mph, 20% rain",
+      "temp_f": 58.875,
+      "wind_mph": 8.7,
+      "precip_prob": 20.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_11_NO_CHI": {
-      "label": "53\u00b0F, wind 10 mph, 48% rain",
-      "temp_f": 52.525,
-      "wind_mph": 10.0,
-      "precip_prob": 48.0,
+      "label": "52\u00b0F, wind 12 mph, 76% rain",
+      "temp_f": 52.15,
+      "wind_mph": 12.2,
+      "precip_prob": 76.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_11_TEN_DAL": {
-      "label": "66\u00b0F, wind 11 mph (retractable roof)",
-      "temp_f": 66.175,
-      "wind_mph": 11.2,
-      "precip_prob": 2.0,
+      "label": "57\u00b0F, wind 16 mph (retractable roof)",
+      "temp_f": 56.825,
+      "wind_mph": 15.5,
+      "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
@@ -129,19 +120,19 @@
       "cold": false
     },
     "2026_11_ARI_KC": {
-      "label": "52\u00b0F, wind 13 mph",
-      "temp_f": 51.75,
-      "wind_mph": 13.0,
-      "precip_prob": 14.0,
-      "windy": false,
+      "label": "47\u00b0F, wind 16 mph",
+      "temp_f": 46.525000000000006,
+      "wind_mph": 16.0,
+      "precip_prob": 0.0,
+      "windy": true,
       "precip": false,
       "cold": false
     },
     "2026_11_JAX_NYG": {
-      "label": "61\u00b0F, wind 5 mph, 37% rain",
-      "temp_f": 61.324999999999996,
-      "wind_mph": 5.3,
-      "precip_prob": 37.0,
+      "label": "61\u00b0F, wind 7 mph",
+      "temp_f": 61.275,
+      "wind_mph": 6.7,
+      "precip_prob": 10.0,
       "windy": false,
       "precip": false,
       "cold": false
@@ -156,37 +147,37 @@
       "cold": false
     },
     "2026_11_LV_DEN": {
-      "label": "49\u00b0F, wind 7 mph",
-      "temp_f": 48.95,
-      "wind_mph": 7.4,
+      "label": "41\u00b0F, wind 7 mph",
+      "temp_f": 40.75,
+      "wind_mph": 6.8,
       "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_11_PIT_PHI": {
-      "label": "59\u00b0F, wind 6 mph (gusts 16), 43% rain",
-      "temp_f": 58.900000000000006,
+      "label": "59\u00b0F, wind 6 mph (gusts 18)",
+      "temp_f": 59.225,
       "wind_mph": 6.2,
-      "precip_prob": 43.0,
+      "precip_prob": 3.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_11_MIN_SF": {
-      "label": "63\u00b0F, wind 2 mph, 39% rain",
-      "temp_f": 62.699999999999996,
+      "label": "63\u00b0F, wind 2 mph (gusts 14), 58% rain",
+      "temp_f": 63.125,
       "wind_mph": 2.4,
-      "precip_prob": 39.0,
+      "precip_prob": 58.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_11_CIN_WAS": {
-      "label": "46\u00b0F, wind 12 mph (gusts 27)",
-      "temp_f": 46.45,
-      "wind_mph": 12.2,
-      "precip_prob": 4.0,
+      "label": "47\u00b0F, wind 14 mph (gusts 31)",
+      "temp_f": 46.625,
+      "wind_mph": 13.9,
+      "precip_prob": 1.0,
       "windy": false,
       "precip": false,
       "cold": false
@@ -208,8 +199,21 @@
   "selftune_alpha": 0.0,
   "qb_rule": [
     "MIA: Kyle McCord (1 career starts, 1 this season)",
-    "ARI: Carson Beck (1 career starts, 1 this season)",
     "LV: Fernando Mendoza (1 career starts, 1 this season)",
-    "PHI: Joe Milton III (2 career starts, 1 this season), PHI +184 kept off"
-  ]
+    "PHI: Joe Milton III (2 career starts, 1 this season)"
+  ],
+  "carried": {
+    "IND @ HOU": {
+      "generated_utc": "2026-11-18T15:04:09+00:00",
+      "trend_fixes": {
+        "generated_utc": "2026-11-18T15:03:53+00:00",
+        "margin": [
+          "late_season_favorite",
+          "model_far_from_market"
+        ],
+        "calibration": true,
+        "ml_max_underdog": 250
+      }
+    }
+  }
 }

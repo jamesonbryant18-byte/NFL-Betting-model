@@ -13,7 +13,7 @@ Working copy: `~/Desktop/NFL-Betting-model`. Python: `.venv/bin/python`
 
 ## 0. Where things stand (keep this section current)
 
-**Last updated 2026-11-18 (Wed).** This section is the CURRENT state only.
+**Last updated 2026-11-22 (Sun).** This section is the CURRENT state only.
 After every session: update it in place, and add a dated entry to the end of
 `docs/HISTORY.md` (the full session log, moved out of this file 2026-11-15).
 
@@ -25,10 +25,12 @@ After every session: update it in place, and add a dated entry to the end of
   CLV: spreads +0.27 pts on 37, moneylines +0.1% on 37.
 - Week 10 locked Wed 11/18: 9-5 SU, card 1-4 (MIN +2.5 won). Its ARI/MIA process
   flags are the pre-11/15 depth-chart bug, already fixed.
-- Week 11 built Wed 11/18 with `--qb SEA="Drew Lock"` (SEA is on a bye, harmless; 13
-  games). Card: IND +12.5, TB +7.5, NO +11.5, BAL +2.5, MIN +138 ML. No Thursday game.
-  Open QB checks: TB Mayfield Q, NE Maye doubtful (bye), NYJ Geno Smith Q, BAL
-  Brissett vs Fagnano. QB rule keeps bets off MIA, ARI, LV, PHI.
+- Week 11 built Wed 11/18; Sunday roster run 11/22 (`--refresh --qb SEA="Drew Lock"
+  --qb ARI="Josh Johnson"`; 12 games left, IND@HOU already played Thu and carried as
+  published). Card now: TB +3.5 (was +7.5, FanDuel moved 4 pts: Mayfield playing),
+  NO +11.5, BAL +2.5 (-105), MIN +146 ML; IND +12.5 already placed. QB rule keeps bets
+  off MIA, LV, PHI. Unverified Sunday: MIN Cousins (Murray out), SF Purdy vs Mac
+  Jones (Q), NO Shough (no page named him), BAL Brissett (depth chart) vs Huntley (game file).
 - His tracker: O46 `#REF!` still there (told him).
 
 **The model as it runs** (`config.py` is the source of truth)

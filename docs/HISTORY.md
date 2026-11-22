@@ -767,3 +767,12 @@ model" (Wed = lock + build). Week 10 final 9-5 SU (expected 9.2), card 1-4, seas
 the fixes; factor check ok (102 games). Week 11 (13 games, six byes): IND +12.5, TB +7.5,
 NO +11.5, BAL +2.5, MIN +138 ML. Tracker carried exactly (M5, K6), 3 charts redrawn,
 O46 still #REF!.
+
+**2026-11-22 (Sun): Week 11 Sunday roster run.** Opened with "NFL betting model", then
+"1" (the roster run). News check: ARI Beck out (Josh Johnson, override added), Mayfield
+active per DraftKings 11:48 ET, Geno Smith no designation, BAL Brissett (Lamar Jackson
+IR), MIN Kirk Cousins (Kyler Murray out), PHI Milton, MIA McCord, NYG McCarthy.
+Unverified: NO Shough, SF Purdy vs Mac Jones (Q). IND@HOU played Thursday (lost 26-3), so
+IND +12.5 is already placed and carried. Card vs Wed: TB +7.5 -> +3.5 (-105), MIN +138 ->
++146, BAL -110 -> -105; NO +11.5 unchanged. Tracker carried exactly (M5, K6), 3 charts
+redrawn, O46 still #REF!.
