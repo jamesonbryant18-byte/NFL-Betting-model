@@ -776,3 +776,28 @@ Unverified: NO Shough, SF Purdy vs Mac Jones (Q). IND@HOU played Thursday (lost 
 IND +12.5 is already placed and carried. Card vs Wed: TB +7.5 -> +3.5 (-105), MIN +138 ->
 +146, BAL -110 -> -105; NO +11.5 unchanged. Tracker carried exactly (M5, K6), 3 charts
 redrawn, O46 still #REF!.
+
+**2026-11-28 (Sat): Week 11 locked, Week 12 built late, five games replayed blind.**
+Opened with "NFL betting model but pretend the games that have happened this week
+havent do your predictions and bets for everything and then grade yourself".
+Week 11 final 9-4 SU (expected 9.3), card 2-3, value at the close -6.5% a bet;
+season 107-55 SU, card 36-31-1, value -3.2% (+/-1.2). Trend fixes unchanged; factor
+check ok (115 games). News check: Maye, Herbert, Beck, Purdy out, all already handled
+by the depth chart; no `--qb` overrides.
+
+Blind replay: scratch copy with the five finished games' scores, play-by-play, QB
+stats and Week 12 roster rows (those ten teams) erased, then the normal run on all
+16 games with no hand settings. Lines are FanDuel's last pregame numbers (not what a
+Wednesday run would have seen) and the injury report is the final one. Card: IND +5.5,
+TB -174, NE -158, SEA -118, PIT +205. Played games: pick LA W, CHI W, DAL L (PHI
+39-38), BUF W, DEN L (PIT 27-5) = 3-2, the same five teams as the favorites; margin
+error 9.67 vs FanDuel line 9.80; spread side by margin (GB, DET, PHI, BUF, PIT)
+2-2-1, none but PHI more than 0.4 pt off the line; PIT +205 won (+$10.25), value at
+the de-vigged price -4.0%. Not in `picks/` and not in any season total.
+
+Official record: `run_week.py` will not archive a week that has begun, so a one-off
+wrapper called `archive_week(force=True)` on the unstarted slate only (11 games;
+asserted no played game was in it). Same four live bets and numbers as the blind run.
+Tracker carried exactly (M5, K6), 3 charts redrawn, 9 blank closes filled, O46 still
+#REF!.
+

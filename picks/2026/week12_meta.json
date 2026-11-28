@@ -1,0 +1,197 @@
+{
+  "season": 2026,
+  "week": 12,
+  "generated_utc": "2026-11-28T20:03:14+00:00",
+  "n_games": 11,
+  "n_leans": 4,
+  "starters": {
+    "ARI": "Josh Johnson",
+    "ATL": "Michael Penix Jr.",
+    "BAL": "Jacoby Brissett",
+    "BUF": "Josh Allen",
+    "CAR": "Bryce Young",
+    "CHI": "Caleb Williams",
+    "CIN": "Joe Burrow",
+    "CLE": "Deshaun Watson",
+    "DAL": "Dak Prescott",
+    "DEN": "Bo Nix",
+    "DET": "Jared Goff",
+    "GB": "Jordan Love",
+    "HOU": "C.J. Stroud",
+    "IND": "Anthony Richardson",
+    "JAX": "Trevor Lawrence",
+    "KC": "Patrick Mahomes",
+    "LA": "Matthew Stafford",
+    "LAC": "DJ Uiagalelei",
+    "LV": "Fernando Mendoza",
+    "MIA": "Kyle McCord",
+    "MIN": "Kirk Cousins",
+    "NE": "Tommy DeVito",
+    "NO": "Tyler Shough",
+    "NYG": "J.J. McCarthy",
+    "NYJ": "Geno Smith",
+    "PHI": "Joe Milton III",
+    "PIT": "Mason Rudolph",
+    "SEA": "Sam Darnold",
+    "SF": "Mac Jones",
+    "TB": "Baker Mayfield",
+    "TEN": "Cam Ward",
+    "WAS": "Jayden Daniels"
+  },
+  "starter_source": {
+    "ARI": "depth chart",
+    "ATL": "depth chart",
+    "BAL": "depth chart",
+    "BUF": "depth chart",
+    "CAR": "depth chart",
+    "CHI": "depth chart",
+    "CIN": "depth chart",
+    "CLE": "depth chart",
+    "DAL": "depth chart",
+    "DEN": "depth chart",
+    "DET": "depth chart",
+    "GB": "depth chart",
+    "HOU": "depth chart",
+    "IND": "depth chart",
+    "JAX": "depth chart",
+    "KC": "depth chart",
+    "LA": "depth chart",
+    "LAC": "depth chart",
+    "LV": "depth chart",
+    "MIA": "depth chart",
+    "MIN": "depth chart",
+    "NE": "depth chart",
+    "NO": "depth chart",
+    "NYG": "depth chart",
+    "NYJ": "depth chart",
+    "PHI": "depth chart",
+    "PIT": "depth chart",
+    "SEA": "depth chart",
+    "SF": "depth chart",
+    "TB": "depth chart",
+    "TEN": "depth chart",
+    "WAS": "depth chart"
+  },
+  "locked": false,
+  "weather": {
+    "2026_12_NO_CIN": {
+      "label": "50\u00b0F, wind 16 mph (gusts 39), 98% rain",
+      "temp_f": 50.05,
+      "wind_mph": 16.2,
+      "precip_prob": 98.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_12_BAL_HOU": {
+      "label": "63\u00b0F, wind 20 mph (gusts 33) (retractable roof)",
+      "temp_f": 63.425,
+      "wind_mph": 19.5,
+      "precip_prob": 0.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_12_NYG_IND": {
+      "label": "48\u00b0F, wind 14 mph (gusts 32), 100% rain (retractable roof)",
+      "temp_f": 47.8,
+      "wind_mph": 13.8,
+      "precip_prob": 100.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_12_TEN_JAX": {
+      "label": "66\u00b0F, wind 8 mph (gusts 22)",
+      "temp_f": 66.375,
+      "wind_mph": 8.1,
+      "precip_prob": 4.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_12_NYJ_MIA": {
+      "label": "76\u00b0F, wind 5 mph",
+      "temp_f": 76.325,
+      "wind_mph": 4.6,
+      "precip_prob": 7.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_12_ATL_MIN": {
+      "label": "dome",
+      "temp_f": null,
+      "wind_mph": null,
+      "precip_prob": null,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_12_NE_LAC": {
+      "label": "dome",
+      "temp_f": null,
+      "wind_mph": null,
+      "precip_prob": null,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_12_WAS_ARI": {
+      "label": "77\u00b0F, wind 5 mph (retractable roof)",
+      "temp_f": 76.575,
+      "wind_mph": 5.0,
+      "precip_prob": 0.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_12_SEA_SF": {
+      "label": "59\u00b0F, wind 13 mph (gusts 23), 34% rain",
+      "temp_f": 59.125,
+      "wind_mph": 12.9,
+      "precip_prob": 34.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_12_LV_CLE": {
+      "label": "48\u00b0F, wind 20 mph (gusts 38), 100% rain",
+      "temp_f": 48.125,
+      "wind_mph": 19.6,
+      "precip_prob": 100.0,
+      "windy": true,
+      "precip": true,
+      "cold": false
+    },
+    "2026_12_CAR_TB": {
+      "label": "67\u00b0F, wind 9 mph",
+      "temp_f": 66.725,
+      "wind_mph": 9.1,
+      "precip_prob": 17.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    }
+  },
+  "trend_fixes": {
+    "generated_utc": "2026-11-28T20:00:33+00:00",
+    "margin": [
+      "late_season_favorite",
+      "model_far_from_market"
+    ],
+    "calibration": true,
+    "ml_max_underdog": 250
+  },
+  "factor_weights": {
+    "inj_total": 0.637,
+    "rt_rest_diff": 0.048
+  },
+  "selftune_alpha": 0.0,
+  "qb_rule": [
+    "MIA: Kyle McCord (2 career starts, 2 this season), MIA +198 kept off",
+    "LAC: DJ Uiagalelei (0 career starts, 0 this season)",
+    "LV: Fernando Mendoza (2 career starts, 2 this season)"
+  ],
+  "partial_week": "First built after the week began. Only the 11 games that had not kicked off are on record; earlier games were never published."
+}

@@ -72,7 +72,7 @@
     "TEN": "depth chart",
     "WAS": "depth chart"
   },
-  "locked": false,
+  "locked": true,
   "weather": {
     "2026_11_MIA_BUF": {
       "label": "67\u00b0F, wind 13 mph",
