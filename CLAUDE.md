@@ -13,23 +13,24 @@ Working copy: `~/Desktop/NFL-Betting-model`. Python: `.venv/bin/python`
 
 ## 0. Where things stand (keep this section current)
 
-**Last updated 2026-11-28 (Sat).** This section is the CURRENT state only.
+**Last updated 2026-12-01 (Tue).** This section is the CURRENT state only.
 After every session: update it in place, and add a dated entry to the end of
 `docs/HISTORY.md` (the full session log, moved out of this file 2026-11-15).
 
 **Season right now**
-- Weeks 1-11 locked. Straight up 107-55; taking every favorite 109-53. Expected
-  105.4 by the model's odds.
-- Model's own card 36-31-1, but value at the price taken is -3.2% a bet (+/-1.2):
-  the record is running ahead of the bets. No edge shown. CLV: spreads +0.34 pts
-  on 41, moneylines -0.0% on 38.
-- Week 11 locked Sat 11/28: 9-4 SU (favorite 9-4), card 2-3, no input errors.
-- Week 12 was NOT built before it began. Built Sat 11/28 (`--refresh`, no `--qb`):
-  only the 11 Sunday/Monday games are on record. Card: IND +5.5, TB -174, NE -158,
-  SEA -118. QB rule keeps bets off MIA, LAC, LV. The Monday re-run is a normal run.
-- The five Wed-Fri games were replayed blind (results erased in a scratch copy) at
-  his request: 3-2 SU, PIT +205 won. NOT part of the season record (HISTORY 11/28).
-- His tracker: O46 `#REF!` still there (told him).
+- Weeks 1-12 locked. Straight up 115-58 (1 tie left out); taking every favorite
+  117-56. Expected 112.9 by the model's odds.
+- Model's own card 38-33-1, but value at the price taken is -3.0% a bet (+/-1.2):
+  the record is running ahead of the bets. No edge shown. CLV: spreads +0.38 pts
+  on 42, moneylines +0.1% on 41.
+- Week 12 (11 recorded games): 8-3 SU (favorite 8-3), card 2-2. The only process
+  flag is the five unpublished Wed-Fri games (HISTORY 11/28).
+- Week 13 built Tue 12/1 (`--refresh`, no `--qb`; depth chart matched the news).
+  Card: JAX +3.5, NE +9.5, NO +6.5, ATL +4.5, PIT +124, TEN +240 (no TNF bet).
+  Built before any Week 13 injury report: re-run Thu and Sun. Verify Herbert
+  (protocol; Uiagalelei if out, QB rule), Purdy, Shough, Beck, Williams, Burrow.
+- His tracker: no Week 12 rows in the 11/28 saved file (asked him). O46 `#REF!`
+  still there (told him).
 
 **The model as it runs** (`config.py` is the source of truth)
 - Ridge team + QB ratings, market prior early in the season, home field refit weekly.

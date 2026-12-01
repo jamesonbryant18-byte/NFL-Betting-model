@@ -72,7 +72,7 @@
     "TEN": "depth chart",
     "WAS": "depth chart"
   },
-  "locked": false,
+  "locked": true,
   "weather": {
     "2026_12_NO_CIN": {
       "label": "50\u00b0F, wind 16 mph (gusts 39), 98% rain",

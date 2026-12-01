@@ -801,3 +801,23 @@ asserted no played game was in it). Same four live bets and numbers as the blind
 Tracker carried exactly (M5, K6), 3 charts redrawn, 9 blank closes filled, O46 still
 #REF!.
 
+**2026-12-01 (Tue): Week 12 locked, Week 13 built.** Opened with "NFL betting
+model" (all of Week 12 final). Week 12 on the 11 recorded games: 8-3 SU (expected
+7.4), favorite 8-3, card 2-2 (IND +5.5, NE -158 won; TB -174, SEA -118 lost),
+value at the close -0.3% a bet (+/-4.0). Season 115-58 SU vs favorite 117-56,
+card 38-33-1, value -3.0% (+/-1.2), CLV spreads +0.38 on 42, ML +0.1% on 41.
+Process check flags only the five games never published. Trend fixes unchanged;
+factor check ok (126 games). His saved tracker (11/28 15:03) has no Week 12 rows;
+31-19, +$35.16. Excel was running with no workbook open (leftover Week 12 lock
+file), so nothing unsaved was visible.
+
+Week 13 built with `--refresh`, no `--qb`. FanDuel 14/14. Card: JAX +3.5, NE
++9.5, NO +6.5, ATL +4.5, PIT +124, TEN +240, all value bets against the model's
+pick; TNF KC @ LA no bet. QB rule: Beck, Milton, McCord. News 12/1: Herbert in
+concussion protocol (Uiagalelei if out), Purdy decision after Wed practice, Shough
+Q (model prices Rattler at only 0.3 pt, so NO +6.5 would overstate if Shough sits),
+Beck Q (Slovis), Williams and Burrow expected to play, Watson and Maye out
+(Sanders, DeVito already modeled). No Week 13 injury report existed yet, so the
+injuries factor reflects reserve lists only. Tracker 2,520 cells exact, M5/K6
+named, 3 charts redrawn; earlier workbooks' checksums unchanged.
+
