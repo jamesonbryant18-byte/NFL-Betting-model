@@ -1,9 +1,9 @@
 {
   "season": 2026,
   "week": 13,
-  "generated_utc": "2026-12-01T14:41:08+00:00",
+  "generated_utc": "2026-12-02T15:18:46+00:00",
   "n_games": 14,
-  "n_leans": 6,
+  "n_leans": 4,
   "starters": {
     "ARI": "Carson Beck",
     "ATL": "Michael Penix Jr.",
@@ -27,7 +27,7 @@
     "MIA": "Kyle McCord",
     "MIN": "Kirk Cousins",
     "NE": "Tommy DeVito",
-    "NO": "Tyler Shough",
+    "NO": "Spencer Rattler",
     "NYG": "J.J. McCarthy",
     "NYJ": "Geno Smith",
     "PHI": "Joe Milton III",
@@ -84,28 +84,28 @@
       "cold": false
     },
     "2026_13_DET_ATL": {
-      "label": "70\u00b0F, wind 9 mph (gusts 27), 57% rain (retractable roof)",
-      "temp_f": 69.725,
-      "wind_mph": 9.4,
-      "precip_prob": 57.0,
+      "label": "68\u00b0F, wind 7 mph (gusts 28), 83% rain (retractable roof)",
+      "temp_f": 68.4,
+      "wind_mph": 6.7,
+      "precip_prob": 83.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_13_JAX_CHI": {
-      "label": "53\u00b0F, wind 13 mph (gusts 28), 58% rain",
-      "temp_f": 52.97500000000001,
-      "wind_mph": 13.0,
-      "precip_prob": 58.0,
+      "label": "48\u00b0F, wind 18 mph (gusts 34), 91% rain",
+      "temp_f": 48.3,
+      "wind_mph": 18.0,
+      "precip_prob": 91.0,
       "windy": false,
       "precip": true,
       "cold": false
     },
     "2026_13_CIN_CLE": {
-      "label": "54\u00b0F, wind 18 mph (gusts 37), 50% rain",
-      "temp_f": 54.25000000000001,
-      "wind_mph": 17.5,
-      "precip_prob": 50.0,
+      "label": "55\u00b0F, wind 9 mph, 75% rain",
+      "temp_f": 54.95,
+      "wind_mph": 8.8,
+      "precip_prob": 75.0,
       "windy": false,
       "precip": true,
       "cold": false
@@ -120,49 +120,49 @@
       "cold": false
     },
     "2026_13_SF_NYG": {
-      "label": "50\u00b0F, wind 7 mph",
-      "temp_f": 49.875,
-      "wind_mph": 7.2,
-      "precip_prob": 4.0,
+      "label": "54\u00b0F, wind 7 mph",
+      "temp_f": 54.45,
+      "wind_mph": 7.4,
+      "precip_prob": 8.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_13_LAC_TB": {
-      "label": "83\u00b0F, wind 11 mph",
-      "temp_f": 82.80000000000001,
-      "wind_mph": 11.0,
-      "precip_prob": 1.0,
+      "label": "84\u00b0F, wind 12 mph",
+      "temp_f": 84.37500000000001,
+      "wind_mph": 11.5,
+      "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_13_WAS_TEN": {
-      "label": "67\u00b0F, wind 14 mph (gusts 37), 85% rain",
-      "temp_f": 67.375,
-      "wind_mph": 14.0,
-      "precip_prob": 85.0,
+      "label": "68\u00b0F, wind 12 mph (gusts 31), 95% rain",
+      "temp_f": 67.85,
+      "wind_mph": 12.0,
+      "precip_prob": 95.0,
       "windy": false,
       "precip": true,
       "cold": false
     },
     "2026_13_PHI_ARI": {
-      "label": "63\u00b0F, wind 4 mph (retractable roof)",
-      "temp_f": 62.725,
-      "wind_mph": 4.4,
+      "label": "62\u00b0F, wind 4 mph (retractable roof)",
+      "temp_f": 62.45,
+      "wind_mph": 4.0,
       "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_13_MIA_DEN": {
-      "label": "38\u00b0F, wind 6 mph, 30% rain",
-      "temp_f": 38.275,
-      "wind_mph": 6.2,
-      "precip_prob": 30.0,
+      "label": "30\u00b0F, wind 4 mph, 49% rain",
+      "temp_f": 30.400000000000002,
+      "wind_mph": 3.6,
+      "precip_prob": 49.0,
       "windy": false,
       "precip": false,
-      "cold": false
+      "cold": true
     },
     "2026_13_CAR_MIN": {
       "label": "dome",
@@ -174,28 +174,28 @@
       "cold": false
     },
     "2026_13_BUF_NE": {
-      "label": "44\u00b0F, wind 6 mph (gusts 17)",
-      "temp_f": 44.325,
-      "wind_mph": 5.8,
-      "precip_prob": 2.0,
+      "label": "39\u00b0F, wind 6 mph",
+      "temp_f": 38.55,
+      "wind_mph": 6.4,
+      "precip_prob": 3.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_13_HOU_PIT": {
-      "label": "58\u00b0F, wind 12 mph (gusts 31), 72% rain",
-      "temp_f": 57.7,
-      "wind_mph": 11.6,
-      "precip_prob": 72.0,
+      "label": "60\u00b0F, wind 16 mph (gusts 40), 94% rain",
+      "temp_f": 60.125,
+      "wind_mph": 16.0,
+      "precip_prob": 94.0,
       "windy": false,
       "precip": true,
       "cold": false
     },
     "2026_13_DAL_SEA": {
-      "label": "41\u00b0F, wind 3 mph",
-      "temp_f": 41.125,
-      "wind_mph": 3.2,
-      "precip_prob": 6.0,
+      "label": "41\u00b0F, wind 2 mph",
+      "temp_f": 40.575,
+      "wind_mph": 2.0,
+      "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false

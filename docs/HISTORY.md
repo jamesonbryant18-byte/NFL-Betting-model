@@ -821,3 +821,13 @@ Beck Q (Slovis), Williams and Burrow expected to play, Watson and Maye out
 injuries factor reflects reserve lists only. Tracker 2,520 cells exact, M5/K6
 named, 3 charts redrawn; earlier workbooks' checksums unchanged.
 
+
+**2026-12-02 (Wed): Week 13 re-run, tracker O46 repaired.** Opened with "NFL betting
+model"; he said "re run fix the error", and that the missing Week 12 rows are because he
+placed no Week 12 bets. Web news searches returned older seasons only, so no QB status
+was taken from them. His Week 13 file (saved 10:17) was backed up to output/superseded/,
+then N46 (pointed at column G) and O46 (`#REF!`) were rewritten in the sheet XML to the
+row-45 pattern (O46 = -0.0025, a ML at -182 vs close -180); charts and other cells left
+alone. Re-run `--refresh`: tracker 2,521 cells carried exactly, M5/K6 named, 3 charts
+redrawn, no formula-error line. Card: JAX +3.5, NE +9.5, ATL +5.5, TEN +200 ML; NO +6.5
+(now 7.0, whole number) and PIT +124 dropped. Row 50 (LV @ SF) still has no Line Taken.

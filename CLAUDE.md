@@ -13,7 +13,7 @@ Working copy: `~/Desktop/NFL-Betting-model`. Python: `.venv/bin/python`
 
 ## 0. Where things stand (keep this section current)
 
-**Last updated 2026-12-01 (Tue).** This section is the CURRENT state only.
+**Last updated 2026-12-02 (Wed).** This section is the CURRENT state only.
 After every session: update it in place, and add a dated entry to the end of
 `docs/HISTORY.md` (the full session log, moved out of this file 2026-11-15).
 
@@ -25,12 +25,12 @@ After every session: update it in place, and add a dated entry to the end of
   on 42, moneylines +0.1% on 41.
 - Week 12 (11 recorded games): 8-3 SU (favorite 8-3), card 2-2. The only process
   flag is the five unpublished Wed-Fri games (HISTORY 11/28).
-- Week 13 built Tue 12/1 (`--refresh`, no `--qb`; depth chart matched the news).
-  Card: JAX +3.5, NE +9.5, NO +6.5, ATL +4.5, PIT +124, TEN +240 (no TNF bet).
-  Built before any Week 13 injury report: re-run Thu and Sun. Verify Herbert
-  (protocol; Uiagalelei if out, QB rule), Purdy, Shough, Beck, Williams, Burrow.
-- His tracker: no Week 12 rows in the 11/28 saved file (asked him). O46 `#REF!`
-  still there (told him).
+- Week 13 re-run Wed 12/2 10:18 (`--refresh`, no `--qb`). Card: JAX +3.5, NE +9.5, ATL +5.5,
+  TEN +200 ML (no TNF bet). Dropped vs Tuesday: NO +6.5 (line moved to 7.0, whole number),
+  PIT +124. Re-run Thu and Sun. QB RISK: Williams (abdomen Q), Herbert (concussion Q),
+  Burrow (ankle Q), Purdy (ankle Q), Beck (back Q, Slovis = 0.0 pt).
+- His tracker: no Week 12 rows because he placed no Week 12 bets. O46/N46 repaired
+  12/2 at his ask (his save backed up to output/superseded/).
 
 **The model as it runs** (`config.py` is the source of truth)
 - Ridge team + QB ratings, market prior early in the season, home field refit weekly.
