@@ -13,24 +13,26 @@ Working copy: `~/Desktop/NFL-Betting-model`. Python: `.venv/bin/python`
 
 ## 0. Where things stand (keep this section current)
 
-**Last updated 2026-12-02 (Wed).** This section is the CURRENT state only.
+**Last updated 2026-12-09 (Wed).** This section is the CURRENT state only.
 After every session: update it in place, and add a dated entry to the end of
 `docs/HISTORY.md` (the full session log, moved out of this file 2026-11-15).
 
 **Season right now**
-- Weeks 1-12 locked. Straight up 115-58 (1 tie left out); taking every favorite
-  117-56. Expected 112.9 by the model's odds.
-- Model's own card 38-33-1, but value at the price taken is -3.0% a bet (+/-1.2):
-  the record is running ahead of the bets. No edge shown. CLV: spreads +0.38 pts
-  on 42, moneylines +0.1% on 41.
-- Week 12 (11 recorded games): 8-3 SU (favorite 8-3), card 2-2. The only process
-  flag is the five unpublished Wed-Fri games (HISTORY 11/28).
-- Week 13 re-run Wed 12/2 10:18 (`--refresh`, no `--qb`). Card: JAX +3.5, NE +9.5, ATL +5.5,
-  TEN +200 ML (no TNF bet). Dropped vs Tuesday: NO +6.5 (line moved to 7.0, whole number),
-  PIT +124. Re-run Thu and Sun. QB RISK: Williams (abdomen Q), Herbert (concussion Q),
-  Burrow (ankle Q), Purdy (ankle Q), Beck (back Q, Slovis = 0.0 pt).
-- His tracker: no Week 12 rows because he placed no Week 12 bets. O46/N46 repaired
-  12/2 at his ask (his save backed up to output/superseded/).
+- Weeks 1-13 locked. Straight up 124-63 (1 tie left out); taking every favorite
+  126-61 at publication. Expected 122.3 by the model's odds.
+- Model's own card 40-35-1, but value at the price taken is -2.8% a bet (+/-1.2):
+  the record is running ahead of the bets. No edge shown. CLV: spreads +0.36 pts
+  on 46, moneylines +0.3% on 43.
+- Week 13: 9-5 SU (favorite 9-5), card 2-2 (NE +9.5, TEN +200 won; JAX +3.5, ATL +5.5
+  lost). Process flag: ARI started Slovis, model assumed Beck (Q, back; Slovis priced
+  0.0 pt, so no effect on the card).
+- Week 14 built Wed 12/9 (no `--qb`, depth chart). Card: LA +6.5, NE +4.5, NO +5.5,
+  DEN -2.5, IND +2.5, BUF -2.5, HOU -154 ML. Left off (top 7 by chance): LAC +138,
+  PIT +245. QB RISK: Williams CHI (finger Q), Stafford LA (shoulder Q, 6.0 pt swing,
+  LA +6.5 depends on him), Daniels WAS (ankle Q), Shough NO out (Rattler modeled),
+  Penix ATL out (Dalton). QB rule keeps bets off MIA, PHI, LV (Mendoza). Week 15+
+  favorite fix (+1.0) re-checked in the 12/9 trend report: still FIXED, starts next week.
+- His tracker: no Week 12-13 rows (no bets placed). Row 50 (LV @ SF) has no Line Taken.
 
 **The model as it runs** (`config.py` is the source of truth)
 - Ridge team + QB ratings, market prior early in the season, home field refit weekly.

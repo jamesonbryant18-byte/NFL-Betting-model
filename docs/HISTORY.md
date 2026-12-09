@@ -831,3 +831,12 @@ row-45 pattern (O46 = -0.0025, a ML at -182 vs close -180); charts and other cel
 alone. Re-run `--refresh`: tracker 2,521 cells carried exactly, M5/K6 named, 3 charts
 redrawn, no formula-error line. Card: JAX +3.5, NE +9.5, ATL +5.5, TEN +200 ML; NO +6.5
 (now 7.0, whole number) and PIT +124 dropped. Row 50 (LV @ SF) still has no Line Taken.
+
+**2026-12-09 (Wed): Week 13 locked, Week 14 built.** Opened with "NFL betting model".
+Week 13 9-5 SU (expected 9.4), favorite 9-5, card 2-2 (value at the close +1.3% a bet,
++/-7.9). Season 124-63 SU vs favorite 126-61, card 40-35-1, value -2.8% (+/-1.2), CLV
+spreads +0.36 on 46, ML +0.3% on 43. Process check: ARI Slovis started, not Beck.
+Trend check: fixes unchanged (favorites week 15+ still FIXED +1.0); factor check ok
+(140 games). Week 14 built, no `--qb`, FanDuel; tracker 2,521 cells exact, M5/K6
+named, 3 charts redrawn. Card: LA +6.5, NE +4.5, NO +5.5, DEN -2.5, IND +2.5,
+BUF -2.5, HOU -154. Week 13 workbook untouched (saved 12/2 10:19).

@@ -71,3 +71,7 @@ week,game,bet,market,line,odds,home_spread_odds,away_spread_odds,stake,odds_sour
 12,CAR @ TB,TB -174,MONEYLINE,,-174.0,-110.0,-110.0,5.0,fanduel,0.6733,0.6097,0.064,True,False,TB -200,L,-1.0,-5.0,-194.0,-194.0,fanduel (action network),0.6226,-0.0196
 12,NE @ LAC,NE -158,MONEYLINE,,-158.0,-114.0,-106.0,5.0,fanduel,0.6361,0.589,0.047,True,False,NE -170,W,0.6329,3.16,-180.0,-180.0,fanduel (action network),0.6183,0.0097
 12,SEA @ SF,SEA -118,MONEYLINE,,-118.0,-115.0,-105.0,5.0,fanduel,0.5606,0.5198,0.041,True,False,SEA -123,L,-1.0,-5.0,-116.0,-116.0,fanduel (action network),0.5154,-0.0478
+13,JAX @ CHI,JAX +3.5,SPREAD,3.5,-110.0,-110.0,-110.0,5.0,fanduel,0.6115,0.5,3.253,False,False,JAX +2.5,L,-1.0,-5.0,3.0,-115.0,fanduel (action network),0.5477,0.0455
+13,BUF @ NE,NE +9.5,SPREAD,9.5,-104.0,-104.0,-116.0,5.0,fanduel,0.6066,0.487,2.536,False,False,NE +8.5,W,0.9615,4.81,8.5,-110.0,fanduel (action network),0.5072,-0.0051
+13,DET @ ATL,ATL +5.5,SPREAD,5.5,-110.0,-110.0,-110.0,5.0,fanduel,0.5712,0.5,1.604,False,False,ATL +5.5,L,-1.0,-5.0,6.5,-115.0,fanduel (action network),0.4769,-0.0896
+13,WAS @ TEN,TEN +200,MONEYLINE,,200.0,-110.0,-110.0,5.0,fanduel,0.3546,0.3194,0.035,False,False,TEN +196,W,2.0,10.0,162.0,162.0,fanduel (action network),0.3665,0.0994
