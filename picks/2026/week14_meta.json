@@ -1,12 +1,12 @@
 {
   "season": 2026,
   "week": 14,
-  "generated_utc": "2026-12-09T15:03:24+00:00",
+  "generated_utc": "2026-12-13T15:39:28+00:00",
   "n_games": 15,
   "n_leans": 7,
   "starters": {
     "ARI": "Carson Beck",
-    "ATL": "Michael Penix Jr.",
+    "ATL": "Andy Dalton",
     "BAL": "Jacoby Brissett",
     "BUF": "Josh Allen",
     "CAR": "Bryce Young",
@@ -27,7 +27,7 @@
     "MIA": "Kyle McCord",
     "MIN": "Kirk Cousins",
     "NE": "Tommy DeVito",
-    "NO": "Tyler Shough",
+    "NO": "Spencer Rattler",
     "NYG": "J.J. McCarthy",
     "NYJ": "Geno Smith",
     "PHI": "Joe Milton III",
@@ -74,48 +74,39 @@
   },
   "locked": false,
   "weather": {
-    "2026_14_MIN_NE": {
-      "label": "39\u00b0F, wind 4 mph",
-      "temp_f": 39.325,
-      "wind_mph": 4.0,
-      "precip_prob": 2.0,
-      "windy": false,
-      "precip": false,
-      "cold": false
-    },
     "2026_14_TB_BAL": {
-      "label": "52\u00b0F, wind 10 mph",
-      "temp_f": 52.349999999999994,
-      "wind_mph": 9.9,
+      "label": "55\u00b0F, wind 11 mph (gusts 23)",
+      "temp_f": 55.2,
+      "wind_mph": 10.9,
       "precip_prob": 1.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_14_NO_CAR": {
-      "label": "54\u00b0F, wind 5 mph, 35% rain",
-      "temp_f": 54.25,
-      "wind_mph": 5.2,
-      "precip_prob": 35.0,
+      "label": "59\u00b0F, wind 6 mph",
+      "temp_f": 58.675,
+      "wind_mph": 6.5,
+      "precip_prob": 18.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_14_KC_CIN": {
-      "label": "46\u00b0F, wind 11 mph (gusts 34), 75% rain",
-      "temp_f": 45.95,
-      "wind_mph": 10.6,
-      "precip_prob": 75.0,
+      "label": "49\u00b0F, wind 4 mph (gusts 16), 45% rain",
+      "temp_f": 48.575,
+      "wind_mph": 4.5,
+      "precip_prob": 45.0,
       "windy": false,
-      "precip": true,
+      "precip": false,
       "cold": false
     },
     "2026_14_ATL_CLE": {
-      "label": "48\u00b0F, wind 16 mph (gusts 35), 55% rain",
-      "temp_f": 47.550000000000004,
-      "wind_mph": 15.9,
-      "precip_prob": 55.0,
-      "windy": true,
+      "label": "49\u00b0F, wind 11 mph, 62% rain",
+      "temp_f": 48.775000000000006,
+      "wind_mph": 10.8,
+      "precip_prob": 62.0,
+      "windy": false,
       "precip": true,
       "cold": false
     },
@@ -129,37 +120,37 @@
       "cold": false
     },
     "2026_14_CHI_MIA": {
-      "label": "79\u00b0F, wind 19 mph, 26% rain",
-      "temp_f": 79.3,
-      "wind_mph": 19.2,
-      "precip_prob": 26.0,
+      "label": "81\u00b0F, wind 17 mph (gusts 27), 25% rain",
+      "temp_f": 80.575,
+      "wind_mph": 16.6,
+      "precip_prob": 25.0,
       "windy": true,
       "precip": false,
       "cold": false
     },
     "2026_14_DEN_NYJ": {
-      "label": "48\u00b0F, wind 8 mph",
-      "temp_f": 47.599999999999994,
-      "wind_mph": 7.7,
-      "precip_prob": 0.0,
+      "label": "52\u00b0F, wind 10 mph (gusts 21)",
+      "temp_f": 52.150000000000006,
+      "wind_mph": 9.9,
+      "precip_prob": 2.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_14_IND_PHI": {
-      "label": "52\u00b0F, wind 9 mph",
-      "temp_f": 51.75,
-      "wind_mph": 9.0,
-      "precip_prob": 0.0,
+      "label": "52\u00b0F, wind 10 mph (gusts 22)",
+      "temp_f": 52.099999999999994,
+      "wind_mph": 9.6,
+      "precip_prob": 1.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_14_HOU_WAS": {
-      "label": "51\u00b0F, wind 10 mph",
-      "temp_f": 51.05,
-      "wind_mph": 10.1,
-      "precip_prob": 2.0,
+      "label": "55\u00b0F, wind 12 mph (gusts 25)",
+      "temp_f": 54.900000000000006,
+      "wind_mph": 12.0,
+      "precip_prob": 1.0,
       "windy": false,
       "precip": false,
       "cold": false
@@ -174,39 +165,39 @@
       "cold": false
     },
     "2026_14_NYG_SEA": {
-      "label": "45\u00b0F, wind 9 mph (gusts 25), 30% rain",
-      "temp_f": 44.575,
-      "wind_mph": 8.6,
-      "precip_prob": 30.0,
+      "label": "47\u00b0F, wind 6 mph, 60% rain",
+      "temp_f": 47.125,
+      "wind_mph": 5.5,
+      "precip_prob": 60.0,
       "windy": false,
-      "precip": false,
+      "precip": true,
       "cold": false
     },
     "2026_14_LA_SF": {
-      "label": "58\u00b0F, wind 4 mph",
+      "label": "58\u00b0F, wind 9 mph",
       "temp_f": 57.5,
-      "wind_mph": 3.5,
-      "precip_prob": 1.0,
+      "wind_mph": 9.3,
+      "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": false
     },
     "2026_14_BUF_GB": {
-      "label": "30\u00b0F, wind 9 mph (gusts 21)",
-      "temp_f": 29.775000000000002,
-      "wind_mph": 9.4,
-      "precip_prob": 2.0,
+      "label": "25\u00b0F, wind 5 mph (gusts 17)",
+      "temp_f": 25.025,
+      "wind_mph": 5.1,
+      "precip_prob": 0.0,
       "windy": false,
       "precip": false,
       "cold": true
     },
     "2026_14_PIT_JAX": {
-      "label": "64\u00b0F, wind 8 mph (gusts 22), 43% rain",
-      "temp_f": 63.974999999999994,
-      "wind_mph": 7.8,
-      "precip_prob": 43.0,
+      "label": "62\u00b0F, wind 3 mph, 75% rain",
+      "temp_f": 62.275,
+      "wind_mph": 2.7,
+      "precip_prob": 75.0,
       "windy": false,
-      "precip": false,
+      "precip": true,
       "cold": false
     }
   },
@@ -225,8 +216,22 @@
   },
   "selftune_alpha": 0.0,
   "qb_rule": [
-    "MIA: Kyle McCord (4 career starts, 4 this season), MIA +17.5 kept off",
+    "MIA: Kyle McCord (4 career starts, 4 this season)",
     "PHI: Joe Milton III (5 career starts, 4 this season)",
     "LV: Fernando Mendoza (3 career starts, 3 this season)"
-  ]
+  ],
+  "carried": {
+    "MIN @ NE": {
+      "generated_utc": "2026-12-09T15:03:24+00:00",
+      "trend_fixes": {
+        "generated_utc": "2026-12-09T15:03:10+00:00",
+        "margin": [
+          "late_season_favorite",
+          "model_far_from_market"
+        ],
+        "calibration": true,
+        "ml_max_underdog": 250
+      }
+    }
+  }
 }

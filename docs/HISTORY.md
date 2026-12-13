@@ -840,3 +840,11 @@ Trend check: fixes unchanged (favorites week 15+ still FIXED +1.0); factor check
 (140 games). Week 14 built, no `--qb`, FanDuel; tracker 2,521 cells exact, M5/K6
 named, 3 charts redrawn. Card: LA +6.5, NE +4.5, NO +5.5, DEN -2.5, IND +2.5,
 BUF -2.5, HOU -154. Week 13 workbook untouched (saved 12/2 10:19).
+
+**2026-12-13 (Sun): Week 14 roster run.** Opened with "NFL betting model". Web news:
+Stafford (shoulder) full practice, Williams (mallet finger) off the injury report, Daniels
+(ankle) full practice and MRI clean: no `--qb` overrides. Ran `--refresh --week 14`; FanDuel
+lines. vs the Wed 12/9 build: BUF -2.5 became BUF -144 ML, DEN -2.5 now -120, IND +2.5 now
+-110, HOU -154 dropped, LAC +2.5 added. Card of record: NE +4.5 (Thursday, played), LA +6.5,
+NO +5.5, DEN -2.5, IND +2.5, LAC +2.5, BUF -144. QB rule keeps bets off MIA, PHI, LV.
+Tracker 2,521 cells exact, M5/K6 named, 3 charts redrawn, no formula-error line.

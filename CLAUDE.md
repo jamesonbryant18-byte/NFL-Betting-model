@@ -13,7 +13,7 @@ Working copy: `~/Desktop/NFL-Betting-model`. Python: `.venv/bin/python`
 
 ## 0. Where things stand (keep this section current)
 
-**Last updated 2026-12-09 (Wed).** This section is the CURRENT state only.
+**Last updated 2026-12-13 (Sun).** This section is the CURRENT state only.
 After every session: update it in place, and add a dated entry to the end of
 `docs/HISTORY.md` (the full session log, moved out of this file 2026-11-15).
 
@@ -26,7 +26,11 @@ After every session: update it in place, and add a dated entry to the end of
 - Week 13: 9-5 SU (favorite 9-5), card 2-2 (NE +9.5, TEN +200 won; JAX +3.5, ATL +5.5
   lost). Process flag: ARI started Slovis, model assumed Beck (Q, back; Slovis priced
   0.0 pt, so no effect on the card).
-- Week 14 built Wed 12/9 (no `--qb`, depth chart). Card: LA +6.5, NE +4.5, NO +5.5,
+- Week 14 Sunday roster run 12/13 (`--refresh`, no `--qb`): card now LA +6.5, NO +5.5, DEN -2.5, IND +2.5,
+  LAC +2.5, BUF -144 ML (NE +4.5 from Thursday carried, already played); HOU ML dropped, LAC added,
+  BUF moved from spread to ML. News 12/13: Stafford, Williams, Daniels all practiced fully, expected to
+  play; only QB RISK left is NO (Rattler vs Shough, 0.8 pt, sources disagree). PIT +250 qualified, left off.
+  Wednesday build below, for reference. Week 14 built Wed 12/9 (no `--qb`, depth chart). Card: LA +6.5, NE +4.5, NO +5.5,
   DEN -2.5, IND +2.5, BUF -2.5, HOU -154 ML. Left off (top 7 by chance): LAC +138,
   PIT +245. QB RISK: Williams CHI (finger Q), Stafford LA (shoulder Q, 6.0 pt swing,
   LA +6.5 depends on him), Daniels WAS (ankle Q), Shough NO out (Rattler modeled),
