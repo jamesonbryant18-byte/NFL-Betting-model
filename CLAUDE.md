@@ -13,11 +13,19 @@ Working copy: `~/Desktop/NFL-Betting-model`. Python: `.venv/bin/python`
 
 ## 0. Where things stand (keep this section current)
 
-**Last updated 2026-12-13 (Sun).** This section is the CURRENT state only.
+**Last updated 2026-12-20 (Sun).** This section is the CURRENT state only.
 After every session: update it in place, and add a dated entry to the end of
 `docs/HISTORY.md` (the full session log, moved out of this file 2026-11-15).
 
 **Season right now**
+- 2026-12-20 (Sun 12:40 ET): the Wed 12/16 steps were missed. Done Sunday: Week 14 LOCKED (model 11-4 SU,
+  favorite 10-5; card 4-3; season 135-67 SU vs favorite 136-66 at publication, card 44-38-1, value -2.9% a bet),
+  trend/factor checks run (nothing changed; favorites week 15+ +1.0 now live). Week 15 built Sunday 12:35 from the
+  depth chart, NOT ARCHIVED (the guard refused: week had kicked off, SF@LAC, SEA@PHI, CHI@BUF already played, and it was
+  never published). Card on screen only: MIN -200 ML, PIT -2.5, CIN -3.5, IND +1.5, NYJ -4.5, NE +10.5, MIA +13.5.
+  No `--qb` overrides passed. QB RISK: JAX Ewers/Lawrence, NE DeVito Q, MIA Willis/McCord, NO Rattler/Shough.
+  Week 15 is therefore ungraded unless `--archive-anyway` is run (his call).
+- Older state below (through Week 13) for reference.
 - Weeks 1-13 locked. Straight up 124-63 (1 tie left out); taking every favorite
   126-61 at publication. Expected 122.3 by the model's odds.
 - Model's own card 40-35-1, but value at the price taken is -2.8% a bet (+/-1.2):

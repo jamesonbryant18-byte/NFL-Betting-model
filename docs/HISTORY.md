@@ -848,3 +848,9 @@ lines. vs the Wed 12/9 build: BUF -2.5 became BUF -144 ML, DEN -2.5 now -120, IN
 -110, HOU -154 dropped, LAC +2.5 added. Card of record: NE +4.5 (Thursday, played), LA +6.5,
 NO +5.5, DEN -2.5, IND +2.5, LAC +2.5, BUF -144. QB rule keeps bets off MIA, PHI, LV.
 Tracker 2,521 cells exact, M5/K6 named, 3 charts redrawn, no formula-error line.
+
+**2026-12-20 (Sun): catch-up.** Opened with "NFL betting model" then "retry". The Wed 12/16 lock and Week 15 build had not
+been run. Ran `review_week.py --week 14` (locked; model 11-4 SU, favorite 10-5, card 4-3, season SU 135-67, CLV spreads
++0.31 on 53, ML +0.4% on 45), `miss_report.py` (no change), `factor_check.py` (ok, 155 games), then `run_week.py --week 15`
+at 12:35 ET with no overrides. Archive refused (3 games already played, week never published), so Week 15 is on screen and in
+the workbook only. Card: MIN -200, PIT -2.5, CIN -3.5, IND +1.5, NYJ -4.5, NE +10.5, MIA +13.5; ATL +230 qualified, left off.
