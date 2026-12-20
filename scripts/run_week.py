@@ -109,7 +109,9 @@ def main():
     # The published pick for a game already played -- or in progress, like a
     # 9:30 London game on a Sunday morning run -- stays exactly as archived.
     started = kicked_off(slate_games)
-    if started.any() and not args.archive_anyway:
+    # --archive-anyway only forces the archive write; games already played are
+    # never re-priced, whatever the flag (a bet on a known result is hindsight).
+    if started.any():
         gone = slate_games[started]
         print(f'already kicked off, left as published: '
               f"{', '.join(gone.away_team + '@' + gone.home_team)}")

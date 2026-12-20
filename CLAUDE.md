@@ -21,10 +21,13 @@ After every session: update it in place, and add a dated entry to the end of
 - 2026-12-20 (Sun 12:40 ET): the Wed 12/16 steps were missed. Done Sunday: Week 14 LOCKED (model 11-4 SU,
   favorite 10-5; card 4-3; season 135-67 SU vs favorite 136-66 at publication, card 44-38-1, value -2.9% a bet),
   trend/factor checks run (nothing changed; favorites week 15+ +1.0 now live). Week 15 built Sunday 12:35 from the
-  depth chart, NOT ARCHIVED (the guard refused: week had kicked off, SF@LAC, SEA@PHI, CHI@BUF already played, and it was
-  never published). Card on screen only: MIN -200 ML, PIT -2.5, CIN -3.5, IND +1.5, NYJ -4.5, NE +10.5, MIA +13.5.
-  No `--qb` overrides passed. QB RISK: JAX Ewers/Lawrence, NE DeVito Q, MIA Willis/McCord, NO Rattler/Shough.
-  Week 15 is therefore ungraded unless `--archive-anyway` is run (his call).
+  depth chart, then ARCHIVED at his OK (`--archive-anyway`, 12:52 ET, 13 unstarted games only; SF@LAC, SEA@PHI,
+  CHI@BUF were played and stay out). Card of record: MIN -200 ML, PIT -2.5, CIN -3.5, IND +1.5, NYJ -4.5, NE +10.5 (MNF),
+  MIA +13.5. No `--qb` overrides: web check 12/20 confirmed MIA Willis starts (activated Sat), JAX Ewers (Lawrence out,
+  concussion), NO Rattler (Shough out). Open: NE DeVito Q (rib), NE@KC is MONDAY 12/21: re-run `--refresh` for real before
+  it (NE +10.5 depends on DeVito; Morton = 6.2 pt swing, 21 mph wind). Lock Week 15 Wed with `review_week.py --week 15`.
+  Code fix: `--archive-anyway` no longer re-prices games already played (the first attempt put BUF -3.5 on a game BUF had
+  won; those files were deleted and rebuilt).
 - Older state below (through Week 13) for reference.
 - Weeks 1-13 locked. Straight up 124-63 (1 tie left out); taking every favorite
   126-61 at publication. Expected 122.3 by the model's odds.

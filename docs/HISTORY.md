@@ -854,3 +854,9 @@ been run. Ran `review_week.py --week 14` (locked; model 11-4 SU, favorite 10-5, 
 +0.31 on 53, ML +0.4% on 45), `miss_report.py` (no change), `factor_check.py` (ok, 155 games), then `run_week.py --week 15`
 at 12:35 ET with no overrides. Archive refused (3 games already played, week never published), so Week 15 is on screen and in
 the workbook only. Card: MIN -200, PIT -2.5, CIN -3.5, IND +1.5, NYJ -4.5, NE +10.5, MIA +13.5; ATL +230 qualified, left off.
+
+**2026-12-20 (Sun, later): Week 15 archived.** He said "you do those checks" and "run it for today" (he missed a week for
+finals). QB web check: MIA Willis starts, JAX Ewers, NO Rattler, NE DeVito Q (NE@KC is Monday). Ran `--refresh
+--archive-anyway`: the flag also switched off the skip-started-games filter, so CHI@BUF (played, BUF 34-28) was priced and
+BUF -3.5 entered the card. Caught it before commit, fixed `run_week.py` (started games are never re-priced, flag only
+forces the archive), deleted the week15_* picks files and re-ran. Archive = 13 games, 7 bets. 276 tests pass.
