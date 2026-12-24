@@ -13,11 +13,15 @@ Working copy: `~/Desktop/NFL-Betting-model`. Python: `.venv/bin/python`
 
 ## 0. Where things stand (keep this section current)
 
-**Last updated 2026-12-20 (Sun).** This section is the CURRENT state only.
+**Last updated 2026-12-24 (Thu).** This section is the CURRENT state only.
 After every session: update it in place, and add a dated entry to the end of
 `docs/HISTORY.md` (the full session log, moved out of this file 2026-11-15).
 
 **Season right now**
+- 2026-12-24 (Thu): Week 15 LOCKED (model 5-7 SU, favorite 6-6, below the 95% band; card 2-5; season 140-74 SU vs
+  favorite 142-72 at publication, card 46-43-1, value -3.1% a bet). Week 16 built with `--qb NO="Spencer Rattler"`
+  (Shough ruled out). Card: NO -6.5, NE +2.5, KC +154, CHI -180 (Fri 1pm), CAR -156. No TNF bet. Sunday: re-run with
+  `--refresh` and the override; check DeVito (NE +2.5 depends on him; Morton = 6.1 pt swing), Lawrence, Willis, Burrow.
 - 2026-12-20 (Sun 12:40 ET): the Wed 12/16 steps were missed. Done Sunday: Week 14 LOCKED (model 11-4 SU,
   favorite 10-5; card 4-3; season 135-67 SU vs favorite 136-66 at publication, card 44-38-1, value -2.9% a bet),
   trend/factor checks run (nothing changed; favorites week 15+ +1.0 now live). Week 15 built Sunday 12:35 from the

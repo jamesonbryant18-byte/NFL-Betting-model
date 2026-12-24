@@ -860,3 +860,10 @@ finals). QB web check: MIA Willis starts, JAX Ewers, NO Rattler, NE DeVito Q (NE
 --archive-anyway`: the flag also switched off the skip-started-games filter, so CHI@BUF (played, BUF 34-28) was priced and
 BUF -3.5 entered the card. Caught it before commit, fixed `run_week.py` (started games are never re-priced, flag only
 forces the archive), deleted the week15_* picks files and re-ran. Archive = 13 games, 7 bets. 276 tests pass.
+
+**2026-12-24 (Thu): Week 15 locked, Week 16 built.** Opened with "NFL betting model". The Wed 12/23 steps had not been
+run. Week 15: model 5-7 SU (expected 8.3, z -2.1), favorite 6-6, card 2-5; his tracker 1-5, -$20.33 (season 32-25,
++$9.83). No wrong-quarterback flag. Trend fixes unchanged; factor check ok (168 games). Week 16 built with `--refresh`,
+then re-run with `--qb NO="Spencer Rattler"` (web: Shough ruled out); card unchanged: NO -6.5, NE +2.5, KC +154,
+CHI -180, CAR -156. Tracker carried, M5/K6 named, 3 charts redrawn, 11 blank closing cells filled from FanDuel.
+Earlier workbooks' checksums unchanged. 276 tests pass.

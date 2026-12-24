@@ -1,0 +1,17 @@
+game_id,away_team,home_team,close_spread,close_home_spread_odds,close_away_spread_odds,close_home_ml,close_away_ml,close_source,captured_utc
+2026_15_SF_LAC,SF,LAC,-9.5,-110.0,-110.0,410.0,-550.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_SEA_PHI,SEA,PHI,-11.5,-112.0,-108.0,570.0,-820.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_CHI_BUF,CHI,BUF,3.5,-100.0,-120.0,-180.0,152.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_CIN_CAR,CIN,CAR,-3.5,-100.0,-120.0,176.0,-210.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_MIA_GB,MIA,GB,13.5,-110.0,-110.0,-1200.0,750.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_JAX_HOU,JAX,HOU,4.5,-105.0,-115.0,-205.0,172.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_CLE_NYG,CLE,NYG,2.5,-115.0,-105.0,-148.0,126.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_BAL_PIT,BAL,PIT,2.5,-115.0,-105.0,-146.0,124.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_NO_TB,NO,TB,6.5,-112.0,-108.0,-300.0,245.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_IND_TEN,IND,TEN,1.5,-116.0,-104.0,-130.0,110.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_ATL_WAS,ATL,WAS,5.5,-110.0,-110.0,-280.0,230.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_NYJ_ARI,NYJ,ARI,-4.5,-110.0,-110.0,188.0,-225.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_DAL_LA,DAL,LA,3.5,-115.0,-105.0,-210.0,176.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_DEN_LV,DEN,LV,-6.5,-100.0,-120.0,250.0,-310.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_DET_MIN,DET,MIN,3.5,-116.0,-104.0,-210.0,176.0,fanduel (action network),2026-12-24T18:33:42+00:00
+2026_15_NE_KC,NE,KC,11.5,-115.0,-105.0,-820.0,570.0,fanduel (action network),2026-12-24T18:33:42+00:00

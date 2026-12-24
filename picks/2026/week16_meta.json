@@ -1,0 +1,241 @@
+{
+  "season": 2026,
+  "week": 16,
+  "generated_utc": "2026-12-24T18:34:55+00:00",
+  "n_games": 16,
+  "n_leans": 5,
+  "starters": {
+    "ARI": "Carson Beck",
+    "ATL": "Daniel Jones",
+    "BAL": "Jacoby Brissett",
+    "BUF": "Josh Allen",
+    "CAR": "Bryce Young",
+    "CHI": "Caleb Williams",
+    "CIN": "Joe Burrow",
+    "CLE": "Shedeur Sanders",
+    "DAL": "Dak Prescott",
+    "DEN": "Bo Nix",
+    "DET": "Jared Goff",
+    "GB": "Jordan Love",
+    "HOU": "C.J. Stroud",
+    "IND": "Anthony Richardson",
+    "JAX": "Trevor Lawrence",
+    "KC": "Patrick Mahomes",
+    "LA": "Matthew Stafford",
+    "LAC": "Justin Herbert",
+    "LV": "Fernando Mendoza",
+    "MIA": "Malik Willis",
+    "MIN": "Kirk Cousins",
+    "NE": "Tommy DeVito",
+    "NO": "Spencer Rattler",
+    "NYG": "J.J. McCarthy",
+    "NYJ": "Geno Smith",
+    "PHI": "Tanner McKee",
+    "PIT": "Will Howard",
+    "SEA": "Sam Darnold",
+    "SF": "Brock Purdy",
+    "TB": "Baker Mayfield",
+    "TEN": "Cam Ward",
+    "WAS": "Jayden Daniels"
+  },
+  "starter_source": {
+    "ARI": "depth chart",
+    "ATL": "depth chart",
+    "BAL": "depth chart",
+    "BUF": "depth chart",
+    "CAR": "depth chart",
+    "CHI": "depth chart",
+    "CIN": "depth chart",
+    "CLE": "depth chart",
+    "DAL": "depth chart",
+    "DEN": "depth chart",
+    "DET": "depth chart",
+    "GB": "depth chart",
+    "HOU": "depth chart",
+    "IND": "depth chart",
+    "JAX": "depth chart",
+    "KC": "depth chart",
+    "LA": "depth chart",
+    "LAC": "depth chart",
+    "LV": "depth chart",
+    "MIA": "depth chart",
+    "MIN": "depth chart",
+    "NE": "depth chart",
+    "NO": "override",
+    "NYG": "depth chart",
+    "NYJ": "depth chart",
+    "PHI": "depth chart",
+    "PIT": "depth chart",
+    "SEA": "depth chart",
+    "SF": "depth chart",
+    "TB": "depth chart",
+    "TEN": "depth chart",
+    "WAS": "depth chart"
+  },
+  "locked": false,
+  "weather": {
+    "2026_16_HOU_PHI": {
+      "label": "56\u00b0F, wind 16 mph (gusts 30), 96% rain",
+      "temp_f": 56.199999999999996,
+      "wind_mph": 15.7,
+      "precip_prob": 96.0,
+      "windy": false,
+      "precip": true,
+      "cold": false
+    },
+    "2026_16_GB_CHI": {
+      "label": "29\u00b0F, wind 16 mph (gusts 30)",
+      "temp_f": 28.825000000000003,
+      "wind_mph": 15.6,
+      "precip_prob": 1.0,
+      "windy": true,
+      "precip": false,
+      "cold": true
+    },
+    "2026_16_BUF_DEN": {
+      "label": "53\u00b0F, wind 13 mph",
+      "temp_f": 53.12499999999999,
+      "wind_mph": 12.8,
+      "precip_prob": 0.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_LA_SEA": {
+      "label": "40\u00b0F, wind 6 mph (gusts 16)",
+      "temp_f": 40.225,
+      "wind_mph": 5.6,
+      "precip_prob": 2.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_CIN_IND": {
+      "label": "42\u00b0F, wind 10 mph (gusts 30) (retractable roof)",
+      "temp_f": 42.300000000000004,
+      "wind_mph": 10.5,
+      "precip_prob": 3.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_WAS_MIN": {
+      "label": "dome",
+      "temp_f": null,
+      "wind_mph": null,
+      "precip_prob": null,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_TB_ATL": {
+      "label": "46\u00b0F, wind 14 mph, 49% rain (retractable roof)",
+      "temp_f": 46.0,
+      "wind_mph": 13.8,
+      "precip_prob": 49.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_CLE_BAL": {
+      "label": "42\u00b0F, wind 9 mph (gusts 22)",
+      "temp_f": 41.7,
+      "wind_mph": 9.3,
+      "precip_prob": 11.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_LAC_MIA": {
+      "label": "78\u00b0F, wind 9 mph, 40% rain",
+      "temp_f": 78.15,
+      "wind_mph": 8.6,
+      "precip_prob": 40.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_ARI_NO": {
+      "label": "dome",
+      "temp_f": null,
+      "wind_mph": null,
+      "precip_prob": null,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_NE_NYJ": {
+      "label": "47\u00b0F, wind 8 mph",
+      "temp_f": 47.0,
+      "wind_mph": 8.3,
+      "precip_prob": 9.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_CAR_PIT": {
+      "label": "36\u00b0F, wind 5 mph (gusts 18), 27% rain",
+      "temp_f": 36.175000000000004,
+      "wind_mph": 4.7,
+      "precip_prob": 27.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_TEN_LV": {
+      "label": "dome",
+      "temp_f": null,
+      "wind_mph": null,
+      "precip_prob": null,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_SF_KC": {
+      "label": "44\u00b0F, wind 9 mph (gusts 28)",
+      "temp_f": 43.824999999999996,
+      "wind_mph": 9.0,
+      "precip_prob": 0.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_JAX_DAL": {
+      "label": "52\u00b0F, wind 9 mph (gusts 24) (retractable roof)",
+      "temp_f": 52.25,
+      "wind_mph": 9.2,
+      "precip_prob": 0.0,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    },
+    "2026_16_NYG_DET": {
+      "label": "dome",
+      "temp_f": null,
+      "wind_mph": null,
+      "precip_prob": null,
+      "windy": false,
+      "precip": false,
+      "cold": false
+    }
+  },
+  "trend_fixes": {
+    "generated_utc": "2026-12-24T18:33:55+00:00",
+    "margin": [
+      "late_season_favorite",
+      "model_far_from_market"
+    ],
+    "calibration": true,
+    "ml_max_underdog": 250
+  },
+  "factor_weights": {
+    "inj_total": 0.637,
+    "rt_rest_diff": 0.048
+  },
+  "selftune_alpha": 0.0,
+  "qb_rule": [
+    "PHI: Tanner McKee (5 career starts, 3 this season)",
+    "ARI: Carson Beck (1 career starts, 1 this season)",
+    "PIT: Will Howard (0 career starts, 0 this season)"
+  ]
+}

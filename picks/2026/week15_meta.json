@@ -72,7 +72,7 @@
     "TEN": "depth chart",
     "WAS": "depth chart"
   },
-  "locked": false,
+  "locked": true,
   "weather": {
     "2026_15_CIN_CAR": {
       "label": "49\u00b0F, wind 9 mph",

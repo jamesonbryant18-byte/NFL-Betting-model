@@ -82,3 +82,10 @@ week,game,bet,market,line,odds,home_spread_odds,away_spread_odds,stake,odds_sour
 14,NO @ CAR,NO +5.5,SPREAD,5.5,-110.0,-110.0,-110.0,5.0,fanduel,0.5852,0.5,2.443,False,False,NO +4.5,L,-1.0,-5.0,5.5,-110.0,fanduel (action network),0.5,-0.0455
 14,LAC @ LV,LAC +2.5,SPREAD,2.5,-100.0,-120.0,-100.0,5.0,fanduel,0.5277,0.4783,1.874,False,False,LAC +2.5,W,1.0,5.0,2.5,-100.0,fanduel (action network),0.4783,-0.0435
 14,BUF @ GB,BUF -144,MONEYLINE,,-144.0,-106.0,-114.0,5.0,fanduel,0.6322,0.5671,0.065,True,False,BUF -167,W,0.6944,3.47,-144.0,-144.0,fanduel (action network),0.5671,-0.039
+15,CIN @ CAR,CIN -3.5,SPREAD,-3.5,-116.0,-104.0,-116.0,5.0,fanduel,0.5638,0.513,3.816,True,False,CIN -4.5,L,-1.0,-5.0,-3.5,-120.0,fanduel (action network),0.5217,-0.0285
+15,IND @ TEN,IND +1.5,SPREAD,1.5,-110.0,-110.0,-110.0,5.0,fanduel,0.5619,0.5,3.102,False,False,IND -1.5,L,-1.0,-5.0,1.5,-104.0,fanduel (action network),0.487,-0.0703
+15,NYJ @ ARI,NYJ -4.5,SPREAD,-4.5,-110.0,-110.0,-110.0,5.0,fanduel,0.5356,0.5,2.777,True,False,NYJ -4.5,W,0.9091,4.55,-4.5,-110.0,fanduel (action network),0.5,-0.0455
+15,MIA @ GB,MIA +13.5,SPREAD,13.5,-112.0,-108.0,-112.0,5.0,fanduel,0.5838,0.5043,2.733,False,False,MIA +12.5,L,-1.0,-5.0,13.5,-110.0,fanduel (action network),0.5,-0.0536
+15,NE @ KC,NE +10.5,SPREAD,10.5,-110.0,-110.0,-110.0,5.0,fanduel,0.6157,0.5,2.661,False,False,NE +9.5,W,0.9091,4.55,11.5,-105.0,fanduel (action network),0.4749,-0.0933
+15,BAL @ PIT,PIT -2.5,SPREAD,-2.5,-115.0,-115.0,-105.0,5.0,fanduel,0.5681,0.5108,1.87,True,False,PIT -2.5,L,-1.0,-5.0,-2.5,-115.0,fanduel (action network),0.5108,-0.045
+15,DET @ MIN,MIN -200,MONEYLINE,,-200.0,-115.0,-105.0,5.0,fanduel,0.6752,0.6411,0.034,True,False,MIN -200,L,-1.0,-5.0,-210.0,-210.0,fanduel (action network),0.6515,-0.0227
